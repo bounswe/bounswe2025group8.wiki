@@ -13,8 +13,6 @@ Photography, chess and martial arts are some of my hobbies, but unfortunately, I
 </p>
 </div>
 
-<br />
-
 <hr />
 
 # Skills
