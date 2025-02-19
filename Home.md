@@ -25,5 +25,5 @@ Welcome to the Group8 wiki! This wiki provides documentation and guidelines for 
 
 
 ## 📌 Meeting Notes
-- [Meeting #1] (wiki/Meeting-Notes-1)
+- [Meeting #1](wiki/Meeting-Notes-1)
 
