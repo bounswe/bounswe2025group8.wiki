@@ -2,7 +2,7 @@
 
 ## Meeting Information
 * **Date:** dd/mm/yyyy hh:mm - hh:mm
-* **Platfotm**: Cmpe Building, Google Meet, Slack, or another
+* **Platform**: Cmpe Building, Google Meet, Slack, or another
 * **Not Taker**: Not Taker
 
 ## Attendees
