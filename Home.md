@@ -22,3 +22,8 @@ Welcome to the Group8 wiki! This wiki provides documentation and guidelines for 
 | Abdullah Rüzgar | [Bio](wiki/Personal-Wiki-‐Abdullah) | [Efforts](wiki/Abdullah--Efforts) |
 | Üveys Aydemir | [Bio](wiki/Personal-Wiki-‐Üveys) | [Efforts](wiki/Üveys--Efforts) |
 | Batuhan Büber | [Bio](wiki/Personal-Wiki-‐Batuhan) | [Efforts](wiki/Batuhan--Efforts) |
+
+
+## 📌 Meeting Notes
+- [Meeting #1] (wiki/Meeting-Notes-1)
+
