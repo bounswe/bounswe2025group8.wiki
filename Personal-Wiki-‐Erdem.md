@@ -1,0 +1,34 @@
+<h1 style="margin-left: 15px;">👤 About me</h1>
+
+<div display = "flex">
+<p>
+Hi, this is Salih Erdem Koçak. I am a 3rd year Computer Engineering & Mathematics student at Bogazici University. I am interested in blockchains, cryptography, and complexity theory.
+</p>
+
+</div>
+
+<hr />
+
+# Skills
+
+<ul>
+<li>
+Solidity
+</li>
+<li>
+Circom
+</li>
+</ul>
+
+# Contact Information
+<ul>
+<li>
+<h2><a href= "mailto:salih.kocak@std.bogazici.edu.tr" > Mail</a></h2> 
+</li>
+<li>
+<h2><a href= "https://github.com/erdkocak" > GitHub</a></h2> 
+</li>
+<li>
+<h2><a href= "https://www.linkedin.com/in/salih-erdem-koçak-515283225/" > Linkedin</a></h2> 
+</li>
+</ul>
