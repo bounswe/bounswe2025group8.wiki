@@ -6,6 +6,7 @@
 * **Not Taker**: Not Taker
 
 ## Attendees
+?/11 team members attended.
 - [ ] Abdullah Rüzgar
 - [ ] Ali Sönmez
 - [ ] Ahmet Eren Aslan
