@@ -27,5 +27,5 @@ Welcome to the Group8 wiki! This wiki provides documentation and guidelines for 
 ## 📌 Meeting Notes
 - [Meeting #1](wiki/Meeting-Notes-1)
 
-## 📌 Researches
+## 📌 Research
 - [Git and Version Control](https://github.com/bounswe/bounswe2025group8/wiki/Git-&-Version-Control)
