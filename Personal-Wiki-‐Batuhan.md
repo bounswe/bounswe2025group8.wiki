@@ -1,7 +1,7 @@
 # About Me
 
 <div display = "flex">
-  <img src="https://avatars.githubusercontent.com/u/93149746?v=4" width="190px" align = "left" />
+  <img src="https://avatars.githubusercontent.com/u/93149746?v=4" width="210px" align = "left" />
 
 I'm Batuhan, a third-year Computer Engineering student at Boğaziçi University. My interest in technology dates back to my childhood.
 
