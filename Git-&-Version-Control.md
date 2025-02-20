@@ -106,7 +106,7 @@ Different teams follow different **Git workflows** based on project needs:
 ---
 
 ## Common Git Commands  
-For details and examples of commands, visit our **Git Commands Wiki Page**.  
+For details and examples of commands, visit our [Git Commands Wiki Page](https://github.com/bounswe/bounswe2025group8/wiki/Git-Commands-Guide).  
 
 | **Command**      | **Description** |
 |---------------|----------------|
