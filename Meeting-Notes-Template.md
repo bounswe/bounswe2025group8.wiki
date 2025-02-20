@@ -27,10 +27,10 @@ List of topics that will be discussed in the meeting.
 List of discussion items that are decided in the meeting.
 
 ## Action Items
-| # |       Task       |  Assignee(s)  |   Due    |     Issue    |
-| - | ---------------- | ------------- | -------- | ------------ |
-| 1 | Task Description | Assignee Name | Due Date | Issue Number |
-| 2 | Task Description | Assignee Name | Due Date | Issue Number |
+| # |       Task       |  Assignee(s)  |   Due    |    Issue   |
+| - | ---------------- | ------------- | -------- | ---------- |
+| 1 | Task Description | Assignee Name | Due Date | Issue Link |
+| 2 | Task Description | Assignee Name | Due Date | Issue Link |
 
 
 ## Additional Notes
