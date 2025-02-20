@@ -5,6 +5,14 @@
 Hi, this is Salih Erdem Koçak. I am a 3rd year Computer Engineering & Mathematics student at Bogazici University. I am interested in blockchains, cryptography, and complexity theory.
 </p>
 
+<p>
+In my free time, I like to do sailing. 
+</p>
+
+<p>
+I like to do research in privacy preserving applications. 
+</p>
+
 </div>
 
 <hr />
