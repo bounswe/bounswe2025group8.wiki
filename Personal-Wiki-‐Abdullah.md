@@ -1,8 +1,13 @@
+<img src="https://github.com/user-attachments/assets/c8b7b963-98cb-4c5e-aa7a-c912eca3e963" alt="image" width="250">
+
 ### About me
+
+
 I am a dedicated and ambitious third-year undergraduate Computer Engineering student at Boğaziçi University. I am also pursuing a minor degree in 
 Economics.
 
 I have personal interest in machine learning and financial forecasting, game development, algorithm analysis.
+
 
 ### My experience
 I have done an internship in data management.
