@@ -11,6 +11,8 @@
 - [Eray](Personal-Wiki-‐Eray)
 - [Erdem](Personal-Wiki-‐Erdem)
 - [Musa](Personal-Wiki-‐Musa)
+- [Üveys](Personal-Wiki-‐Üveys)
+- [Yusuf](Personal-Wiki-‐Yusuf)
 
 # Requirement Analysis
 
