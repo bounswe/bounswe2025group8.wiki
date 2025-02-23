@@ -1,7 +1,6 @@
+## [🏠 Home](Home)
 
-## [Home](Home)
-
-# Personal Pages
+# 👥 Personal Pages
 - [Abdullah](Personal-Wiki-‐Abdullah)
 - [Ahmet Eren](Personal-Wiki-‐Ahmet-Eren)
 - [Ali](Personal-Wiki-‐Ali)
@@ -14,14 +13,14 @@
 - [Üveys](Personal-Wiki-‐Üveys)
 - [Yusuf](Personal-Wiki-‐Yusuf)
 
-# Requirement Analysis
+# 📝 Requirement Analysis
 
-# Resources
+# 📚 Resources
 - **Git**
   - [Git & Version Control](Git-&-Version-Control)
   - [Git Commands Guide](Git-Commands-Guide)
 
-# Meeting Notes
+# 📅 Meeting Notes
 - [Meeting Notes 1](Meeting-Notes-1)
 - [Meeting Notes 2](Meeting-Notes-2)
 - [Meeting Notes Template](Meeting-Notes-Template)
