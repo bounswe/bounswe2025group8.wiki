@@ -1,11 +1,13 @@
 ## 📌 Table of Contents  
 1. [What is Version Control?](#what-is-version-control)  
 2. [What is Git?](#what-is-git)  
-3. [How Git Works](#how-git-works)  
-4. [Git Workflows](#git-workflows)  
-5. [Best Practices](#best-practices)  
-6. [Common Git Commands](#common-git-commands)  
-7. [References](#references)  
+3. [How Does Git Work?](#how-does-git-work)  
+4. [Fetching and Merging Updates](#fetching-and-merging-updates) 
+5. [Merge Conflicts and Resolutions](#merge-conflicts-and-resolutions)
+6. [Git Workflows](#git-workflows)    
+7. [Best Practices](#best-practices)  
+8. [Common Git Commands](#common-git-commands)  
+9. [References](#references)  
 
 ---
 
@@ -45,7 +47,7 @@ Git is the **most widely used modern version control system**, originally develo
 
 ---
 
-## How Git Works  
+## How Does Git Work?
 
 ### 📌 Snapshots, Not Differences  
 Unlike older VCS (like SVN), Git:  
@@ -72,6 +74,85 @@ Git tracks files in **three states**:
 2. Stage specific changes (`git add`).  
 3. Commit the changes (`git commit`).  
 4. Push them to a remote repository (`git push`).  
+
+---
+
+## Fetching and Merging Updates 
+
+When collaborating, you need to keep your branch updated with the latest remote changes.  
+
+### 📌 Fetching Updates  
+`git fetch` downloads changes from the remote repository **without merging** them:  
+
+```
+git fetch origin
+```
+
+This updates your remote-tracking branches but does not affect your working branch.
+
+### 📌 Merging Updates
+To merge fetched updates into your local branch:
+
+```
+git merge origin/main
+```
+
+Alternatively, use git pull to fetch and merge in one step:
+
+```
+git pull origin main
+```
+
+---
+
+## Merge Conflicts and Resolutions
+A merge conflict happens when two branches modify the same part of a file. Git cannot automatically merge these changes.
+
+### 📌 Identifying Merge Conflicts
+When a conflict occurs, Git stops the merge and shows a message like this:
+
+```
+Auto-merging file.txt  
+CONFLICT (content): Merge conflict in file.txt  
+Automatic merge failed; fix conflicts and then commit the result.  
+```
+
+### 📌 Understanding Conflict Markers  
+When you open the conflicted file, Git marks the conflicting sections like this:
+
+```
+<<<<<<< HEAD
+Your version of the file.
+=======
+Other branch's version of the file.
+>>>>>>> feature-branch
+```
+
+* `<<<<<<< HEAD` → This section contains the changes from your current branch (the one you’re on).
+* `======= `→ This separates your changes from the incoming changes.
+* `>>>>>>> feature-branch` → This section contains the changes from the branch you are merging in.
+
+### 📌 Resolving Merge Conflicts
+1. Open the conflicted file and decide which changes to keep.
+2. Manually edit the file, keeping the correct version.
+3. Mark it as resolved with:
+
+
+```
+git add file.txt
+```
+
+4. Complete the merge with:
+```
+git commit -m "Resolved merge conflict in file.txt"
+```
+### 📌 Aborting a Merge
+If you want to cancel the merge and revert to the last known good state:
+
+```
+git merge --abort
+```
+
 
 ---
 
