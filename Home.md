@@ -29,6 +29,20 @@ Welcome to the Group8 wiki! This wiki provides documentation and guidelines for 
 - [Meeting #2](wiki/Meeting-Notes-2)
 - [Meeting #3](wiki/Meeting-Notes-3)
 
+## 📌 Standards
+
+### Branch Naming Standard
+
+**Format:** `name/field/topic`  
+- **name**: Your first name or initials  
+- **field**: The area of work (e.g., `frontend`, `backend`, `docs`)  
+- **topic**: A brief description of the branch purpose (e.g., `login-page`)
+
+**Example:** `tom/frontend/login-page`
+
+This is the branch name format used in this project.
+
+
 ## 📌 Research
 - [Git and Version Control](https://github.com/bounswe/bounswe2025group8/wiki/Git-&-Version-Control)
 - [Git Commands Guide](https://github.com/bounswe/bounswe2025group8/wiki/Git-Commands-Guide)
