@@ -23,6 +23,7 @@
 # 📅 Meeting Notes
 - [Meeting Notes 1](Meeting-Notes-1)
 - [Meeting Notes 2](Meeting-Notes-2)
+- [Meeting Notes 3](Meeting-Notes-3)
 - [Meeting Notes Template](Meeting-Notes-Template)
 
 
