@@ -28,6 +28,8 @@ Welcome to the Group8 wiki! This wiki provides documentation and guidelines for 
 - [Meeting #1](wiki/Meeting-Notes-1)
 - [Meeting #2](wiki/Meeting-Notes-2)
 - [Meeting #3](wiki/Meeting-Notes-3)
+- [Meeting #4](wiki/Meeting-Notes-4)
+
 
 ## 📌 Standards
 
