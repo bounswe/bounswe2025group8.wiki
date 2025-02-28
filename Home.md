@@ -44,6 +44,10 @@ Welcome to the Group8 wiki! This wiki provides documentation and guidelines for 
 
 This is the branch name format used in this project.
 
+## 📌 Requirement Analysis
+- [Requirements](Requirements)
+- [Elicitation Questions](Elicitation-Questions)
+- [Scenarios](Scenarios)
 
 ## 📌 Research
 - [Git and Version Control](https://github.com/bounswe/bounswe2025group8/wiki/Git-&-Version-Control)
