@@ -9,9 +9,8 @@
      - [Administrator](#administrator)
      - [User Interactions](#user-interactions)
      - [Personal Page](#personal-page)
-     - [Leaderboard](#leaderboard)
-     - [Program](#program)
      - [Feed](#feed)
+     - [Task Management](#task-management)
    - [System Requirements](#system-requirements)
      - [Notification](#notification)
      - [Search](#search)
@@ -33,9 +32,9 @@
 
 <a name="registrationlogin"></a>
 #### **1.1.1 Registration/Login**
-- 1.1.1.1 Users shall be able to **register** using their email address.
+- 1.1.1.1 Users shall be able to **register** using their credentials.
 - 1.1.1.2 Registered users shall be able to **log in** using their credentials.
-- 1.1.1.3 The system shall provide **password recovery** options for users.
+- 1.1.1.3 Registered users shall have **password recovery** options available.
 
 <a name="guest-user"></a>
 #### **1.1.2 Guest User**
@@ -45,36 +44,39 @@
 <a name="registered-user"></a>
 #### **1.1.3 Registered User**
 - 1.1.3.1 Registered users shall be able to **post new assistance requests**.
-- 1.1.3.2 Registered users shall be able to **volunteer for available tasks**.
-- 1.1.3.3 Users shall have access to a **dashboard** displaying their active and past activities.
+- 1.1.3.2 Registered users shall be able to **volunteer for available requests**.
+- 1.1.3.3 Registered users shall have access to a **dashboard** displaying their current activities and past activities.
+- 1.1.3.4 Requesters shall be able to cancel or update their tasks.
+
 
 <a name="administrator"></a>
 #### **1.1.4 Administrator**
-- 1.1.4.1 Administrators shall be able to **manage user accounts**, including suspension or deletion.
-- 1.1.4.2 The system shall allow administrators to **monitor and moderate content** posted on the platform.
+- 1.1.4.1 Administrators shall be able to **manage user accounts**.
+- 1.1.4.2 Administrators shall be able to **monitor and moderate content** posted on the platform.
 
 <a name="user-interactions"></a>
 #### **1.1.5 User Interactions**
-- 1.1.5.1 Users shall be able to **communicate** through a built-in messaging system.
-- 1.1.5.2 The system shall allow users to **rate and review** each other after task completion.
+- 1.1.5.1 Registered users shall be able to **communicate**.
+- 1.1.5.2 Registered users shall be able to **rate and review** each other after task completion.
 
 <a name="personal-page"></a>
 #### **1.1.6 Personal Page**
-- 1.1.6.1 Each user shall have a **profile page** displaying their information and activity history.
-- 1.1.6.2 Users shall be able to **edit their personal information** and **privacy settings**.
-
-<a name="leaderboard"></a>
-#### **1.1.7 Leaderboard**
-- 1.1.7.1 The system shall feature a **leaderboard** showcasing top volunteers based on completed tasks and ratings.
-
-<a name="program"></a>
-#### **1.1.8 Program**
-- 1.1.8.1 The platform shall support the creation of **assistance programs** (e.g., weekly grocery runs) that users can subscribe to.
+- 1.1.6.1 Each user shall have a **profile page** displaying their information.
+- 1.1.6.2 Users shall be able to **edit their personal information**.
 
 <a name="feed"></a>
-#### **1.1.9 Feed**
-- 1.1.9.1 Users shall have a **personalized feed** displaying relevant assistance requests based on their location and past interactions.
-- 1.1.9.2 Users shall be able to **filter** requests by categories (e.g., grocery shopping, tutoring, home repairs).
+#### **1.1.7 Feed**
+- 1.1.7.1 Users shall have a **personalized feed** displaying relevant assistance requests.
+- 1.1.7.2 Users shall be able to **filter** requests.
+
+<a name="task-management"></a>
+#### **1.1.8 Task Management**
+- 1.1.8.1 Users must be able to create, edit, and delete help requests.
+- 1.1.8.2 Tasks must include: description, category, urgency level, time requirements, and location.
+- 1.1.8.3 Users must be able to categorize tasks (groceries, tutoring, repairs, etc.).
+- 1.1.8.4 Volunteers must be able to browse and search available tasks.
+- 1.1.8.5 Users must be able to track task status (posted, assigned, in-progress, completed).
+- 1.1.8.6 Users must be able to attach photos to task requests when relevant.
 
 <a name="system-requirements"></a>
 ## **1.2 System Requirements**
