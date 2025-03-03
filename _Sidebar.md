@@ -24,6 +24,10 @@
   - [Git Commands Guide](Git-Commands-Guide)
 - [Understanding Web Servers](Understanding-Web-Servers)
 
+# 📏Standards 
+- [Branch Naming Standard](Branch-Naming-Standard)
+- [Commit Message Standards](Commit-Message-Standards)
+
 # 📅 Meeting Notes
 - [Meeting Notes 1](Meeting-Notes-1)
 - [Meeting Notes 2](Meeting-Notes-2)
