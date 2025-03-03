@@ -32,17 +32,9 @@ Welcome to the Group8 wiki! This wiki provides documentation and guidelines for 
 
 
 ## 📌 Standards
+- [Branch Naming Standard](https://github.com/bounswe/bounswe2025group8/wiki/Branch-Naming-Standard)
+- [Commit Message Standards](https://github.com/bounswe/bounswe2025group8/wiki/Commit-Message-Standards)
 
-### Branch Naming Standard
-
-**Format:** `name/field/topic`  
-- **name**: Your first name or initials  
-- **field**: The area of work (e.g., `frontend`, `backend`, `docs`)  
-- **topic**: A brief description of the branch purpose (e.g., `login-page`)
-
-**Example:** `tom/frontend/login-page`
-
-This is the branch name format used in this project.
 
 ## 📌 Requirement Analysis
 - [Requirements](Requirements)
