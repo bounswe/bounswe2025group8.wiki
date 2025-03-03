@@ -52,3 +52,4 @@ This is the branch name format used in this project.
 ## 📌 Research
 - [Git and Version Control](https://github.com/bounswe/bounswe2025group8/wiki/Git-&-Version-Control)
 - [Git Commands Guide](https://github.com/bounswe/bounswe2025group8/wiki/Git-Commands-Guide)
+- [Understanding Web Servers](https://github.com/bounswe/bounswe2025group8/wiki/Understanding-Web-Servers)
