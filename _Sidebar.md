@@ -22,6 +22,7 @@
 - **Git**
   - [Git & Version Control](Git-&-Version-Control)
   - [Git Commands Guide](Git-Commands-Guide)
+- [Understanding Web Servers](Understanding-Web-Servers)
 
 # 📅 Meeting Notes
 - [Meeting Notes 1](Meeting-Notes-1)
