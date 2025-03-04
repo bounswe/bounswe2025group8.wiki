@@ -21,6 +21,7 @@
    - [Accessibility/Availability](#accessibilityavailability)
    - [Privacy](#privacy)
    - [UI/UX (Usability)](#uiux-usability)
+3. [Glossary](#glossary)
 
 ---
 
@@ -125,3 +126,33 @@
 - 2.4.1 The user interface shall prioritize **ease of use and intuitive navigation**.
 
 ---
+
+## Glossary
+
+* **Credentials**: Authentication information (e.g., username and password) used to verify a user's identity.
+
+* **Registered Users**: Individuals who have created an account on the platform, allowing them to access personalized features.
+
+* **Register**: The process of creating an account by providing necessary credentials and personal details.
+
+* **Log In**: The action of accessing a registered account by entering valid credentials.
+
+* **Guest User**: An unregistered visitor who can browse public assistance requests but has limited platform interactions.
+
+* **Public Assistance Requests**: Tasks or services posted on the platform that are visible to all users, including guest users.
+
+* **Post a Request**: The action of creating a new assistance request by providing task details and requirements.
+
+*  **Volunteer**: A user who offers to help with an assistance request posted by another user.
+
+* **Dashboard**: A personalized interface displaying user's current activities and past activities.
+
+* **Administrator**: A user with elevated privileges responsible for managing users, monitoring activities, and ensuring platform integrity.
+
+* **Feed**: A dynamic list of relevant assistance requests to users, allowing them to browse and select tasks.
+
+* **Notification**: Alerts or messages informing users about important updates, such as new requests, volunteer sign-ups, or task completions.
+
+* **Tags/Labels**: Keywords or categories assigned to assistance requests for better organization and searchability.
+
+* **Verification**: The process of confirming the authenticity of users or tasks to maintain trust and safety within the platform.
