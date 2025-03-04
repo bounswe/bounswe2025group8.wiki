@@ -15,7 +15,6 @@
      - [Notification](#notification)
      - [Search](#search)
      - [Labels](#labels)
-     - [Verification](#verification)
 2. [Non-Functional Requirements](#non-functional-requirements)
    - [Performance](#performance)
    - [Accessibility/Availability](#accessibilityavailability)
@@ -90,17 +89,11 @@
 <a name="search"></a>
 ### **1.2.2 Search**
 - 1.2.2.1 The system shall provide a **search function** allowing users to find assistance requests based on keywords, location, and category.
-- 1.2.2.2 The search function shall support **auto-suggestions** to improve usability.
 
 <a name="labels"></a>
 ### **1.2.3 Labels**
 - 1.2.3.1 Users shall be able to add **tags/labels** to their assistance requests to improve discoverability.
-- 1.2.3.2 The system shall allow filtering based on **popular labels** (e.g., "urgent," "long-term").
-
-<a name="verification"></a>
-### **1.2.4 Verification**
-- 1.2.4.1 The system shall implement a **verification process** for volunteers to enhance reliability.
-- 1.2.4.2 Verified users shall have a **special badge** displayed on their profiles.
+- 1.2.3.2 The system shall allow filtering based on **labels**.
 
 ---
 
