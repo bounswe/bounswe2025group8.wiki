@@ -18,6 +18,7 @@
 - **2.5** Should any part of the task information be kept hidden until a user is assigned to the task?
 - **2.6** What predefined task categories should be available (e.g., grocery shopping, tutoring, home repair, transportation, elderly care etc.)?
 - **2.7** Should users be able to create custom labels/tags or should there only be predefined categories?
+- **2.8** Should tasks expire automatically after a certain period, or should they remain active until manually completed or removed?
 
 ## 3. Volunteer Signup & Assignment
 
@@ -42,8 +43,9 @@
 ## 6. Communication & Notifications
 
 - **6.1** Should users be able to communicate via an in-app messaging system or should they be allowed to exchange contact information such as telephone number or e-mail?
-- **6.2** What types of notifications should be sent (e.g., new tasks, updates, reviews, reminders, achievements)?
-- **6.3** What notification preferences should users have available (e.g. customization for each notification type)?
+- **6.2** Should the system support attachments (e.g., images, documents) within the in-app messaging system?
+- **6.3** What types of notifications should be sent (e.g., new tasks, updates, reviews, reminders, achievements)?
+- **6.4** What notification preferences should users have available (e.g. customization for each notification type)?
 
 ## 7. Review & Rating System
 
@@ -66,6 +68,9 @@
 ## 9. Scalability & Performance
 
 - **9.1** How many users and tasks should the system be able to handle initially?
+- **9.2** What metrics should be monitored to assess system performance (e.g., response time, server load, downtime)?
+- **9.3** Should the platform support global scalability from launch, or will it be region-specific initially?
+
 
 ## 10. Admin & Moderation Features
 
