@@ -17,6 +17,7 @@
 - [Requirements](Requirements)
 - [Elicitation Questions](Elicitation-Questions)
 - [Scenarios](Scenarios)
+- [Customer Meeting](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Meeting)
 
 # 📚 Resources
 - **Git**
@@ -33,6 +34,7 @@
 - [Meeting Notes 2](Meeting-Notes-2)
 - [Meeting Notes 3](Meeting-Notes-3)
 - [Meeting Notes 4](Meeting-Notes-4)
+- [Customer Meeting](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Meeting)
 - [Meeting Notes Template](Meeting-Notes-Template)
 
 
