@@ -34,6 +34,7 @@
 - [Meeting Notes 2](Meeting-Notes-2)
 - [Meeting Notes 3](Meeting-Notes-3)
 - [Meeting Notes 4](Meeting-Notes-4)
+- [Meeting Notes 5](Meeting-Notes-5)
 - [Customer Meeting](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Meeting)
 - [Meeting Notes Template](Meeting-Notes-Template)
 
