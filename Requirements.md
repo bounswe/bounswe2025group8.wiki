@@ -10,7 +10,8 @@
      - [User Interactions](#user-interactions)
      - [Personal Page](#personal-page)
      - [Feed](#feed)
-     - [Task Management](#task-management)
+     - [Task Creation & Management](#task-creation-and-management)
+     - [Task Assignment & Completion](#task-assignment-and-completion)
    - [System Requirements](#system-requirements)
      - [Notification](#notification)
      - [Search](#search)
@@ -32,8 +33,8 @@
 
 <a name="registrationlogin"></a>
 #### **1.1.1 Registration/Login**
-- 1.1.1.1 Users shall be able to **register** using their credentials.
-- 1.1.1.2 Registered users shall be able to **log in** using their credentials.
+- 1.1.1.1 Users shall be able to **register** using their credentials. These credentials are: Name, surname, username, e-mail address and phone number.
+- 1.1.1.2 Registered users shall be able to **log in** using their e-mail address and password.
 - 1.1.1.3 Registered users shall have **password recovery** options available.
 
 <a name="guest-user"></a>
@@ -61,7 +62,7 @@
 
 <a name="personal-page"></a>
 #### **1.1.6 Personal Page**
-- 1.1.6.1 Each user shall have a **profile page** displaying their information.
+- 1.1.6.1 Each user shall have a **profile page** displaying their information. These informations are:Name, past and active tasks, average rating, total completed tasks and reviews. User location should not be on the profile page.
 - 1.1.6.2 Users shall be able to **edit their personal information**.
 
 <a name="feed"></a>
@@ -69,14 +70,24 @@
 - 1.1.7.1 Users shall have a **personalized feed** displaying relevant assistance requests.
 - 1.1.7.2 Users shall be able to **filter** requests.
 
-<a name="task-management"></a>
-#### **1.1.8 Task Management**
-- 1.1.8.1 Users must be able to create, edit, and delete help requests.
-- 1.1.8.2 Tasks must include: description, category, urgency level, time requirements, and location.
-- 1.1.8.3 Users must be able to categorize tasks (groceries, tutoring, repairs, etc.).
-- 1.1.8.4 Volunteers must be able to browse and search available tasks.
-- 1.1.8.5 Users must be able to track task status (posted, assigned, in-progress, completed).
-- 1.1.8.6 Users must be able to attach photos to task requests when relevant.
+<a name="task-creation-and-management"></a>
+#### **1.1.8 Task Creation & Management**
+- 1.1.8.1 Users shall be able to create, edit, and delete help requests.
+- 1.1.8.2 Tasks must include:  title, description, category, location, deadline, requirements, urgency level and volunteer number.
+- 1.1.8.3 Users shall be able to categorize tasks (groceries, tutoring, repairs, etc.).
+- 1.1.8.4 Volunteers shall be able to browse and search available tasks.
+- 1.1.8.5 Users shall be able to track task status (posted, assigned, in-progress, completed).
+- 1.1.8.6 Users shall be able to attach photos to task requests when relevant.
+- 1.1.8.7 Users shall be able to use auto-creation option for recurring tasks.
+- 1.1.8.8 Recurring tasks should not be re-created if no volunteers were assigned. Non-recurring tasks should expire on the deadline.
+
+<a name="task-assignment-and-completion"></a>
+#### **1.1.9 Task Assignment & Completion**
+- 1.1.9.1 Users shall only be able to see the exact location and phone number once they are assigned to the task.
+- 1.1.9.2 Requesters shall be able to confirm task completion.
+- 1.1.9.3 Requesters shall be able to select the assignee among volunteers.
+- 1.1.9.4 Requesters shall be able to change the assignee for a task after it was assigned to a volunteer.
+- 1.1.9.5 Users shall not be able to volunteer for a task once it has been assigned. However, if the assignment is canceled, the task shall become available for new volunteers.
 
 <a name="system-requirements"></a>
 ## **1.2 System Requirements**
