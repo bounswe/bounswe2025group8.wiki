@@ -112,23 +112,25 @@
 ## **2. Non-Functional Requirements**
 
 <a name="performance"></a>
-### **2.1 Performance**
-- 2.1.1 The system shall aim to provide a **responsive and scalable experience** for users.
-- 2.1.2 The system shall handle **varying levels of traffic efficiently**.
+### **2.1 Performance and Scalability**
+- 2.1.1 The system shall provide a responsive experience with page load times of under **2 seconds** for 95% of user requests, ensuring smooth interactions across devices.
+- 2.1.2 The system shall efficiently handle varying levels of traffic by supporting up to **5,000 concurrent users** and processing up to **500 requests per second** during peak hours.
+- 2.1.3 The system shall continuously monitor performance metrics—including average response time, server load, and downtime—to maintain optimal operation, targeting a minimum uptime of **99.9%**.
 
 <a name="accessibilityavailability"></a>
 ### **2.2 Accessibility/Availability**
-- 2.2.1 The platform shall be **accessible to a diverse range of users**, including those with disabilities.
-- 2.2.2 The system should aim for **high availability and minimal downtime**.
+- 2.2.1 The platform shall conform to **WCAG 2.1 Level AA** standards and ensure that at least **95%** of its pages are designed to be highly accessible to all users, including those with disabilities..
+- 2.2.2 The system shall maintain an availability target of **99.9%** uptime, which translates to no more than approximately **8.77 hours of downtime per year**.
 
 <a name="privacy"></a>
-### **2.3 Privacy**
-- 2.3.1 User data shall be **protected**.
+### **2.3 Privacy and Security**
+- 2.3.1 The platform shall comply with the **General Data Protection Regulation (GDPR)**, ensuring that all personal data is processed in a lawful, transparent, and purpose-specific manner.
+- 2.3.2 The platform shall adhere to the **Turkish Law on the Protection of Personal Data (KVKK)** by enforcing data minimization, ensuring data accuracy, and implementing robust security measures to prevent unauthorized access and data breaches.
+- 2.3.3 The platform shall present clear and comprehensive privacy policies that detail how user data is collected, stored, processed, and shared, ensuring transparency and user awareness.
 
 <a name="uiux-usability"></a>
 ### **2.4 UI/UX (Usability)**
-- 2.4.1 The user interface shall prioritize **ease of use and intuitive navigation**.
-
+- 2.4.1 The user interface shall be designed for maximum usability, featuring intuitive navigation and a clear presentation of critical information (such as task details and user ratings) to facilitate a seamless user experience
 ---
 
 ## Glossary
