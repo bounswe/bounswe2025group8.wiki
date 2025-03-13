@@ -48,7 +48,7 @@
 - 1.1.3.2 Registered users shall be able to **volunteer for available requests**.
 - 1.1.3.3 Registered users shall have access to a **dashboard** displaying their current activities and past activities.
 - 1.1.3.4 Requesters shall be able to cancel or update their tasks.
-
+- 1.1.3.5 Registered users should be able to enter location for tasks manually.
 
 <a name="administrator"></a>
 #### **1.1.4 Administrator**
@@ -100,6 +100,7 @@
 <a name="search"></a>
 ### **1.2.2 Search**
 - 1.2.2.1 The system shall provide a **search function** allowing users to find assistance requests based on keywords, location, and category.
+- 1.2.2.2 User profiles can be accessed through searching and filtering. Location and rating can be used as filters.
 
 <a name="labels"></a>
 ### **1.2.3 Labels**
