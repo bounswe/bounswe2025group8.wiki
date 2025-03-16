@@ -13,7 +13,7 @@
      - [Task Creation & Management](#task-creation-and-management)
      - [Task Assignment & Completion](#task-assignment-and-completion)
    - [System Requirements](#system-requirements)
-     - [Notification](#notification)
+     - [Communication & Notifications](#notifications)
      - [Search](#search)
      - [Labels](#labels)
      - [Review & Rating System](#review-and-rating-system)
@@ -96,15 +96,23 @@
 <a name="system-requirements"></a>
 ## **1.2 System Requirements**
 
-<a name="notification"></a>
-### **1.2.1 Notification**
+<a name="notifications"></a>
+### **1.2.1 Communication & Notifications**
 - 1.2.1.1 The system shall send **real-time notifications** when a user’s request is accepted or updated.
 - 1.2.1.2 Users shall have the ability to **customize notification settings** (e.g., email, push notifications).
+- 1.2.1.3 Users should be allowed to share their phone numbers only after a task has been assigned. A built-in chat feature is not required.
+- 1.2.1.4 Notifications should be sent for updates related to users, bookmarked users, tasks, and potentially specific categories.
+- 1.2.1.5 Notification settings should not be customizable by users.
+
 
 <a name="search"></a>
 ### **1.2.2 Search**
 - 1.2.2.1 The system shall provide a **search function** allowing users to find assistance requests based on keywords, location, and category.
 - 1.2.2.2 User profiles can be accessed through searching and filtering. Location and rating can be used as filters.
+- 1.2.2.3 The engagement metrics, including the number of created tasks, completed tasks, completion rate, and average rating, should be incorporated into the default task sorting criteria
+- 1.2.2.4 There should be an option to filter tasks by rating and a sorting feature.
+- 1.2.2.5 The task titles should be searchable.
+- 1.2.2.6 The default sorting should be based on a combination of criteria, including deadline, location, and the user's past activity. However, users should have the flexibility to customize the sorting criteria according to their preferences.
 
 <a name="labels"></a>
 ### **1.2.3 Labels**
