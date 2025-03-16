@@ -18,6 +18,7 @@
 - [Elicitation Questions](Elicitation-Questions)
 - [Scenarios](Scenarios)
 - [Customer Meeting](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Meeting)
+- [UML Class Diagram](https://github.com/bounswe/bounswe2025group8/wiki/UML-Class-Diagram)
 
 # 📚 Resources
 - **Git**
