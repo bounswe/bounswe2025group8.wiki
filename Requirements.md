@@ -52,7 +52,7 @@
 - 1.1.3.2 Registered users shall be able to **volunteer for available requests**.
 - 1.1.3.3 Registered users shall have access to a **dashboard** displaying their current activities and past activities.
 - 1.1.3.4 Requesters shall be able to cancel or update their tasks.
-- 1.1.3.5 Registered users should be able to enter location for tasks manually.
+- 1.1.3.5 Registered users shall be able to enter location for tasks manually.
 
 <a name="administrator"></a>
 #### **1.1.4 Administrator**
@@ -100,19 +100,19 @@
 ### **1.2.1 Communication & Notifications**
 - 1.2.1.1 The system shall send **real-time notifications** when a user’s request is accepted or updated.
 - 1.2.1.2 Users shall have the ability to **customize notification settings** (e.g., email, push notifications).
-- 1.2.1.3 Users should be allowed to share their phone numbers only after a task has been assigned. A built-in chat feature is not required.
-- 1.2.1.4 Notifications should be sent for updates related to users, bookmarked users, tasks, and potentially specific categories.
-- 1.2.1.5 Notification settings should not be customizable by users.
+- 1.2.1.3 Users shall be allowed to share their phone numbers only after a task has been assigned. A built-in chat feature is not required.
+- 1.2.1.4 Notifications shall be sent for updates related to users, bookmarked users, tasks, and potentially specific categories.
+- 1.2.1.5 Notification settings shall not be customizable by users.
 
 
 <a name="search"></a>
 ### **1.2.2 Search**
 - 1.2.2.1 The system shall provide a **search function** allowing users to find assistance requests based on keywords, location, and category.
 - 1.2.2.2 User profiles can be accessed through searching and filtering. Location and rating can be used as filters.
-- 1.2.2.3 The engagement metrics, including the number of created tasks, completed tasks, completion rate, and average rating, should be incorporated into the default task sorting criteria
-- 1.2.2.4 There should be an option to filter tasks by rating and a sorting feature.
-- 1.2.2.5 The task titles should be searchable.
-- 1.2.2.6 The default sorting should be based on a combination of criteria, including deadline, location, and the user's past activity. However, users should have the flexibility to customize the sorting criteria according to their preferences.
+- 1.2.2.3 The engagement metrics, including the number of created tasks, completed tasks, completion rate, and average rating, shall be incorporated into the default task sorting criteria
+- 1.2.2.4 There shall be an option to filter tasks by rating and a sorting feature.
+- 1.2.2.5 The task titles shall be searchable.
+- 1.2.2.6 The default sorting shall be based on a combination of criteria, including deadline, location, and the user's past activity. However, users shall have the flexibility to customize the sorting criteria according to their preferences.
 
 <a name="labels"></a>
 ### **1.2.3 Labels**
