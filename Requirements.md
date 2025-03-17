@@ -44,11 +44,11 @@
 <a name="guest-user"></a>
 #### **1.1.2 Guest User**
 - 1.1.2.1 Guest users shall be able to **view public assistance requests** but cannot interact with them.
-- 1.1.2.2 To **post a request** or **volunteer**, users must **register and log in**.
+- 1.1.2.2 To **post a request** or **volunteer**, users shall **register and log in**.
 
 <a name="registered-user"></a>
 #### **1.1.3 Registered User**
-- 1.1.3.1 Registered users shall be able to **post new assistance requests**.
+- 1.1.3.1 Registered users shall be able to create, edit, and delete assistance requests.
 - 1.1.3.2 Registered users shall be able to **volunteer for available requests**.
 - 1.1.3.3 Registered users shall have access to a **dashboard** displaying their current activities and past activities.
 - 1.1.3.4 Requesters shall be able to cancel or update their tasks.
@@ -66,24 +66,23 @@
 
 <a name="personal-page"></a>
 #### **1.1.6 Personal Page**
-- 1.1.6.1 Each user shall have a **profile page** displaying their information. These informations are:Name, past and active tasks, average rating, total completed tasks and reviews. User location should not be on the profile page.
+- 1.1.6.1 The system shall display each user’s essential information -including name, past and active tasks, average rating, total completed tasks, and reviews- without revealing the user’s location.
 - 1.1.6.2 Users shall be able to **edit their personal information**.
 
 <a name="feed"></a>
 #### **1.1.7 Feed**
 - 1.1.7.1 Users shall have a **personalized feed** displaying relevant assistance requests.
-- 1.1.7.2 Users shall be able to **filter** requests.
+- 1.1.7.2 Users shall be able to filter assistance requests based on relevant criteria (e.g., category, location, urgency) to facilitate easy discovery.
 
 <a name="task-creation-and-management"></a>
 #### **1.1.8 Task Creation & Management**
-- 1.1.8.1 Users shall be able to create, edit, and delete help requests.
-- 1.1.8.2 Tasks must include:  title, description, category, location, deadline, requirements, urgency level and volunteer number.
-- 1.1.8.3 Users shall be able to categorize tasks (groceries, tutoring, repairs, etc.).
-- 1.1.8.4 Volunteers shall be able to browse and search available tasks.
-- 1.1.8.5 Users shall be able to track task status (posted, assigned, in-progress, completed).
-- 1.1.8.6 Users shall be able to attach photos to task requests when relevant.
-- 1.1.8.7 Users shall be able to use auto-creation option for recurring tasks.
-- 1.1.8.8 Recurring tasks should not be re-created if no volunteers were assigned. Non-recurring tasks should expire on the deadline.
+- 1.1.8.1 Tasks shall include:  title, description, category, location, deadline, requirements, urgency level and volunteer number.
+- 1.1.8.2 Users shall be able to categorize tasks (groceries, tutoring, repairs, etc.).
+- 1.1.8.3 Volunteers shall be able to browse and search available tasks.
+- 1.1.8.4 Users shall be able to track task status (posted, assigned, in-progress, completed).
+- 1.1.8.5 Users shall be able to attach photos to task requests when relevant.
+- 1.1.8.6 Users shall be able to use auto-creation option for recurring tasks.
+- 1.1.8.7 Recurring tasks should not be re-created if no volunteers were assigned. Non-recurring tasks should expire on the deadline.
 
 <a name="task-assignment-and-completion"></a>
 #### **1.1.9 Task Assignment & Completion**
@@ -201,3 +200,5 @@
 * **Tags/Labels**: Keywords or categories assigned to assistance requests for better organization and searchability.
 
 * **Verification**: The process of confirming the authenticity of users or tasks to maintain trust and safety within the platform.
+
+* **Requester**: Any registered user who creates or posts assistance requests.
