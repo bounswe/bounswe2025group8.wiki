@@ -108,7 +108,7 @@
 <a name="search"></a>
 ### **1.2.2 Search**
 - 1.2.2.1 The system shall provide a **search function** allowing users to find assistance requests based on keywords, location, and category.
-- 1.2.2.2 User profiles can be accessed through searching and filtering. Location and rating can be used as filters.
+- 1.2.2.2 User profiles shall be accessed through searching and filtering. Location and rating shall be used as filters.
 - 1.2.2.3 The engagement metrics, including the number of created tasks, completed tasks, completion rate, and average rating, shall be incorporated into the default task sorting criteria
 - 1.2.2.4 There shall be an option to filter tasks by rating and a sorting feature.
 - 1.2.2.5 The task titles shall be searchable.
