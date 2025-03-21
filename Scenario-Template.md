@@ -1,0 +1,36 @@
+## 🧩 Scenario Title
+
+
+### 🎭 **Actors**
+
+- **[Role]**: [Name] (Age: [Age], Location: [City, Country], Job: [Occupation])
+- *(Add more actors if needed)*
+
+---
+
+### ✅ **Preconditions**
+
+- [Any necessary setup or context is met]
+
+---
+
+### 🧭 **Main Flow (Steps)**
+
+1. [User navigates to a specific feature or page]
+2. [User performs an action (e.g., fills in a form)]
+3. [System reacts – sends notifications, updates data, etc.]
+4. [Other users (e.g., volunteers) interact if needed]
+5. [Final outcome is achieved (e.g., delivery, post shared)]
+
+---
+
+### 🧾 **Postconditions / Outcome**
+
+- ✅ [User's goal's result is finalized]
+
+---
+
+### 📌 **Related Requirements**
+
+- *(List any requirement numbers this scenario fulfills. 
+Do not forget to attach them as links to the requirements page, so if a person click the requirement that your scenario is covering they should be easily able to see which requirement that corresponds to.)*
