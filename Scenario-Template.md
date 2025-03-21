@@ -3,8 +3,16 @@
 
 ### 🎭 **Actors**
 
-- **[Role]**: [Name] (Age: [Age], Location: [City, Country], Job: [Occupation])
+- **[Role]**: [Name]  
+  - **Age**: [Age]  
+  - **Location**: [City, Country]  
+  - **Job**: [Occupation]  
+  - **Situation**: [Describe the user's current situation. e.g., "Bob has this problem, he wants to solve it. He tried this and this..."]  
+  - **Goal**: [What the actor hopes to achieve, e.g., "Finding a volunteer to help him in..."]
+
 - *(Add more actors if needed)*
+
+---
 
 ---
 
