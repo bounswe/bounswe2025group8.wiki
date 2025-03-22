@@ -1,4 +1,4 @@
-![UseCaseDiagramDraft](https://github.com/user-attachments/assets/fa2e7ba8-fb3b-4d97-8911-83bf5937d48f)
+![UseCaseDiagramDraft](https://github.com/user-attachments/assets/9c2d6bf4-c004-457a-b9ad-3b01e9e76979)
 
 Below is the **PlantUML code** used to generate the **Use Case Diagram**:
 
@@ -10,7 +10,7 @@ actor "Guest User" as GuestUser
 actor "Registered User" as RegisteredUser
 actor "Administrator" as Admin
 
-rectangle USECASES {
+rectangle "Neighborhood Assistance Board" {
     usecase "Register" as UC1
     usecase "Log in" as UC21
     usecase "Log Out" as UC22
