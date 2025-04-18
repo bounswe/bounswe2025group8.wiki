@@ -15,16 +15,16 @@
 ## 🧭 **Main Flow (Steps)**
 1. Maria navigates to the login page and clicks on the "Forgot Password" link (Requirement 1.1.1.3).
 2. Maria submits her password recovery request by:
-  * Entering her registered email address (Requirement 1.1.1.1).
-  * Clicking the "Reset Password" button.
+   * Entering her registered email address (Requirement 1.1.1.1).
+   * Clicking the "Reset Password" button.
 3. The system processes the request by:
-  * Verifying the email exists in the database.
-  * Generating a secure password reset link.
-  * Sending a notification with the reset link to Maria's email (Requirement 1.2.1.1).
+   * Verifying the email exists in the database.
+   * Generating a secure password reset link.
+   * Sending a notification with the reset link to Maria's email (Requirement 1.2.1.1).
 4. Maria completes the password reset process by:
-  * Clicking the reset link in her email.
-  * Creating a new password on the secure reset page (Requirement 2.3.1).
-  * Submitting the form to confirm her new password.
+   * Clicking the reset link in her email.
+   * Creating a new password on the secure reset page (Requirement 2.3.1).
+   * Submitting the form to confirm her new password.
 5. The system updates Maria's credentials and displays a success message (Requirement 1.1.1.2).
 
 ## 🧾 **Postconditions / Outcome**
