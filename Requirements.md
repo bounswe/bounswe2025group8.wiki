@@ -1,7 +1,9 @@
 # Neighborhood Assistance Board - Requirements
 
 ## **Table of Contents**
-1. [Functional Requirements](#functional-requirements)
+- [Revision History](#revision-history)
+- [Introduction](#intro)
+- [1. Functional Requirements](#functional-requirements)
    - [User Requirements](#user-requirements)
      - [Registration/Login](#registrationlogin)
      - [Guest User](#guest-user)
@@ -20,14 +22,41 @@
      - [Admin & Moderation Features](#admin-and-moderation-features)
      - [Payments & Monetization](#payments-and-monetization)
      - [Bookmarking](#bookmarking)
-2. [Non-Functional Requirements](#non-functional-requirements)
+- [2. Non-Functional Requirements](#non-functional-requirements)
    - [Performance](#performance)
    - [Accessibility/Availability](#accessibilityavailability)
    - [Privacy](#privacy)
    - [UI/UX (Usability)](#uiux-usability)
-3. [Glossary](#glossary)
+- [Glossary](#glossary)
 
 ---
+<a name="revision-history"></a>
+## **Revision History**
+
+| **Date**     | **Description**                                                                                                                                                     | **Author**             | **Commit ID** |
+|--------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|----------------|
+| Apr 19       | Add Revision History Table and an Introduction subsection                                                                                                                      | sonwezali              | []()         |
+| Mar 17       | Update the requirements according to feedback                                                                                                                      | sonwezali              | [d5ef63b](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/d5ef63b016e7553888240d5b733411ceae07356d)         |
+| Mar 17       | Updated Requirements (markdown)                                                                                                                                     | musakaangny            | [89e42ac](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/89e42ac0913466129daed1b8dcb96904d0fb975f)         |
+| Mar 17       | Some correction in functional requirements                                                                                                                          | musakaangny            | [871ed6e](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/871ed6eeb70f2c3fafe73713f71e834a02c72b7e)         |
+| Mar 17       | All changes in functional requirement are completed.                                                                                                                | musakaangny            | [636b18b](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/636b18b44b9579ed026d6b6ae1805547a1b1d5ad)         |
+| Mar 15       | "Review & Rating System", "Admin & Moderation Features", "Payments & Monetization" and "Bookmarking" parts are added under section 1.2.                           | ebruzocaki             | [923b0a2](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/923b0a2810aff52d0eab1921d234fd1bd71c2d24)         |
+| Mar 13       | Changes made in 1.1 and 2.2.                                                                                                                                        | musakaangny            | [1107cf9](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/1107cf971e626355cda9f988f1e88093dc1c14c3)         |
+| Mar 9        | Change non-functional requirements                                                                                                                                   | uveysyademir           | [1f298ed](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/1f298ed6062af9e8af8c82028f82d12270949e93)         |
+| Mar 7        | Additions and edits according to customer meeting                                                                                                                   | erayyuklu              | [cc8e6f6](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/cc8e6f661c233581ecbc6b4186db4306aea9b19c)         |
+| Mar 4        | Updated Requirements (markdown)                                                                                                                                     | musakaangny            | [ce491bc](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/ce491bc2fca30150c3dde9312dcc568dd8a67ddf)         |
+| Mar 4        | Added the first draft of the glossary                                                                                                                               | aahmeterensal          | [868bb8f](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/868bb8fed4b04db3761f0b8ea06ab6852de442c2)         |
+| Feb 28       | Edits on User Requirements                                                                                                                                          | erayyuklu              | [6b258ea](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/6b258ea01324f89c86e1bcd7f6409ca36f63482a)         |
+| Feb 28       | Added the draft version of requirements                                                                                                                             | sonwezali              | [f45aecd](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/f45aecde60de0fc400305c14e86465acf29d9d20)         |
+
+<a name="intro"></a>
+## Introduction
+
+The **Neighborhood Assistance Board** is a community-driven web and mobile platform designed to connect individuals who need help with those willing to offer assistance. It empowers registered users to post and manage various types of assistance requests—such as grocery shopping, tutoring, or minor repairs—and enables volunteers to browse, accept, and complete tasks based on their availability and location.
+
+The platform prioritizes accessibility, trust, and usability, with features like personalized feeds, volunteer tracking, ratings and reviews, and privacy-preserving communication. It also supports community-based moderation and task categorization to enhance safety and relevance.
+
+This document outlines the complete set of functional and non-functional requirements that guide the development of the system. 
 
 <a name="functional-requirements"></a>
 ## **1. Functional Requirements**
