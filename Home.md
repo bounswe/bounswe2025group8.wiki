@@ -1,13 +1,8 @@
 # BounSWE2025 - Group8 Wiki Main Page
 
-Welcome to the Group8 wiki! This wiki provides documentation and guidelines for contributors.
+We are Computer Engineering students at Boğaziçi University and this repository is our project repository for the course CMPE352 - Fundamentals of Software Engineering.
 
-## 📌 Table of Contents
-- [Overview](wiki/Overview)
-- [Development Guidelines](wiki/Development-Guidelines)
-- [Team Contributions](wiki/Team-Contributions)
-
-## 📌 Team Contributions
+## ✨ Team
 
 | Name  | Bio Link  | Efforts Link  |
 |-------|----------|--------------|
@@ -24,28 +19,32 @@ Welcome to the Group8 wiki! This wiki provides documentation and guidelines for 
 | Batuhan Büber | [Bio](wiki/Personal-Wiki-‐Batuhan) | [Efforts](wiki/Batuhan--Efforts) |
 
 
-## 📌 Meeting Notes
+## 💭 Meeting Notes
 - [Meeting #1](wiki/Meeting-Notes-1)
 - [Meeting #2](wiki/Meeting-Notes-2)
 - [Meeting #3](wiki/Meeting-Notes-3)
 - [Meeting #4](wiki/Meeting-Notes-4)
+- [Customer Meeting](wiki/Customer-Meeting)
 - [Meeting #5](wiki/Meeting-Notes-5)
 - [Meeting #6](wiki/Meeting-Notes-6)
 - [Meeting #7](wiki/Meeting-Notes-7)
 - [Meeting #8](wiki/Meeting-Notes-8)
 
 
-## 📌 Standards
+## 🌐 Git Standards
 - [Branch Naming Standard](https://github.com/bounswe/bounswe2025group8/wiki/Branch-Naming-Standard)
 - [Commit Message Standards](https://github.com/bounswe/bounswe2025group8/wiki/Commit-Message-Standards)
 
-
-## 📌 Requirement Analysis
-- [Requirements](Requirements)
-- [Elicitation Questions](Elicitation-Questions)
-- [Scenarios](Scenarios)
-
-## 📌 Research
+## 💾 Research
 - [Git and Version Control](https://github.com/bounswe/bounswe2025group8/wiki/Git-&-Version-Control)
 - [Git Commands Guide](https://github.com/bounswe/bounswe2025group8/wiki/Git-Commands-Guide)
 - [Understanding Web Servers](https://github.com/bounswe/bounswe2025group8/wiki/Understanding-Web-Servers)
+
+## 🔬 Requirement Analysis
+- [Requirements](Requirements)
+- [Elicitation Questions](Elicitation-Questions)
+
+## 📊 Diagrams
+- [UML Class Diagram](UML-Class-Diagram)
+- [UML Use Case Diagram](Use-Case-Diagram)
+- [UML Sequence Diagrams](Sequence-Diagram)
