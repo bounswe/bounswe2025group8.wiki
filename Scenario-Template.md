@@ -23,6 +23,8 @@
 ---
 
 ### 🧭 **Main Flow (Steps)**
+- *(List any requirement numbers this scenario fulfills next to the step that requirement being satisfied. 
+Do not forget to attach them as links to the requirements page, so if a person click the requirement that your scenario is covering they should be easily able to see which requirement that corresponds to.)*
 
 1. [User navigates to a specific feature or page]
 2. [User performs an action (e.g., fills in a form)]
@@ -38,7 +40,3 @@
 
 ---
 
-### 📌 **Related Requirements**
-
-- *(List any requirement numbers this scenario fulfills. 
-Do not forget to attach them as links to the requirements page, so if a person click the requirement that your scenario is covering they should be easily able to see which requirement that corresponds to.)*
