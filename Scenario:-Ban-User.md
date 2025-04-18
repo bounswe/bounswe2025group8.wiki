@@ -45,5 +45,4 @@
 - ✅ Bob’s account is suspended: he cannot log in or post.  
 - ✅ Alice sees Bob’s status as **“Banned”** in the admin panel.
 
----
 
