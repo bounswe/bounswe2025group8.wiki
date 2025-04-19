@@ -1,0 +1,35 @@
+📅 Week 1
+| Task Name               | Duration | Result     |
+|-------------------------|----------|------------|
+| Attending Meeting 1  | 60m | Completed  |
+| Attending Meeting 2  | 60m | Completed  |
+| Attending Meeting 3  | 60m | Completed  |
+| Creating Personal Wiki Page | 30m      | Completed  | 
+| Creating Channels in Slack | 20m      | Completed  |
+
+📅 Week 2
+| Task Name               | Duration | Result     |
+|-------------------------|----------|------------|
+| Creating Functional Requirements | 120m      | Completed  |
+| Attend Sub-Group Meeting - Functional Requirement Analysis | 120m | Completed
+| Attend Sub-Group Meeting - Elicitation Questions | 80m | Completed
+| Attending Meeting 4  | 60m | Completed  |
+
+📅 Week 3
+| Task Name               | Duration | Result     |
+|-------------------------|----------|------------|
+| Creating Meeting-5 Agenda | 15m | Completed |
+| Attending Customer Meeting | 90m | Completed |
+| Updating Requirements Page | 60m | Completed  |
+
+📅 Week 4
+| Task Name               | Duration | Result     |
+|-------------------------|----------|------------|
+| Updating Functional Requirements | 80m | Completed |
+
+📅 Week 5
+| Task Name               | Duration | Result     |
+|-------------------------|----------|------------|
+| Taking Meeting-7 Notes | 80m | Completed |
+| Adding Meeting-7 Notes to Wiki | 25m | Completed |
+| Creating a issues discussed in Meeting-7 | 80m | Completed|
