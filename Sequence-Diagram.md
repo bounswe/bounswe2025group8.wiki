@@ -11,3 +11,8 @@
 - [**Scenario:** Register](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Register)
 ![Register](https://github.com/user-attachments/assets/7eea7b4a-fa7f-4a32-8257-d27d2d35f88d)
 
+- [**Scenario:** Select Assignee](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Select-Assignee)
+
+![sequence_diagram_select_assignee](https://github.com/user-attachments/assets/78a359bb-b60c-4411-86e5-eb155b503a10)
+
+
