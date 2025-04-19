@@ -82,6 +82,7 @@
 
 <details>
 <summary>Week 9 </summary>
+
 | Task Name               | Duration | Result     |
 |-------------------------|----------|------------|
 | Creating Sequence Diagram | 60 min | Completed |
