@@ -27,7 +27,7 @@ This scenario describes how a registered user can update the details of a previo
 2. She selects the specific request titled **"Help Organizing Elderly Care Seminar"**.
 3. She clicks the **"Edit"** button to modify the request.
 4. Aylin updates the following fields:
-    - **Location**: from _"Istanbul Central Park"_ → _"Kadıköy Cultural Center"_
+    - **Location**: from _"Bogazici University North Campus"_ → _"Bogazici University Kandilli Campus"_
     - **Number of Volunteers**: from _2_ → _3_
 5. Aylin reviews the updated request details.
 6. She clicks the **"Save Changes"** button.
