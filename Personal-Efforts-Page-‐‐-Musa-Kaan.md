@@ -52,3 +52,38 @@
 | Taking Meeting-7 Notes | 80m | Completed |
 | Adding Meeting-7 Notes to Wiki | 25m | Completed |
 | Creating a issues discussed in Meeting-7 | 80m | Completed|
+
+</details>
+
+<details>
+<summary>Week 6</summary>
+| Task Name               | Duration | Result     |
+|-------------------------|----------|------------|
+| Creating a Scenario | 50m | Completed |
+
+</details>
+
+<details>
+<summary>Week 7 </summary>
+
+| Task Name               | Duration | Result     |
+|-------------------------|----------|------------|
+
+</details>
+
+<details>
+<summary>Week 8 </summary>
+
+| Task Name               | Duration | Result     |
+|-------------------------|----------|------------|
+| Creating Sequence Diagram | 60 min | Completed |
+
+</details>
+
+<details>
+<summary>Week 9 </summary>
+| Task Name               | Duration | Result     |
+|-------------------------|----------|------------|
+| Creating Sequence Diagram | 60 min | Completed |
+| Creating Personal Efforts Page | 80 min | Completed |
+| Attending Meeting 8 | 60m | Completed |
