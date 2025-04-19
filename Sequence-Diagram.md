@@ -16,8 +16,10 @@
 
 - [**Scenario:** Attach Photo to Task](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Attach-Photo-to-Task)
 ![plantumlDiagramAttachPhoto](https://github.com/user-attachments/assets/ce0b6adb-11d5-4d31-8418-0610acf8c45d)
+
 - [**Scenario:** Cancel Assistance Request](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Cancel-Assistance-Request)
 ![cancel_request](https://github.com/user-attachments/assets/dbc0152e-78c5-4509-b2c3-e6c65f4092c8)
 
-
+- [**Scenario:** Change Profile Information](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Change-Profile-Information)
+![change_profile_information](https://github.com/user-attachments/assets/ae6689b9-89e5-4ee2-90d5-54b2f0ffd73c)
 
