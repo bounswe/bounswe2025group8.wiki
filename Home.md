@@ -12,7 +12,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 | Alperen Garip| [Bio](wiki/Personal-Wiki-‐Alperen) | [Efforts](wiki/Alperen--Efforts) |
 | Ali Sönmez| [Bio](wiki/Personal-Wiki-‐Ali) | [Efforts](wiki/Ali--Efforts) |
 | Ebru Özçakı| [Bio](wiki/Personal-Wiki-‐Ebru) | [Efforts](wiki/Ebru--Efforts) |
-| Musa Kaan Güney | [Bio](wiki/Personal-Wiki-‐Musa) | [Efforts](wiki/Musa--Efforts) |
+| Musa Kaan Güney | [Bio](wiki/Personal-Wiki-‐Musa) | [Efforts](wiki/Musa-Kaan-Efforts) |
 | Salih Erdem Koçak| [Bio](wiki/Personal-Wiki-‐Erdem) | [Efforts](wiki/Erdem--Efforts) |
 | Abdullah Rüzgar | [Bio](wiki/Personal-Wiki-‐Abdullah) | [Efforts](wiki/Abdullah--Efforts) |
 | Üveys Aydemir | [Bio](wiki/Personal-Wiki-‐Üveys) | [Efforts](wiki/Üveys--Efforts) |
