@@ -19,6 +19,7 @@
 | Task Name               | Duration | Result     |
 |-------------------------|----------|------------|
 | Creating Meeting-5 Agenda | 15m | Completed |
+| Attending Meeting 5  | 60m | Completed  |
 | Attending Customer Meeting | 90m | Completed |
 | Updating Requirements Page | 60m | Completed  |
 
