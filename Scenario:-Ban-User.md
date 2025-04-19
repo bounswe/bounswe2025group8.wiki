@@ -5,7 +5,7 @@
 - **Community Administrator**: Alice  
   - **Age**: 35  
   - **Location**: Boston, USA  
-  - **Job**: Community Admin  
+  - **Job**: English Teacher
   - **Situation**: Alice has seen multiple reports that a member is spamming the feed with irrelevant posts.  
   - **Goal**: Remove the spamming user’s access to keep the community safe and on‑topic.
 
