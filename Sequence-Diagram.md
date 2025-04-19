@@ -1,4 +1,3 @@
-![Sequence diagram](https://github.com/user-attachments/assets/1ff30860-d33b-45d1-ae14-f726b5a8e87f)
 ![image](https://github.com/user-attachments/assets/df7b91b9-8aa6-4fa2-a999-a1e5c124cb98)
 
 
@@ -15,4 +14,6 @@
 
 ![sequence_diagram_select_assignee](https://github.com/user-attachments/assets/78a359bb-b60c-4411-86e5-eb155b503a10)
 
+- [**Scenario:** Attach Photo to Task](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Attach-Photo-to-Task)
+![plantumlDiagramAttachPhoto](https://github.com/user-attachments/assets/ce0b6adb-11d5-4d31-8418-0610acf8c45d)
 
