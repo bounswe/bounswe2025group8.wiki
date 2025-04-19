@@ -57,19 +57,13 @@
 
 <details>
 <summary>Week 6</summary>
+
 | Task Name               | Duration | Result     |
 |-------------------------|----------|------------|
 | Creating a Scenario | 50m | Completed |
 
 </details>
 
-<details>
-<summary>Week 7 </summary>
-
-| Task Name               | Duration | Result     |
-|-------------------------|----------|------------|
-
-</details>
 
 <details>
 <summary>Week 8 </summary>
