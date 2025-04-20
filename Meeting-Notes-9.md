@@ -45,7 +45,7 @@
 | 6 | Fix diagrams according to the feedback | Eray, Ebru | 21 Apr 2025 |
 | 7 | Collected and stored the scenarios and Sequence Diagrams | Musa | 21 Apr 2025 |
 | 8 | Each team to agree on its tech stack | Everyone | 23 Apr 2025 |
-| 9 | Complete the UX Design | Batuhan, Ahmet Eren | 23 Apr 2025 |
+| 9 | Complete the UI/UX Design | Batuhan, Ahmet Eren | 23 Apr 2025 |
 | 10 | Research and select a Docker image / compose setup for the project | Eray, Abdullah | 23 Apr 2025 |
 | 11 | Configure the GitHub Projects page | Ebru | Ongoing |
 
