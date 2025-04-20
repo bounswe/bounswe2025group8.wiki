@@ -23,3 +23,5 @@
 - [**Scenario:** Change Profile Information](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Change-Profile-Information)
 ![change_profile_information](https://github.com/user-attachments/assets/ae6689b9-89e5-4ee2-90d5-54b2f0ffd73c)
 
+- [**Scenario:** Confirm Task Completion](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Confirm-Task-Completion)
+![confirm_task_completion](https://github.com/user-attachments/assets/5bfcef90-326d-4f72-923c-7c0671613278)
