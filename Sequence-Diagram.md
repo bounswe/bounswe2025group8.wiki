@@ -25,3 +25,6 @@
 
 - [**Scenario:** Confirm Task Completion](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Confirm-Task-Completion)
 ![confirm_task_completion](https://github.com/user-attachments/assets/5bfcef90-326d-4f72-923c-7c0671613278)
+
+- [**Scenario:** Rate and Review](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Rate-and-Review)
+![SD_Rate_and_Review](https://github.com/user-attachments/assets/df4192e7-9c86-4026-afa1-eff1ff897c3b)
