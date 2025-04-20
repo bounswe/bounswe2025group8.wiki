@@ -29,6 +29,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 - [Meeting #6](wiki/Meeting-Notes-6)
 - [Meeting #7](wiki/Meeting-Notes-7)
 - [Meeting #8](wiki/Meeting-Notes-8)
+- [Meeting #9](wiki/Meeting-Notes-9)
 
 
 ## 🌐 Git Standards
