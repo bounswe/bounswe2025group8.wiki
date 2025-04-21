@@ -82,3 +82,12 @@
 | Creating Sequence Diagram | 60 min | Completed |
 | Creating Personal Efforts Page | 80 min | Completed |
 | Attending Meeting 8 | 60m | Completed |
+
+</details>
+
+<details>
+<summary>Week 10 </summary>
+
+| Task Name               | Duration | Result     |
+|-------------------------|----------|------------|
+| Keeping Scenarios and Sequence Diagrams in Organized Way | 60 min | Completed |
