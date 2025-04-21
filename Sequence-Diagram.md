@@ -29,3 +29,6 @@
 
 - [**Scenario:** Rate and Review](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Rate-and-Review)
 ![SD_Rate_and_Review](https://github.com/user-attachments/assets/df4192e7-9c86-4026-afa1-eff1ff897c3b)
+
+- [**Scenario:** Ban User](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Ban-User)
+![ban_user](https://github.com/user-attachments/assets/9b18d365-a7bf-4be5-a71b-09342f3c7e56)
