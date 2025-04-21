@@ -4,6 +4,7 @@
 - **API Framework**: Django REST Framework for RESTful API services  
 - **Database**: PostgreSQL for data storage  
 - **Authentication**: JWT (JSON Web Token) implementation  
+- **API Testing**: Postman for endpoint testing and validation
 
 ## 🧱 Development Standards
 - All team members will install identical Django and PostgreSQL versions  
