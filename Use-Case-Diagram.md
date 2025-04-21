@@ -1,4 +1,5 @@
-![UseCaseDiagramDraft](https://github.com/user-attachments/assets/9c2d6bf4-c004-457a-b9ad-3b01e9e76979)
+![UseCaseDiagram21_04_2025_6pm](https://github.com/user-attachments/assets/bc553ca3-4000-4833-acc3-b0db4bf14fe6)
+
 
 Below is the **PlantUML code** used to generate the **Use Case Diagram**:
 
@@ -50,7 +51,6 @@ UC4 <.. UC13 : <<Extends>>
 UC20 <.. UC5 : <<Extends>>
 UC20 <.. UC8 : <<Extends>>
 UC8 <.. UC16 : <<Extends>>
-UC8 <.. UC5 : <<Extends>>
 UC20 <.. UC10 : <<Extends>>
 UC16 <.. UC17 : <<Extends>>
 UC21 <.. UC18 : <<Extends>>
