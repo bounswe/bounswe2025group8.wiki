@@ -91,3 +91,4 @@
 | Task Name               | Duration | Result     |
 |-------------------------|----------|------------|
 | Keeping Scenarios and Sequence Diagrams in Organized Way | 60 min | Completed |
+| Attending Frontend Team Meeting | 30 min | Completed |
