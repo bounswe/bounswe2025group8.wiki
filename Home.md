@@ -135,7 +135,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
    <summary>Update Assistance Request</summary>
 
    - [Update Assistance Request - Scenario](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Update-Assistance-Request)
-   - [Update Assistance Request - Sequence Diagram](https://github.com/user-attachments/assets/78c72b54-375c-4304-a079-b11da524f344)
+   - [Update Assistance Request - Sequence Diagram](https://github.com/user-attachments/assets/507daab3-850b-4d63-9281-f953350d7433)
 
    </details>
 
