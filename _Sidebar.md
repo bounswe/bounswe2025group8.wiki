@@ -133,6 +133,8 @@
 - [Meeting Notes 7](Meeting-Notes-7)
 - [Meeting Notes 8](Meeting-Notes-8)
 - [Meeting Notes 9](Meeting-Notes-9)
+- [Backend Meeting 1](Backend-Group-Meeting-Notes-‐-1)
+- [Frontend Meeting 1](Frontend-Group-Meeting-Notes-‐-1)
 - [Customer Meeting](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Meeting)
 - [Meeting Notes Template](Meeting-Notes-Template)
 
