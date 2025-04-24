@@ -19,14 +19,18 @@ I like to do research in privacy preserving applications.
 
 # Skills
 
-<ul>
-<li>
-Solidity
-</li>
-<li>
-Circom
-</li>
-</ul>
+- Solidity  
+- Circom  
+- Rust  
+- Python  
+- Java
+
+# Seminars
+
+I have had the change to do the following seminars which could give a better information about me:
+
+- [Cryptographic Proof Systems](https://www.youtube.com/watch?v=PG45hRwsLMc&t=553s)
+- [Isogeny Based Cryptography](https://www.youtube.com/watch?v=vNc9svEBCf0&t=546s)
 
 # Contact Information
 <ul>
