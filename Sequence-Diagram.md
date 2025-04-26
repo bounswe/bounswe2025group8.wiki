@@ -15,7 +15,9 @@
 ![sequence_diagram_select_assignee](https://github.com/user-attachments/assets/78a359bb-b60c-4411-86e5-eb155b503a10)
 
 - [**Scenario:** Attach Photo to Task](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Attach-Photo-to-Task)
-![attachingPhoto](https://github.com/user-attachments/assets/60626dfd-2df1-4236-809b-bff0ffba0e6f)
+
+![attach_photo](https://github.com/user-attachments/assets/990b8d85-1c58-4cd2-925c-cacc8a8dcfdf)
+
 
 - [**Scenario:** Cancel Assistance Request](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Cancel-Assistance-Request)
 ![cancel_request](https://github.com/user-attachments/assets/220171ab-dec6-47e5-a2b5-b428c7727d32)
