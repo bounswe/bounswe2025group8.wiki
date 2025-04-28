@@ -136,6 +136,7 @@
 - [Meeting Notes 10](Meeting-Notes-10)
 - [Backend Meeting 1](Backend-Group-Meeting-Notes-‐-1)
 - [Frontend Meeting 1](Frontend-Group-Meeting-Notes-‐-1)
+- [Frontend Meeting 2](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-2)
 - [Customer Meeting](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Meeting)
 - [Meeting Notes Template](Meeting-Notes-Template)
 
