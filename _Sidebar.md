@@ -123,6 +123,8 @@
 - [Branch Naming Standard](Branch-Naming-Standard)
 - [Commit Message Standards](Commit-Message-Standards)
 
+# :mailbox: [Communication Plan](wiki/Communication-Plan)
+
 # 📅 Meeting Notes
 - [Meeting Notes 1](Meeting-Notes-1)
 - [Meeting Notes 2](Meeting-Notes-2)
