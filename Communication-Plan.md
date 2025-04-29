@@ -1,5 +1,3 @@
-# Communication Plan
-
 This document outlines the communication channels and practices our team will follow throughout the project to ensure efficient and clear collaboration.
 
 ## Communication Channels
