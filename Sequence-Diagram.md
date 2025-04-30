@@ -22,9 +22,8 @@
 - [**Scenario:** Cancel Assistance Request](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Cancel-Assistance-Request)
 ![cancel_request](https://github.com/user-attachments/assets/220171ab-dec6-47e5-a2b5-b428c7727d32)
 
-
 - [**Scenario:** Change Profile Information](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Change-Profile-Information)
-![change_profile_information](https://github.com/user-attachments/assets/ae6689b9-89e5-4ee2-90d5-54b2f0ffd73c)
+![change_profile_information](https://github.com/user-attachments/assets/06ec31cc-77e9-4340-9dcb-6e8a5a6c07ed)
 
 - [**Scenario:** Confirm Task Completion](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Confirm-Task-Completion)
 ![confirm_task_completion](https://github.com/user-attachments/assets/5bfcef90-326d-4f72-923c-7c0671613278)
