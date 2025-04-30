@@ -73,7 +73,7 @@
    <summary>Change Profile Information</summary>
 
    - [Change Profile Information - Scenario](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Change-Profile-Information)
-   - [Change Profile Information - Sequence Diagram](https://github.com/user-attachments/assets/ae6689b9-89e5-4ee2-90d5-54b2f0ffd73c)
+   - [Change Profile Information - Sequence Diagram](https://github.com/user-attachments/assets/ec37cb3b-15a9-40c5-8b46-233d1525f6e8)
 
    </details>
 
