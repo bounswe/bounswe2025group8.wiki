@@ -27,6 +27,6 @@ May 6, 2025
 | Page              | Assignee                                       |
 |-------------------------|-----------------------------------------------|
 | **Login/Register + Create Request**        | Abdullah         |
-| **Home**                | Alperen                   |
+| **Feed**                | Alperen                   |
 | **Request Details**    | Ebru   |
 | **Profile**    | Batuhan   |
