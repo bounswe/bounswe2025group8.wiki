@@ -1,5 +1,15 @@
 # 📱 Mobile Team Meeting Notes - 1
 
+## 📅 Date
+May 6, 2025
+
+## 👤 Attendees
+* Abdullah Rüzgar
+* Alperen Garip
+* Ebru Özçakı
+* Batuhan Büber
+* Üveys Aydemir
+
 ## ✅ Decided Mobile Tech Stack
 
 | Technology              | Purpose                                       | Reason for Selection |
@@ -11,8 +21,7 @@
 ## 🔧 Development Guidelines
 
 - All mobile developers will use the same versions of **React Native**, **Expo**, and **Node.js** to avoid compatibility issues.  
-- A common `.env` setup will be used for managing base API URLs and tokens.  
-- Component structure will follow **feature-based folder organization** (e.g., `screens/`, `components/`, `redux/`, `api/`).
+- Component structure will follow **feature-based folder organization**.
 
 ## 📋 Task Distribution
 | Page              | Assignee                                       |
