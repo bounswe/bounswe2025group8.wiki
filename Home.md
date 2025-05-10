@@ -38,6 +38,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 - [Meeting #11](wiki/Meeting-Notes-11)
 - [Frontend Meeting #3](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-3)
 - [Frontend Meeting #4](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-4)
+- [Meeting #12](wiki/Meeting-Notes-12)
 
 ## 🌐 Git Standards
 - [Branch Naming Standard](https://github.com/bounswe/bounswe2025group8/wiki/Branch-Naming-Standard)
