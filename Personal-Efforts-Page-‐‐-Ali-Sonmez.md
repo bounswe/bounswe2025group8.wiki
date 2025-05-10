@@ -16,5 +16,5 @@
 |----------------------------------------------------------------------|-------------|----------------|
 | Create Non-Functional Requirements for the Project                            | 1 hour  | [#33](https://github.com/bounswe/bounswe2025group8/issues/33)       |
 | Create Wiki Pages for tracking the history of Requirements, Elicitation Questions and Scenarios                            | 20 minutes  | [#43](https://github.com/bounswe/bounswe2025group8/issues/43)       |
-| Contact with the TA to arrange a customer meeting                            | 10 minutes  | [#43](https://github.com/bounswe/bounswe2025group8/issues/44)       |
+| Contact with the TA to arrange a customer meeting                            | 10 minutes  | [#44](https://github.com/bounswe/bounswe2025group8/issues/44)       |
 | Attend meeting 4                                        | 1.5 hour  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-4)       |
