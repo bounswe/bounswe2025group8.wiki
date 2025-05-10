@@ -137,6 +137,7 @@
 - [Meeting Notes 9](Meeting-Notes-9)
 - [Meeting Notes 10](Meeting-Notes-10)
 - [Meeting Notes 11](Meeting-Notes-11)
+- [Meeting Notes 12](Meeting-Notes-12)
 - [Backend Meeting 1](Backend-Group-Meeting-Notes-‐-1)
 - [Frontend Meeting 1](Frontend-Group-Meeting-Notes-‐-1)
 - [Frontend Meeting 2](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-2)
