@@ -82,7 +82,6 @@
 |----------------------------------------------------------------------|-------------|----------------|
 | Create a communication page                            | 15 minutes  | [#107](https://github.com/bounswe/bounswe2025group8/issues/107)       |
 | List and Describe API Endpoints: Post Assistance Request                            | 1 hour  | [#120](https://github.com/bounswe/bounswe2025group8/issues/120)       |
-| Create a communication page                            | 15 minutes  | [#107](https://github.com/bounswe/bounswe2025group8/issues/107)       |
 | Create a draft for the frontend of Profile Page                            | 2 hours  |  -        |
 | Attend frontend meeting 2                            | 1 hour  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-2)       |
 | Attend meeting 11                            | 1 hour  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-11)       |
