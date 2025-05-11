@@ -82,7 +82,7 @@
 |----------------------------------------------------------------------|-------------|----------------|
 | Create a communication page                            | 15 minutes  | [#117](https://github.com/bounswe/bounswe2025group8/issues/117)       |
 | List and Describe API Endpoints: Post Assistance Request                            | 1 hour  | [#120](https://github.com/bounswe/bounswe2025group8/issues/120)       |
-| Create a draft for the frontend of Profile Page                            | 2 hours  |  -        |
+| Create a draft for the frontend of Profile Page                            | 2 hours  |  [#157](https://github.com/bounswe/bounswe2025group8/issues/157)        |
 | Attend frontend meeting 2                            | 1 hour  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-2)       |
 | Attend meeting 11                            | 1 hour  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-11)       |
 
@@ -90,8 +90,8 @@
 
 | Task                                                                 | Duration | Related Issue |
 |----------------------------------------------------------------------|-------------|----------------|
-| Update the frontend of Profile Page according to the UI/UX design                            | 2.5 hours  |  -        |
-| Create the frontend of Create Request pages                            | 3 hours  |  -        |
+| Update the frontend of Profile Page according to the UI/UX design                            | 2.5 hours  |  [#157](https://github.com/bounswe/bounswe2025group8/issues/157)        |
+| Create the frontend of Create Request pages                            | 3 hours  |  [#157](https://github.com/bounswe/bounswe2025group8/issues/157)        |
 | Attend frontend meeting 3                            | 30 minutes  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-3)       |
 | Attend frontend meeting 4                            | 30 minutes  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-4)       |
 | Take notes for frontend meeting 4                            | During the meeting  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-4)       |
