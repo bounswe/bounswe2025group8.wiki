@@ -1,0 +1,92 @@
+# Week 1
+
+| Task                                                                 | Duration | Related Issue |
+|----------------------------------------------------------------------|-------------|----------------|
+| Create personal wiki page                               | 30 minutes  | [#7](https://github.com/bounswe/bounswe2025group8/issues/7)       |
+| Attend meeting 1                                        | 1 hour  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-1)       |
+| Research and Document Git and Version Control Systems   | 1 hour | [#15](https://github.com/bounswe/bounswe2025group8/issues/15) |
+| Attend meeting 2                                        | 1 hour  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-2)       |
+
+
+# Week 2
+
+| Task                                                                 | Duration | Related Issue |
+|----------------------------------------------------------------------|-------------|----------------|
+| Attend meeting 3                                        | 1 hour  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-3)       |
+| Create Elicitation Questions for the Project                            | 1-2 hours  | [#34](https://github.com/bounswe/bounswe2025group8/issues/34), [#38](https://github.com/bounswe/bounswe2025group8/issues/38)       |
+| Attend meeting 4                                        | 1.5 hours  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-4)       |
+|Create a Glossary for Requirement Analysis | 20 minutes|[#45](https://github.com/bounswe/bounswe2025group8/issues/45)|
+
+# Week 3
+
+| Task                                                                 | Duration | Related Issue |
+|----------------------------------------------------------------------|-------------|----------------|
+| Attend customer meeting                            | 1.5 hours  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Meeting)       |
+| Attend meeting 5                                        | 40 minutes  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-5)       |
+
+# Week 4
+
+| Task                                                                 | Duration | Related Issue |
+|----------------------------------------------------------------------|-------------|----------------|
+| Attend meeting 6                                        | 1.5 hours  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-6)       |
+| Take notes for meeting 6                            | During the meeting  | [#59](https://github.com/bounswe/bounswe2025group8/issues/59)  |
+|Create Use Case Diagram                            | 1 hour | [#60](https://github.com/bounswe/bounswe2025group8/issues/60), [#64](https://github.com/bounswe/bounswe2025group8/issues/64)     |
+
+# Week 5
+
+| Task                                                                 | Duration | Related Issue |
+|----------------------------------------------------------------------|-------------|----------------|
+|Update the Use Case Diagram| 10 minutes| [#70](https://github.com/bounswe/bounswe2025group8/issues/70)|
+| Attend meeting 7                                        | 1 hour  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-7)       |
+
+# Week 6
+
+| Task                                                                 | Duration | Related Issue |
+|----------------------------------------------------------------------|-------------|----------------|
+| Create Scenarios and Sequence Diagram: Rate and Review                           | 2 hours  | [#74](https://github.com/bounswe/bounswe2025group8/issues/74)       |
+
+- A meeting is not held because of some problems in the country.
+
+# Week 7
+
+- Holiday
+
+# Week 8
+
+- A meeting is not held because of some problems in the country.
+
+# Week 9
+
+| Task                                                                 | Duration | Related Issue |
+|----------------------------------------------------------------------|-------------|----------------|
+| Update the wiki home page                            | 15 minutes  | [#73](https://github.com/bounswe/bounswe2025group8/issues/73)       |
+| Attend meeting 8                            | 30 minutes  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-8)       |
+| Attend meeting 9                            | 1 hour  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-9)       |
+
+# Week 10
+
+| Task                                                                 | Duration | Related Issue |
+|----------------------------------------------------------------------|-------------|----------------|
+| Attend frontend meeting 1                            | 1 hour  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-1)       |
+|Design UI/UX for mobile application| 3-4 hour| [#108](https://github.com/bounswe/bounswe2025group8/issues/108)  |
+| Attend meeting 10                            | 1 hour  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-10)       |
+
+# Week 11
+
+| Task                                                                 | Duration | Related Issue |
+|----------------------------------------------------------------------|-------------|----------------|
+| List and Describe API Endpoints: Rate and Review                            | 1 hour  | [#122](https://github.com/bounswe/bounswe2025group8/issues/122)       |
+| Create a draft for the frontend of Home Page                            | 1.5 hours  |          |
+| Attend frontend meeting 2                            | 1 hour  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-2)       |
+| Attend meeting 11                            | 1 hour  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-11)       |
+
+# Week 12
+
+| Task                                                                 | Duration | Related Issue |
+|----------------------------------------------------------------------|-------------|----------------|
+| Update the frontend of Home Page according to the UI/UX design                            | 1 hours  |         |
+| Create the frontend of Categories pages and Requests pages                            | 3 hours  |          |
+| Attend frontend meeting 3                            | 30 minutes  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-3)       |
+| Take notes for frontend meeting 3                            | During the meeting  | [#130](https://github.com/bounswe/bounswe2025group8/issues/130)       |
+| Attend frontend meeting 4                            | 30 minutes  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-4)       |
+| Attend meeting 12                            | 1 hour  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-12)       |
