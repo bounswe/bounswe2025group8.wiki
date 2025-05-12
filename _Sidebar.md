@@ -143,6 +143,7 @@
 - [Frontend Meeting 2](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-2)
 - [Frontend Meeting 3](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-3)
 - [Frontend Meeting 4](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-4)
+- [Mobile Meeting 1](https://github.com/bounswe/bounswe2025group8/wiki/Mobile-Group-Meeting-Notes-%E2%80%90-1)
 - [Customer Meeting](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Meeting)
 - [Meeting Notes Template](Meeting-Notes-Template)
 
