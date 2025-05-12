@@ -103,3 +103,4 @@
 | Task                                                                 | Duration | Related Issue |
 |----------------------------------------------------------------------|-------------|----------------|
 | Write tests for both Profile Page and Create Request Page                            | 3 hours  |  [Profile Page Branch](https://github.com/bounswe/bounswe2025group8/tree/ali-sonmez/frontend/profile-page)  [Create Request Page Branch](https://github.com/bounswe/bounswe2025group8/tree/ali-sonmez/frontend/create-request)      |
+| Write Requirements and Elicitation Questions Section for the Milestone Report                            | 35 minutes  |  [#137](https://github.com/bounswe/bounswe2025group8/issues/137)|
