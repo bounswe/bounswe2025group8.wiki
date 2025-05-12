@@ -12,11 +12,12 @@ May 6, 2025
 
 ## ✅ Decided Mobile Tech Stack
 
-| Technology              | Purpose                                       | Reason for Selection |
-|-------------------------|-----------------------------------------------|----------------------|
-| **React Native**        | Cross-platform mobile app development         | Shared codebase for Android & iOS, wide ecosystem, and fast prototyping |
-| **Expo**                | Build & deployment workflow                   | Simplifies development with hot reloading, easy builds, and device previews |
-| **React Navigation**    | Screen routing (Login, Feed, Task, Profile)   | Community standard for navigation with stack/tab support |
+| Technology | Purpose | Reason for Selection |
+|---------------------------|-----------------------------------------------|----------------------|
+| React Native | Cross-platform mobile app development | Shared codebase for Android & iOS, wide ecosystem, and fast prototyping |
+| Expo | Build & deployment workflow | Simplifies development with hot reloading, easy builds, and device previews |
+| Expo Router | File-based screen routing | Modern, file-based navigation built on top of React Navigation, easy dynamic routes |
+| React Navigation (Core) | Theming (dark/light mode) and navigation context | Provides theme context and is used under the hood by Expo Router |
 
 ## 🔧 Development Guidelines
 
