@@ -97,3 +97,9 @@
 | Take notes for frontend meeting 4                            | During the meeting  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-4)       |
 | Attend meeting 12                            | 1 hour  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-11)       |
 | Take notes for meeting 12                            | During the meeting  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-11)       |
+
+# Week 13
+
+| Task                                                                 | Duration | Related Issue |
+|----------------------------------------------------------------------|-------------|----------------|
+| Write tests for both Profile Page and Create Request Page                            | 3 hours  |  [Profile Page Branch](https://github.com/bounswe/bounswe2025group8/tree/ali-sonmez/frontend/profile-page)  [Create Request Page Branch](https://github.com/bounswe/bounswe2025group8/tree/ali-sonmez/frontend/create-request)      |
