@@ -145,3 +145,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 
    </details>
 
+## Design
+   - [Web](https://app.visily.ai/projects/5a114782-8979-4c3c-97c0-9de2e5d13f20/boards/1849186)
+   - [Mobile](https://app.visily.ai/projects/5a114782-8979-4c3c-97c0-9de2e5d13f20/boards/1740661)
+
