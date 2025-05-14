@@ -7,7 +7,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 | Name  | Bio Link  | Efforts Link  |
 |-------|----------|--------------|
 | Eray Yüklü | [Bio](wiki/Personal-Wiki-‐Eray) | [Efforts](wiki/Eray--Efforts) |
-| Ahmet Eren Aslan| [Bio](wiki/Personal-Wiki-‐Ahmet-Eren) | [Efforts](wiki/Ahmet-Eren--Efforts) |
+| Ahmet Eren Aslan| [Bio](wiki/Personal-Wiki-‐Ahmet-Eren) | [Efforts](https://github.com/bounswe/bounswe2025group8/wiki/Personal-Efforts-Page-%E2%80%90%E2%80%90-Ahmet-Eren) |
 | Yusuf Kaan Akçay| [Bio](wiki/Personal-Wiki-‐Yusuf) | [Efforts](wiki/Yusuf--Efforts) |
 | Alperen Garip| [Bio](wiki/Personal-Wiki-‐Alperen) | [Efforts](wiki/Alperen--Efforts) |
 | Ali Sönmez| [Bio](wiki/Personal-Wiki-‐Ali) | [Efforts](wiki/Personal-Efforts-Page-‐‐-Ali-Sonmez) |
