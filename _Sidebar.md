@@ -1,4 +1,5 @@
 ## [🏠 Home](Home)
+- [Project Plan](https://github.com/bounswe/bounswe2025group8/wiki/Project-Plan)
 
 # 👥 Personal Pages
 - [Abdullah](Personal-Wiki-‐Abdullah)
