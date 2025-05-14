@@ -127,3 +127,4 @@
 |-------------------------|----------|------------|
 | Writing Tests for Auth and Request Detail Pages | 300 min | Completed |
 | Integrating Backend And Frontend | 240 min | Completed |
+| Calling External API and integrate it to Frontend | 30 min | Completed | 
