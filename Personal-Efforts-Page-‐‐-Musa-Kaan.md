@@ -91,4 +91,38 @@
 | Task Name               | Duration | Result     |
 |-------------------------|----------|------------|
 | Keeping Scenarios and Sequence Diagrams in Organized Way | 60 min | Completed |
-| Attending Frontend Team Meeting | 30 min | Completed |
+| Attending Frontend Team Meeting 1 | 60 min | Completed |
+| Attending Meeting 10 | 60 min | Completed |
+
+</details>
+
+<details>
+<summary>Week 11 </summary>
+
+| Task Name               | Duration | Result     |
+|-------------------------|----------|------------|
+| List and Describe API Endpoints : Register | 60 min | Completed |
+| Attending Frontend Team Meeting 2 | 60 min | Completed |
+| Creating a Draft Auth Pages and Request Detail Pages | 240 min | Completed |
+
+</details>
+
+<details>
+<summary>Week 12 </summary>
+
+| Task Name               | Duration | Result     |
+|-------------------------|----------|------------|
+| Update the Frontend of Auth Pages and Request Detail Pages | 300 min | Completed |
+| Attending Frontend Team Meeting 3 | 30 min | Completed |
+| Attending Frontend Team Meeting 4 | 30 min | Completed |
+| Attending Meeting 12 | 60 min | Completed |
+
+
+</details>
+
+<details>
+<summary>Week 13 </summary>
+
+| Task Name               | Duration | Result     |
+|-------------------------|----------|------------|
+| Writing Tests for Auth and Request Detail Pages | 300 min | Completed |
