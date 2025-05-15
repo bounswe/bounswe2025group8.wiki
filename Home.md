@@ -13,7 +13,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 | Ali Sönmez| [Bio](wiki/Personal-Wiki-‐Ali) | [Efforts](wiki/Personal-Efforts-Page-‐‐-Ali-Sonmez) |
 | Ebru Özçakı| [Bio](wiki/Personal-Wiki-‐Ebru) | [Efforts](wiki/Ebru--Efforts) |
 | Musa Kaan Güney | [Bio](wiki/Personal-Wiki-‐Musa) | [Efforts](wiki/Personal-Efforts-Page-‐‐-Musa-Kaan) |
-| Salih Erdem Koçak| [Bio](wiki/Personal-Wiki-‐Erdem) | [Efforts](wiki/Erdem--Efforts) |
+| Salih Erdem Koçak| [Bio](wiki/Personal-Wiki-‐Erdem) | [Efforts](https://github.com/bounswe/bounswe2025group8/wiki/Personal-Efforts-Page-%E2%80%90%E2%80%90-Salih-Erdem-Koçak) |
 | Abdullah Rüzgar | [Bio](wiki/Personal-Wiki-‐Abdullah) | [Efforts](wiki/Abdullah--Efforts) |
 | Üveys Aydemir | [Bio](wiki/Personal-Wiki-‐Üveys) | [Efforts](wiki/Üveys--Efforts) |
 | Batuhan Büber | [Bio](wiki/Personal-Wiki-‐Batuhan) | [Efforts](wiki/Batuhan--Efforts) |
