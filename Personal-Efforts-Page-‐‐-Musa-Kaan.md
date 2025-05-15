@@ -49,7 +49,8 @@
 
 | Task                                 | Duration   | Related Issue                                                                     |
 | ------------------------------------ | ---------- | --------------------------------------------------------------------------------- |
-| Take notes for Meeting 7             | 80 minutes | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-7) |
+| Attend         Meeting 7             | 80 minutes | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-7) |
+| Take Notes for Meeting 7             | During the Meeting | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-7) |
 | Add Meeting 7 Notes to Wiki Page     | 25 minutes | [#67](https://github.com/bounswe/bounswe2025group8/issues/67)                     |
 | Create issues discussed in Meeting 7 | 80 minutes | [#67](https://github.com/bounswe/bounswe2025group8/issues/67)                     |
 
@@ -82,7 +83,7 @@
 | ---------------------------- | ---------- | --------------------------------------------------------------------------------- |
 | Create Sequence Diagram      | 1 hour     | [#80](https://github.com/bounswe/bounswe2025group8/issues/80)                     |
 | Create Personal Efforts Page | 80 minutes | [#87](https://github.com/bounswe/bounswe2025group8/issues/87)                     |
-| Attend meeting 8             | 1 hour     | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-8) |
+| Attend meeting 8             | 30 minutes | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-8) |
 | Attend meeting 9             | 1 hour     | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-9) |
 
 </details>
@@ -106,7 +107,7 @@
 | -------------------------------------------------- | -------- | ---------------------------------------------------------------------------------------------------------- |
 | List and Describe API Endpoints: Register          | 1 hour   | [#123](https://github.com/bounswe/bounswe2025group8/issues/123)                                            |
 | Attend frontend meeting 2                          | 1 hour   | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-2) |
-| Create a Draft Auth Pages and Request Detail Pages | 4 hours  | [#177](https://github.com/bounswe/bounswe2025group8/issues/177)                                            |
+| Create a Draft Auth Pages and Request Detail Pages | 4 hours  | [#177](https://github.com/bounswe/bounswe2025group8/issues/177)  [branch1](https://github.com/bounswe/bounswe2025group8/tree/musa-kaan-guney/frontend/auth-page)  [branch2](https://github.com/bounswe/bounswe2025group8/tree/musa-kaan-guney/frontend/request-page)                                            |
 
 </details>
 
@@ -115,7 +116,7 @@
 
 | Task                                                                           | Duration   | Related Issue                                                                                              |
 | ------------------------------------------------------------------------------ | ---------- | ---------------------------------------------------------------------------------------------------------- |
-| Update the Frontend of Auth Pages and Request Detail Pages According to Design | 8 hours    | [#177](https://github.com/bounswe/bounswe2025group8/issues/177)                                            |
+| Update the Frontend of Auth Pages and Request Detail Pages According to Design | 6 hours    | [#177](https://github.com/bounswe/bounswe2025group8/issues/177)  [branch1](https://github.com/bounswe/bounswe2025group8/tree/musa-kaan-guney/frontend/auth-page)  [branch2](https://github.com/bounswe/bounswe2025group8/tree/musa-kaan-guney/frontend/request-page)                                          |
 | Attend frontend meeting 3                                                      | 30 minutes | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-3) |
 | Attend frontend meeting 4                                                      | 30 minutes | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-4) |
 | Attend meeting 12                                                              | 1 hour     | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-12)   
@@ -128,7 +129,7 @@
 
 | Task                                                                 | Duration    | Related Issue  |
 |----------------------------------------------------------------------|-------------|----------------|
-| Write Unit Tests for Auth and Request Detail Pages                   | 4 hours     | [#177](https://github.com/bounswe/bounswe2025group8/issues/177)|
-| Call External API and integrate it to Frontend                       | 30 minutes  | [#177](https://github.com/bounswe/bounswe2025group8/issues/177)|
-| Integrate Backend And Frontend                                       | 5 hours     | [#177](https://github.com/bounswe/bounswe2025group8/issues/177)|
-| Create a Search User API                                             | 2 hours     | [#177](https://github.com/bounswe/bounswe2025group8/issues/177)|
+| Write Unit Tests for Auth and Request Detail Pages                   | 4 hours     | [#177](https://github.com/bounswe/bounswe2025group8/issues/177) [branch1](https://github.com/bounswe/bounswe2025group8/tree/musa-kaan-guney/frontend/tester/auth-page) [branch2](https://github.com/bounswe/bounswe2025group8/tree/musa-kaan-guney/frontend/tester/request-page)|
+| Call External API and integrate it to Frontend                       | 30 minutes  | [branch](https://github.com/bounswe/bounswe2025group8/tree/frontend/development)|
+| Frontend and Backend Connection                                      | 5 hours     | [branch](https://github.com/bounswe/bounswe2025group8/tree/frontend/development)|
+| Create a Search User API                                             | 2 hours     | [branch](https://github.com/bounswe/bounswe2025group8/tree/musa-kaan-guney/frontend/api/createAPI)|
