@@ -2,7 +2,7 @@
 ![image](https://github.com/user-attachments/assets/df7b91b9-8aa6-4fa2-a999-a1e5c124cb98)
 
 
-- [**Scenario:** Update Assistance Request](https://github.com/bounswe/bounswe2025group8/wiki/Update-Assistance-Request/)
+- [**Scenario:** Update Assistance Request](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Update-Assistance-Request)
 ![Update Assistance Request](https://github.com/user-attachments/assets/78c72b54-375c-4304-a079-b11da524f344)
 
 - [**Scenario:** Recover Password](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Recover-Password)
