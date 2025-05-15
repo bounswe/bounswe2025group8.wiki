@@ -21,7 +21,7 @@
 - [Customer Meeting](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Meeting)
 - [UML Class Diagram](https://github.com/bounswe/bounswe2025group8/wiki/UML-Class-Diagram)
 - [UML Use Case Diagram](https://github.com/bounswe/bounswe2025group8/wiki/Use-Case-Diagram)
-- [Scenarios & UML Sequence Diagrams](https://github.com/bounswe/bounswe2025group8/wiki/Sequence-Diagram)
+- Scenarios & UML Sequence Diagrams
    <details>
    <summary>Register</summary>
 
