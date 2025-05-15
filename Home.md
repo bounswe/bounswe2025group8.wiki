@@ -56,7 +56,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 ## 📊 Diagrams
 - [UML Class Diagram](UML-Class-Diagram)
 - [UML Use Case Diagram](Use-Case-Diagram)
-- [Scenarios & UML Sequence Diagrams](https://github.com/bounswe/bounswe2025group8/wiki/Sequence-Diagram)
+- Scenarios & UML Sequence Diagrams
    <details>
    <summary>Register</summary>
 
