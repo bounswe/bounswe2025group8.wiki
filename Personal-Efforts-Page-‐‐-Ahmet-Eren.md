@@ -76,7 +76,7 @@
 | Task                                                                 | Duration | Related Issue |
 |----------------------------------------------------------------------|-------------|----------------|
 | List and Describe API Endpoints: Rate and Review                            | 1 hour  | [#122](https://github.com/bounswe/bounswe2025group8/issues/122)       |
-| Create a draft for the frontend of Home Page                            | 1.5 hours  |          |
+| Create a draft for the frontend of Home Page                            | 1.5 hours  |    [branch](https://github.com/bounswe/bounswe2025group8/tree/ahmet-eren/frontend/home-page)      |
 | Attend frontend meeting 2                            | 1 hour  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-2)       |
 | Attend meeting 11                            | 1 hour  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-11)       |
 
@@ -84,9 +84,18 @@
 
 | Task                                                                 | Duration | Related Issue |
 |----------------------------------------------------------------------|-------------|----------------|
-| Update the frontend of Home Page according to the UI/UX design                            | 1 hours  |         |
-| Create the frontend of Categories pages and Requests pages                            | 3 hours  |          |
+| Update the frontend of Home Page according to the UI/UX design                            | 1 hours  |   [branch](https://github.com/bounswe/bounswe2025group8/tree/ahmet-eren/frontend/home-page)      |
+| Create the frontend of Categories pages and Requests pages                            | 3 hours  |    [branch](https://github.com/bounswe/bounswe2025group8/tree/ahmet-eren/frontend/home-page)      |
 | Attend frontend meeting 3                            | 30 minutes  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-3)       |
 | Take notes for frontend meeting 3                            | During the meeting  | [#130](https://github.com/bounswe/bounswe2025group8/issues/130)       |
 | Attend frontend meeting 4                            | 30 minutes  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-4)       |
 | Attend meeting 12                            | 1 hour  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-12)       |
+
+
+# Week 13
+
+| Task                                                                 | Duration | Related Issue |
+|----------------------------------------------------------------------|-------------|----------------|
+| Integrate Home page and feed pages with the api's provided from backend                           | 4 hours  |   [branch](https://github.com/bounswe/bounswe2025group8/tree/ahmet-eren/frontend/api/home-page)      |
+| Implemented 2 new api's for getting categories with their task count and getting popular requests| 1-2 hours | [commit](https://github.com/bounswe/bounswe2025group8/commit/0087ca22abb241682e82d786f85de7c48b31017d#diff-9140db211f31d9669f36070dd883f571b6fadce196b9461ef46f27cc8703fbe9) |
+| Used external api for extracting state and cities of the selected countries                          | 45 minutes  |    [commit](https://github.com/bounswe/bounswe2025group8/pull/184/commits/53917d3b216e8c0d9eb883f75c63282ced4a08b0#diff-fcca3ed87714ca440192f5aca885410ab08ee4189b35ddac597d6b9bb154bcd9)      |
