@@ -1,66 +1,67 @@
 <details>
 <summary>Week 1</summary>
 
-| Task Name               | Duration | Result     |
-|-------------------------|----------|------------|
-| Attending Meeting 1  | 60m | Completed  |
-| Attending Meeting 2  | 60m | Completed  |
-| Attending Meeting 3  | 60m | Completed  |
-| Creating Personal Wiki Page | 30m      | Completed  | 
-| Creating Channels in Slack | 20m      | Completed  |
+| Task                       | Duration   | Related Issue                                                                     |
+| -------------------------- | ---------- | --------------------------------------------------------------------------------- |
+| Create personal wiki page  | 30 minutes | [#4](https://github.com/bounswe/bounswe2025group8/issues/4)                       |
+| Creating Channels in Slack | 20 minutes | [#23](https://github.com/bounswe/bounswe2025group8/issues/23)                     |
+| Attend meeting 1           | 1 hour     | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-1) |
+| Attend meeting 2           | 1 hour     | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-2) |
+| Attend meeting 3           | 1 hour     | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-3) |
 
 </details>
 
 <details>
 <summary>Week 2</summary>
 
-| Task Name               | Duration | Result     |
-|-------------------------|----------|------------|
-| Creating Functional Requirements | 120m      | Completed  |
-| Attend Sub-Group Meeting - Functional Requirement Analysis | 120m | Completed
-| Attend Sub-Group Meeting - Elicitation Questions | 80m | Completed
-| Attending Meeting 4  | 60m | Completed  |
+| Task                                                       | Duration   | Related Issue                                                                     |
+| ---------------------------------------------------------- | ---------- | --------------------------------------------------------------------------------- |
+| Create Functional Requirements for the Project             | 2 hours    | [#32](https://github.com/bounswe/bounswe2025group8/issues/32)                     |
+| Attend Sub-Group Meeting - Functional Requirement Analysis | 2 hours    | [#37](https://github.com/bounswe/bounswe2025group8/issues/37)                     |
+| Attend Sub-Group Meeting - Elicitation Questions           | 80 minutes | [#38](https://github.com/bounswe/bounswe2025group8/issues/38)                     |
+| Attend meeting 4                                           | 1 hour     | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-4) |
 
 </details>
 
 <details>
 <summary>Week 3</summary>
 
-| Task Name               | Duration | Result     |
-|-------------------------|----------|------------|
-| Creating Meeting-5 Agenda | 15m | Completed |
-| Attending Meeting 5  | 60m | Completed  |
-| Attending Customer Meeting | 90m | Completed |
-| Updating Requirements Page | 60m | Completed  |
+| Task                     | Duration   | Related Issue                                                                      |
+| ------------------------ | ---------- | ---------------------------------------------------------------------------------- |
+| Update Requirements Page | 1 hour     | [#46](https://github.com/bounswe/bounswe2025group8/issues/46)                      |
+| Create Meeting-5 Agenda  | 15 minutes | [#50](https://github.com/bounswe/bounswe2025group8/issues/50)                      |
+| Attend meeting 5         | 1 hour     | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-5)  |
+| Attend customer meeting  | 1.5 hours  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Meeting) ||
 
 </details>
 
 <details>
 <summary>Week 4</summary>
 
-| Task Name               | Duration | Result     |
-|-------------------------|----------|------------|
-| Updating Functional Requirements | 80m | Completed |
+| Task                           | Duration   | Related Issue                                                 |
+| ------------------------------ | ---------- | ------------------------------------------------------------- |
+| Update Functional Requirements | 80 minutes | [#55](https://github.com/bounswe/bounswe2025group8/issues/55) |
 
 </details>
 
 <details>
 <summary>Week 5</summary>
 
-| Task Name               | Duration | Result     |
-|-------------------------|----------|------------|
-| Taking Meeting-7 Notes | 80m | Completed |
-| Adding Meeting-7 Notes to Wiki | 25m | Completed |
-| Creating a issues discussed in Meeting-7 | 80m | Completed|
+| Task                                 | Duration   | Related Issue                                                                     |
+| ------------------------------------ | ---------- | --------------------------------------------------------------------------------- |
+| Take notes for Meeting 7             | 80 minutes | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-7) |
+| Add Meeting 7 Notes to Wiki Page     | 25 minutes | [#67](https://github.com/bounswe/bounswe2025group8/issues/67)                     |
+| Create issues discussed in Meeting 7 | 80 minutes | [#67](https://github.com/bounswe/bounswe2025group8/issues/67)                     |
 
 </details>
 
 <details>
 <summary>Week 6</summary>
 
-| Task Name               | Duration | Result     |
-|-------------------------|----------|------------|
-| Creating a Scenario | 50m | Completed |
+| Task                        | Duration   | Related Issue                                                 |
+| --------------------------- | ---------- | ------------------------------------------------------------- |
+| Update a Wiki Page          | 1 hour     | [#73](https://github.com/bounswe/bounswe2025group8/issues/73) |
+| Create a Scenario: Register | 50 minutes | [#80](https://github.com/bounswe/bounswe2025group8/issues/80) |
 
 </details>
 
@@ -68,54 +69,56 @@
 <details>
 <summary>Week 8 </summary>
 
-| Task Name               | Duration | Result     |
-|-------------------------|----------|------------|
-| Creating Sequence Diagram | 60 min | Completed |
+| Task                               | Duration | Related Issue                                                 |
+| ---------------------------------- | -------- | ------------------------------------------------------------- |
+| Create Sequence Diagram : Register | 1 hour   | [#80](https://github.com/bounswe/bounswe2025group8/issues/80) |
 
 </details>
 
 <details>
 <summary>Week 9 </summary>
 
-| Task Name               | Duration | Result     |
-|-------------------------|----------|------------|
-| Creating Sequence Diagram | 60 min | Completed |
-| Creating Personal Efforts Page | 80 min | Completed |
-| Attending Meeting 8 | 60m | Completed |
+| Task                         | Duration   | Related Issue                                                                     |
+| ---------------------------- | ---------- | --------------------------------------------------------------------------------- |
+| Create Sequence Diagram      | 1 hour     | [#80](https://github.com/bounswe/bounswe2025group8/issues/80)                     |
+| Create Personal Efforts Page | 80 minutes | [#87](https://github.com/bounswe/bounswe2025group8/issues/87)                     |
+| Attend meeting 8             | 1 hour     | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-8) |
+| Attend meeting 9             | 1 hour     | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-9) |
 
 </details>
 
 <details>
 <summary>Week 10 </summary>
 
-| Task Name               | Duration | Result     |
-|-------------------------|----------|------------|
-| Keeping Scenarios and Sequence Diagrams in Organized Way | 60 min | Completed |
-| Attending Frontend Team Meeting 1 | 60 min | Completed |
-| Attending Meeting 10 | 60 min | Completed |
+| Task                                                            | Duration | Related Issue                                                                                              |
+| --------------------------------------------------------------- | -------- | ---------------------------------------------------------------------------------------------------------- |
+| Keep All Scenarios and Sequence Diagrams Organized In One Place | 1 hour   | [#92](https://github.com/bounswe/bounswe2025group8/issues/92)                                              |
+| Determine the Frontend Tech Stack                               | 1.5 hour | [#96](https://github.com/bounswe/bounswe2025group8/issues/96)                                              |
+| Attend frontend meeting 1                                       | 1 hour   | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-1) |
+| Attend meeting 10                                               | 1 hour   | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-10)                         |
 
 </details>
 
 <details>
 <summary>Week 11 </summary>
 
-| Task Name               | Duration | Result     |
-|-------------------------|----------|------------|
-| List and Describe API Endpoints : Register | 60 min | Completed |
-| Attending Frontend Team Meeting 2 | 60 min | Completed |
-| Creating a Draft Auth Pages and Request Detail Pages | 240 min | Completed |
+| Task                                               | Duration | Related Issue                                                                                              |
+| -------------------------------------------------- | -------- | ---------------------------------------------------------------------------------------------------------- |
+| List and Describe API Endpoints: Register          | 1 hour   | [#123](https://github.com/bounswe/bounswe2025group8/issues/123)                                            |
+| Attend frontend meeting 2                          | 1 hour   | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-2) |
+| Create a Draft Auth Pages and Request Detail Pages | 4 hours  | [#177](https://github.com/bounswe/bounswe2025group8/issues/177)                                            |
 
 </details>
 
 <details>
 <summary>Week 12 </summary>
 
-| Task Name               | Duration | Result     |
-|-------------------------|----------|------------|
-| Update the Frontend of Auth Pages and Request Detail Pages | 300 min | Completed |
-| Attending Frontend Team Meeting 3 | 30 min | Completed |
-| Attending Frontend Team Meeting 4 | 30 min | Completed |
-| Attending Meeting 12 | 60 min | Completed |
+| Task                                                                           | Duration   | Related Issue                                                                                              |
+| ------------------------------------------------------------------------------ | ---------- | ---------------------------------------------------------------------------------------------------------- |
+| Update the Frontend of Auth Pages and Request Detail Pages According to Design | 8 hours    | [#177](https://github.com/bounswe/bounswe2025group8/issues/177)                                            |
+| Attend frontend meeting 3                                                      | 30 minutes | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-3) |
+| Attend frontend meeting 4                                                      | 30 minutes | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-4) |
+| Attend meeting 12                                                              | 1 hour     | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-12)   
 
 
 </details>
@@ -123,8 +126,9 @@
 <details>
 <summary>Week 13 </summary>
 
-| Task Name               | Duration | Result     |
-|-------------------------|----------|------------|
-| Writing Tests for Auth and Request Detail Pages | 300 min | Completed |
-| Integrating Backend And Frontend | 240 min | Completed |
-| Calling External API and integrate it to Frontend | 30 min | Completed | 
+| Task                                                                 | Duration    | Related Issue  |
+|----------------------------------------------------------------------|-------------|----------------|
+| Write Unit Tests for Auth and Request Detail Pages                   | 4 hours     | [#177](https://github.com/bounswe/bounswe2025group8/issues/177)|
+| Call External API and integrate it to Frontend                       | 30 minutes  | [#177](https://github.com/bounswe/bounswe2025group8/issues/177)|
+| Integrate Backend And Frontend                                       | 5 hours     | [#177](https://github.com/bounswe/bounswe2025group8/issues/177)|
+| Create a Search User API                                             | 2 hours     | [#177](https://github.com/bounswe/bounswe2025group8/issues/177)|
