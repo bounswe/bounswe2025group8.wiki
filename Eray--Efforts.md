@@ -118,7 +118,7 @@
 | Task | Duration | Related Issue | Contribution Type |
 |------|----------|---------------|-------------------|
 | Meeting Note 2 | 10 minutes | [#25](https://github.com/bounswe/bounswe2025group8/issues/25) | Review & Feedback |
-| Open Wiki Pages for tracking the history of Requirements, Elicitation Questions and Scenarios | 15 minutes | [#43](https://github.com/bounswe/bounswe2025group8/issues/43) | Issue Creation |
+| Open Wiki Pages for tracking the history of Requirements, Elicitation Questions and Scenarios | 15 minutes | [#43](https://github.com/bounswe/bounswe2025group8/issues/43) | Feature Scoping |
 | Update Ellicitation Questions | 10 minutes | [#48](https://github.com/bounswe/bounswe2025group8/issues/48) | Content Review |
 | Update non-functional requirements | 15 minutes | [#54](https://github.com/bounswe/bounswe2025group8/issues/54) | Content Review |
 | Research about UML diagrams | 1.5 Hours | [#56](https://github.com/bounswe/bounswe2025group8/issues/56) | Research Support |
@@ -139,8 +139,8 @@
 | List and Describe API endpoints: Cancel Assistance Request | 20 minutes | [#126](https://github.com/bounswe/bounswe2025group8/issues/126) | API Design Review |
 | List and Describe API Endpoints: Ban User | 20 minutes | [#128](https://github.com/bounswe/bounswe2025group8/issues/128) | API Design Review |
 | List and Describe API Endpoints: Select Assignee | 20 minutes | [#145](https://github.com/bounswe/bounswe2025group8/issues/145) | API Design Review |
-| Implementation Milestone Report: Team Collaboration and Process Documentation | 15 minutes | [#136](https://github.com/bounswe/bounswe2025group8/issues/136) | Issue Creation |
+| Implementation Milestone Report: Team Collaboration and Process Documentation | 15 minutes | [#136](https://github.com/bounswe/bounswe2025group8/issues/136) | Feature Scoping |
 | Milestone Report: Requirements and Elicitation Questions Section | 15 minutes | [#137](https://github.com/bounswe/bounswe2025group8/issues/137) | Documentation Review |
-| Milestone Report: Diagrams Section | 10 minutes | [#138](https://github.com/bounswe/bounswe2025group8/issues/138) | Issue Creation |
-| Milestone Report: Frontend Implementation Section | 10 minutes | [#141](https://github.com/bounswe/bounswe2025group8/issues/141) | Issue Creation |
-| Milestone Report: Mobile Implementation Section | 10 minutes | [#142](https://github.com/bounswe/bounswe2025group8/issues/142) | Issue Creation |
+| Milestone Report: Diagrams Section | 10 minutes | [#138](https://github.com/bounswe/bounswe2025group8/issues/138) | Feature Scoping |
+| Milestone Report: Frontend Implementation Section | 10 minutes | [#141](https://github.com/bounswe/bounswe2025group8/issues/141) | Feature Scoping |
+| Milestone Report: Mobile Implementation Section | 10 minutes | [#142](https://github.com/bounswe/bounswe2025group8/issues/142) | Feature Scoping |
