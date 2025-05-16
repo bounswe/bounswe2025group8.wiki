@@ -5,7 +5,6 @@
 | Creating a Personal Page for the Wiki - Eray                         | 30 minutes  | [#5](https://github.com/bounswe/bounswe2025group8/issues/5)       |
 | Adding some currently unlinked pages to main wiki page               | 30 minutes  | [#26](https://github.com/bounswe/bounswe2025group8/issues/26)       |
 | Create Slack Channels for This Weeks Tasks                           | 20 minutes  | [#30](https://github.com/bounswe/bounswe2025group8/issues/30)       |
-| Meeting-3 Agenda                                                     | 30 minutes  | [#28](https://github.com/bounswe/bounswe2025group8/issues/28)       |
 | Take notes for meeting 3                                             | During the meeting  | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-3)       |
 | Attend meeting 1                                                     | 1 hour      | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-1)       |
 | Attend meeting 2                                                     | 1 hour      | [Meeting Note](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-2)       |
