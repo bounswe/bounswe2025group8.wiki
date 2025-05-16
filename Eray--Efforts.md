@@ -113,6 +113,20 @@
 | Milestone Report: Backend Implementation Section                     | 2 hours     | [#140](https://github.com/bounswe/bounswe2025group8/issues/140)       |
 | Demo presentation                                                    | 20 minutes  | 1 of 3 presenters       |
 
+
+# MY PR'S
+
+| PR Name | Link |
+|--------|----------|
+| feat(backend): initialize django project structure | [#105](https://github.com/bounswe/bounswe2025group8/pull/105) |
+| fix(docker): update docker configuration for consistent development environment | [#109](https://github.com/bounswe/bounswe2025group8/pull/109) |
+| feat(backend): implement all UML-defined classes with relationships and unit tests | [#114](https://github.com/bounswe/bounswe2025group8/pull/114) |
+| feat(backend): implement API structure, core utilities and user/task/volunteer components | [#149](https://github.com/bounswe/bounswe2025group8/pull/149) |
+| fix(backend): resolve docker container and database migration issues | [#164](https://github.com/bounswe/bounswe2025group8/pull/164) |
+| Eray/backend/postman tests | [#170](https://github.com/bounswe/bounswe2025group8/pull/170) |
+
+
+
 # Issues that were not assigned to me but I contributed to their writing or review:
 
 | Task | Duration | Related Issue | Contribution Type |
