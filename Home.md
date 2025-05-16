@@ -4,19 +4,19 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 
 ## ✨ Team
 
-| Name  | Bio Link  | Individual Contributions and Efforts Link  |
+| Name  | Bio Link  | Efforts and Individual Contributions Link  |
 |-------|----------|--------------|
-| Eray Yüklü | [Bio](wiki/Personal-Wiki-‐Eray) | [Efforts](wiki/Eray--Efforts) |
-| Ahmet Eren Aslan| [Bio](wiki/Personal-Wiki-‐Ahmet-Eren) | [Efforts](https://github.com/bounswe/bounswe2025group8/wiki/Personal-Efforts-Page-%E2%80%90%E2%80%90-Ahmet-Eren) |
-| Yusuf Kaan Akçay| [Bio](wiki/Personal-Wiki-‐Yusuf) | [Efforts](wiki/Yusuf--Efforts) |
-| Alperen Garip| [Bio](wiki/Personal-Wiki-‐Alperen) | [Efforts](wiki/Alperen--Efforts) |
-| Ali Sönmez| [Bio](wiki/Personal-Wiki-‐Ali) | [Efforts](wiki/Personal-Efforts-Page-‐‐-Ali-Sonmez) |
-| Ebru Özçakı| [Bio](wiki/Personal-Wiki-‐Ebru) | [Efforts](wiki/Ebru--Efforts) |
-| Musa Kaan Güney | [Bio](wiki/Personal-Wiki-‐Musa) | [Efforts](wiki/Personal-Efforts-Page-‐‐-Musa-Kaan) |
-| Salih Erdem Koçak| [Bio](wiki/Personal-Wiki-‐Erdem) | [Efforts](https://github.com/bounswe/bounswe2025group8/wiki/Personal-Efforts-Page-%E2%80%90%E2%80%90-Salih-Erdem-Koçak) |
-| Abdullah Rüzgar | [Bio](wiki/Personal-Wiki-‐Abdullah) | [Efforts](wiki/Abdullah--Efforts) |
-| Üveys Aydemir | [Bio](wiki/Personal-Wiki-‐Üveys) | [Efforts](wiki/Üveys--Efforts) |
-| Batuhan Büber | [Bio](wiki/Personal-Wiki-‐Batuhan) | [Efforts](wiki/Batuhan--Efforts) |
+| Eray Yüklü | [Bio](wiki/Personal-Wiki-‐Eray) | [Efforts and Contributions](wiki/Eray--Efforts) |
+| Ahmet Eren Aslan| [Bio](wiki/Personal-Wiki-‐Ahmet-Eren) | [Efforts and Contributions](https://github.com/bounswe/bounswe2025group8/wiki/Personal-Efforts-Page-%E2%80%90%E2%80%90-Ahmet-Eren) |
+| Yusuf Kaan Akçay| [Bio](wiki/Personal-Wiki-‐Yusuf) | [Efforts and Contributions](wiki/Yusuf--Efforts) |
+| Alperen Garip| [Bio](wiki/Personal-Wiki-‐Alperen) | [Efforts and Contributions](wiki/Alperen--Efforts) |
+| Ali Sönmez| [Bio](wiki/Personal-Wiki-‐Ali) | [Efforts and Contributions](wiki/Personal-Efforts-Page-‐‐-Ali-Sonmez) |
+| Ebru Özçakı| [Bio](wiki/Personal-Wiki-‐Ebru) | [Efforts and Contributions](wiki/Ebru--Efforts) |
+| Musa Kaan Güney | [Bio](wiki/Personal-Wiki-‐Musa) | [Efforts and Contributions](wiki/Personal-Efforts-Page-‐‐-Musa-Kaan) |
+| Salih Erdem Koçak| [Bio](wiki/Personal-Wiki-‐Erdem) | [Efforts and Contributions](https://github.com/bounswe/bounswe2025group8/wiki/Personal-Efforts-Page-%E2%80%90%E2%80%90-Salih-Erdem-Koçak) |
+| Abdullah Rüzgar | [Bio](wiki/Personal-Wiki-‐Abdullah) | [Efforts and Contributions](wiki/Abdullah--Efforts) |
+| Üveys Aydemir | [Bio](wiki/Personal-Wiki-‐Üveys) | [Efforts and Contributions](wiki/Üveys--Efforts) |
+| Batuhan Büber | [Bio](wiki/Personal-Wiki-‐Batuhan) | [Efforts and Contributions](wiki/Batuhan--Efforts) |
 
 ## :mailbox: [Communication Plan](wiki/Communication-Plan)
 
