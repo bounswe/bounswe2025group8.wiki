@@ -112,6 +112,7 @@
 | Milestone Report: Scenarios Section                                  | 1 hour     | [#139](https://github.com/bounswe/bounswe2025group8/issues/139)       |
 | Milestone Report: Backend Implementation Section                     | 2 hours     | [#140](https://github.com/bounswe/bounswe2025group8/issues/140)       |
 | Demo presentation                                                    | 20 minutes  | 1 of 3 presenters       |
+| Update README                                                    | 20 minutes  |   [#144](https://github.com/bounswe/bounswe2025group8/issues/144)     |
 
 
 # MY PR'S
