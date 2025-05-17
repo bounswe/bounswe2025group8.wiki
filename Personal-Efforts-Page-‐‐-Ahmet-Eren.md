@@ -96,6 +96,7 @@
 
 | Task                                                                 | Duration | Related Issue |
 |----------------------------------------------------------------------|-------------|----------------|
-| Integrate Home page and feed pages with the api's provided from backend                           | 4 hours  |   [branch](https://github.com/bounswe/bounswe2025group8/tree/ahmet-eren/frontend/api/home-page)      |
-| Implemented 2 new api's for getting categories with their task count and getting popular requests| 1-2 hours | [commit](https://github.com/bounswe/bounswe2025group8/commit/0087ca22abb241682e82d786f85de7c48b31017d#diff-9140db211f31d9669f36070dd883f571b6fadce196b9461ef46f27cc8703fbe9) |
-| Used external api for extracting state and cities of the selected countries                          | 45 minutes  |    [commit](https://github.com/bounswe/bounswe2025group8/pull/184/commits/53917d3b216e8c0d9eb883f75c63282ced4a08b0#diff-fcca3ed87714ca440192f5aca885410ab08ee4189b35ddac597d6b9bb154bcd9)      |
+|Integrated Home and Feed pages with backend API                          |  ~24 hours|   [branch](https://github.com/bounswe/bounswe2025group8/tree/ahmet-eren/frontend/api/home-page)      |
+|Implemented new backend endpoints for categories and popular requests| 1-2 hours | [commit](https://github.com/bounswe/bounswe2025group8/commit/0087ca22abb241682e82d786f85de7c48b31017d#diff-9140db211f31d9669f36070dd883f571b6fadce196b9461ef46f27cc8703fbe9) |
+| Used external API for location selection (states/cities)                        | 45 minutes  |    [commit](https://github.com/bounswe/bounswe2025group8/pull/184/commits/53917d3b216e8c0d9eb883f75c63282ced4a08b0#diff-fcca3ed87714ca440192f5aca885410ab08ee4189b35ddac597d6b9bb154bcd9)      |
+| Helped deploying frontend application | 2 hrs | [#205](https://github.com/bounswe/bounswe2025group8/issues/205) |
