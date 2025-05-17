@@ -132,7 +132,7 @@
 | Write Unit Tests for Auth and Request Detail Pages                   | 4 hours     | [#177](https://github.com/bounswe/bounswe2025group8/issues/177) [branch1](https://github.com/bounswe/bounswe2025group8/tree/musa-kaan-guney/frontend/tester/auth-page) [branch2](https://github.com/bounswe/bounswe2025group8/tree/musa-kaan-guney/frontend/tester/request-page)|
 | Call External API for weather information for user location and integrate it to Login Page                       | 30 minutes  | [branch](https://github.com/bounswe/bounswe2025group8/tree/frontend/development)|
 | Frontend and Backend Connection                                      | 5 hours     | [branch](https://github.com/bounswe/bounswe2025group8/tree/frontend/development)|
-| Create a Search User API                                             | 2 hours     | [branch](https://github.com/bounswe/bounswe2025group8/tree/musa-kaan-guney/frontend/api/createAPI)|
+| Create a Search User API                                             | 2 hours     | [branch](https://github.com/bounswe/bounswe2025group8/tree/musa-kaan-guney/frontend/api/searchUserAPI)|
 | Milestone Report: Diagrams Section                                   | 2 hours     | [#138](https://github.com/bounswe/bounswe2025group8/issues/138)
 | Deploy the Frontend                                                  | 2 hours     | [#205](https://github.com/bounswe/bounswe2025group8/issues/205)
 | Update Personal Efforts Page and Link them Related issues and branchs| 2 hours     | [#87](https://github.com/bounswe/bounswe2025group8/issues/87)
