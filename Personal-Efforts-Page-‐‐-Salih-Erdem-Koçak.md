@@ -92,3 +92,5 @@
 | Task                                                                 | Duration | Related Issue |
 |----------------------------------------------------------------------|-------------|----------------|
 | Create Postman Tests                           | 3 hours  |  [#167](https://github.com/bounswe/bounswe2025group8/issues/167)        |
+| Things we did in order to meet milestone, working on making app deployment ready, working on presentation           | 10 hours  |       |
+
