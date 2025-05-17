@@ -28,7 +28,8 @@ Note taker: Batuhan Büber
 ## 📋 Task Distribution
 | Page              | Assignee                                       |
 |-------------------------|-----------------------------------------------|
-| **Login/Register + Create Request**        | Abdullah         |
+| **Login/Register**        | Abdullah         |
+| **Create Request**                | Abdullah                   |
 | **Feed**                | Alperen                   |
-| **Request Details**    | Ebru   |
+| **Request Details**    | Batuhan   |
 | **Profile**    | Batuhan   |
