@@ -82,14 +82,14 @@
 
 | Task                                           | Duration       | Links                                                                                  |
 |------------------------------------------------|----------------|------------------------------------------------------------------------------------------------|
-| Create mobile Profile pages | 15 hours      | Issue: [#181](https://github.com/bounswe/bounswe2025group8/issues/181)                                                               
+| Create mobile Profile pages | 15 hours      | Issue: [#181](https://github.com/bounswe/bounswe2025group8/issues/181)<br>Branch: [batuhan/mobile/profile-page](https://github.com/bounswe/bounswe2025group8/tree/batuhan/mobile/profile-page)<br>Demo: [Video - Profile Page](https://drive.google.com/file/d/1e0GB1VoPCU6jEOntzyIrYu8JxixReF9g/view?usp=sharing)<br>PR: [#187](https://github.com/bounswe/bounswe2025group8/pull/187)                                                          
 | Attend Meeting 12                               | 1 hour         | Note: [Meeting 12](https://github.com/bounswe/bounswe2025group8/wiki/Meeting-Notes-12)          |
 
 ## Week 13
 
 | Task                                                   | Duration   | Links                                                                                  |
 |--------------------------------------------------------|------------|------------------------------------------------------------------------------------------------|
-| Create mobile Request Details pages  | 10 hours | Issue: [#182](https://github.com/bounswe/bounswe2025group8/issues/182)
+| Create mobile Request Details pages  | 10 hours | Issue: [#182](https://github.com/bounswe/bounswe2025group8/issues/182)<br>Branch: [batuhan/mobile/request-details](https://github.com/bounswe/bounswe2025group8/tree/batuhan/mobile/profile-page)<br>Demo: [Video - Request Details](https://drive.google.com/file/d/1x44MDm8N7r_BHjk1_BEwsXUIwtR22suA/view?usp=sharing)<br>PR: [#187](https://github.com/bounswe/bounswe2025group8/pull/187)
 | Record demo video                          | 1 hour  | Issue: [#191](https://github.com/bounswe/bounswe2025group8/issues/191)     |
-| Deploy Mobile App to Production                          | 6 hours  | Issue: [#198](https://github.com/bounswe/bounswe2025group8/issues/198)     | Demo presentation                          | 20 minutes  | 1 of 3 presenters     |
+| Deploy Mobile App to Production                          | 6 hours  | Issue: [#198](https://github.com/bounswe/bounswe2025group8/issues/198)<br>Branch: [batuhan/mobile/integration](https://github.com/bounswe/bounswe2025group8/tree/batuhan/mobile/integration)<br>Demo: [Video - App](https://drive.google.com/file/d/1-CQLt7syZLWNiVpHy24dqh_jMBZWAqjW/view?usp=sharing)<br>PR: [#196](https://github.com/bounswe/bounswe2025group8/pull/196)     | Demo presentation                          | 20 minutes  | 1 of 3 presenters     |
 | Create personal efforts page            | 2 hours | Issue: [#204](https://github.com/bounswe/bounswe2025group8/issues/204)                                   |                                                                            
