@@ -42,7 +42,7 @@
 
 | Task                                                                 | Duration | Related Issue |
 |----------------------------------------------------------------------|-------------|----------------|
-| Update the scenario template                            | 1.5 hours  | [#86](https://github.com/bounswe/bounswe2025group8/issues/86)       |
+| Update the scenario template                            | 0.5 hours  | [#86](https://github.com/bounswe/bounswe2025group8/issues/86)       |
 | Create scenario and its sequence diagram: Ban User                            | 1.5 hours  | [#75](https://github.com/bounswe/bounswe2025group8/issues/75)       |
 
 - A meeting is not held.
