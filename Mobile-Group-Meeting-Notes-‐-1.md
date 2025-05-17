@@ -4,6 +4,7 @@
 May 6, 2025
 
 ## 👤 Attendees
+Note taker: Batuhan Büber
 * Abdullah Rüzgar
 * Alperen Garip
 * Ebru Özçakı
