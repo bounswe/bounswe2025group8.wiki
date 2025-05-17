@@ -136,3 +136,5 @@
 | Milestone Report: Diagrams Section                                   | 2 hours     | [#138](https://github.com/bounswe/bounswe2025group8/issues/138)
 | Deploy the Frontend                                                  | 2 hours     | [#205](https://github.com/bounswe/bounswe2025group8/issues/205)
 | Update Personal Efforts Page and Link them Related issues and branchs| 2 hours     | [#87](https://github.com/bounswe/bounswe2025group8/issues/87)
+| Create a Personal Contribution for Milestone Report                  | 1.30 hours  | [Personal Contribution Report](https://github.com/bounswe/bounswe2025group8/wiki/Personal-Contribution-for-Milestone-Report)
+| Update Frontend Milestone Report                                     | 20 minutes  | [Frontend Milestone Report](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Part-of-the-Implementation-Milestone-Report)
