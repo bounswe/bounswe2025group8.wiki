@@ -90,3 +90,4 @@
 | Task                                                   | Duration   | Related Issue                                                                                  |
 |--------------------------------------------------------|------------|------------------------------------------------------------------------------------------------|
 | Create Personal Effort Page                           | 1 hour  | [#202](https://github.com/bounswe/bounswe2025group8/issues/202)   |
+| Review and Update Mobile implementation report | 30 minutes     | [#142](https://github.com/bounswe/bounswe2025group8/issues/142)| 
