@@ -134,5 +134,5 @@
 | Frontend and Backend Connection                                      | 5 hours     | [branch](https://github.com/bounswe/bounswe2025group8/tree/frontend/development)|
 | Create a Search User API                                             | 2 hours     | [branch](https://github.com/bounswe/bounswe2025group8/tree/musa-kaan-guney/frontend/api/createAPI)|
 | Milestone Report: Diagrams Section                                   | 2 hours     | [#138](https://github.com/bounswe/bounswe2025group8/issues/138)
-| Deploy the Frontend                                                  | 2 hours     | 
+| Deploy the Frontend                                                  | 2 hours     | [#205](https://github.com/bounswe/bounswe2025group8/issues/205)
 | Update Personal Efforts Page and Link them Related issues and branchs| 2 hours     | [#87](https://github.com/bounswe/bounswe2025group8/issues/87)
