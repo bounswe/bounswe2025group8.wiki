@@ -42,6 +42,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 - [Meeting #10](wiki/Meeting-Notes-10)
 - [Frontend Meeting #2](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-2)
 - [Meeting #11](wiki/Meeting-Notes-11)
+- [Mobile Meeting #1](https://github.com/bounswe/bounswe2025group8/wiki/Mobile-Group-Meeting-Notes-%E2%80%90-1)
 - [Frontend Meeting #3](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-3)
 - [Frontend Meeting #4](https://github.com/bounswe/bounswe2025group8/wiki/Frontend-Group-Meeting-Notes-%E2%80%90-4)
 - [Meeting #12](wiki/Meeting-Notes-12)
@@ -151,7 +152,6 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 
    </details>
 
-## Design
-   - [Web](https://app.visily.ai/projects/5a114782-8979-4c3c-97c0-9de2e5d13f20/boards/1849186)
+## UI/UX Design
    - [Mobile](https://app.visily.ai/projects/5a114782-8979-4c3c-97c0-9de2e5d13f20/boards/1740661)
-
+   - [Web](https://app.visily.ai/projects/5a114782-8979-4c3c-97c0-9de2e5d13f20/boards/1849186)
