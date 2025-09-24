@@ -1,5 +1,5 @@
 # 👤About me
-Hi! I’m a 4th-year Computer Engineering and Mathematics student at Boğaziçi University and a former math olympiad student. I enjoy watching and playing football, and I love working on new mathematics problems.
+Hi! I’m a 5th-year Computer Engineering and Mathematics student at Boğaziçi University and a former math olympiad student. I enjoy watching and playing football, and I love working on new mathematics problems.
 ***
 
 
