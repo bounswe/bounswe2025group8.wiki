@@ -7,7 +7,7 @@
 - [Ali](Personal-Wiki-‐Ali)
 - [Alperen](Personal-Wiki-‐Alperen)
 - [Batuhan](Personal-Wiki-‐Batuhan)
-- [Ebru](Personal-Wiki-‐Ebru)
+- [Eren](Personal-Wiki--Eren)
 - [Eray](Personal-Wiki-‐Eray)
 - [Erdem](Personal-Wiki-‐Erdem)
 - [Musa](Personal-Wiki-‐Musa)
