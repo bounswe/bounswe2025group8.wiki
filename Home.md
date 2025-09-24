@@ -18,9 +18,6 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 | Üveys Aydemir | [Bio](wiki/Personal-Wiki-‐Üveys) | [Efforts and Contributions](https://github.com/bounswe/bounswe2025group8/wiki/Personal-Efforts-Page-%E2%80%90%E2%80%90-Uveys-Aydemir) |
 | Batuhan Büber | [Bio](wiki/Personal-Wiki-‐Batuhan) | [Efforts and Contributions](https://github.com/bounswe/bounswe2025group8/wiki/Personal-Efforts-Page-%E2%80%90%E2%80%90-Batuhan-Büber) |
 
-
-## :pencil2: [Project Plan](wiki/Project-Plan)
-
 ## :mailbox: [Communication Plan](wiki/Communication-Plan)
 
 ## 💭 Meeting Notes
