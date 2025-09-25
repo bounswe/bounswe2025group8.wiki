@@ -129,6 +129,7 @@
 # 📅 Meeting Notes
 
 # 🧪 Lab Reports
+- [Lab 1](Lab1)
 
 # 🗂️ Archive
 <details>
