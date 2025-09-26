@@ -4,7 +4,7 @@
   <img src="https://avatars.githubusercontent.com/u/162128371?s=400&u=ac1243fe891f83304d190ebde4ae4b6b72f3e0e6&v=4" width="175px" align = "left" />
 
 <p>
-Hello! I'm Eray Yüklü. I am a 3rd year Computer Engineering student at Bogazici University. I'm interested with technology topics and coding since my High School years and Computer Engineering was my dream job. Now, I'm very close to the point that I want to be and this is very exciting.
+Hello! I'm Eray Yüklü. I am a 4th year Computer Engineering student at Bogazici University. I'm interested with technology topics and coding since my High School years and Computer Engineering was my dream job. Now, I'm very close to the point that I want to be and this is very exciting.
 </p>
 
 <p>
