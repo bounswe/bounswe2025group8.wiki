@@ -127,6 +127,7 @@
 # :mailbox: [Communication Plan](wiki/Communication-Plan)
 
 # 📅 Meeting Notes
+- [Meeting 1](https://github.com/bounswe/bounswe2025group8/wiki/452---Meeting-Notes-1)
 
 # 🧪 Lab Reports
 - [Lab 1](Lab1)
