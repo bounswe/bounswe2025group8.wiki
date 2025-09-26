@@ -15,7 +15,7 @@
 - [x] Ahmet Eren Aslan
 - [ ] Alperen Garip
 - [x] Batuhan Büber
-- [x] Hayrettin Eren Sönmez
+- [x] Hayrettin Eren Yıldız
 - [x] Eray Yüklü
 - [x] Erdem Koçak
 - [x] Musa Kaan Güney
