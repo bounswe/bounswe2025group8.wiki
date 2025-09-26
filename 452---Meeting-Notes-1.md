@@ -3,7 +3,7 @@
 ## Meeting Information
 * **Date:** 25/09/2025 19:00 - 20:00
 * **Platform:** Google Meet
-* **Note Taker:** Eray
+* **Note Taker:** Eray Yüklü 
 
 ---
 
@@ -15,7 +15,7 @@
 - [x] Ahmet Eren Aslan
 - [ ] Alperen Garip
 - [x] Batuhan Büber
-- [x] Ebru Özçakı
+- [x] Hayrettin Eren Sönmez
 - [x] Eray Yüklü
 - [x] Erdem Koçak
 - [x] Musa Kaan Güney
