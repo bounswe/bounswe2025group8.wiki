@@ -71,11 +71,20 @@ This document outlines the complete set of functional and non-functional require
 - 1.1.1.1 Guest users shall be able to **register** using their credentials. These credentials are: Name, surname, username, e-mail address and phone number.
 - 1.1.1.2 Registered users shall be able to **log in** using their e-mail address and password.
 - 1.1.1.3 Registered users shall have **password recovery** options available.
+- 1.1.1.4 Account activation shall require **e-mail verification**.
+- 1.1.1.5 Passwords shall meet **minimum strength**. _(We should define what we mean by "minimum")_
+- 1.1.1.6 Credentials shall be **stored with strong one-way hashing**.
+- 1.1.1.7 **2FA** shall be available as an optional control. 
+- 1.1.1.8 Registration shall include **explicit consent** to privacy/terms; collect **minimum necessary data** only.
+- 1.1.1.9 Login/register forms shall support **internationalized input**, **standard language tags (BCP 47)**, **RTL (Right-to-Left)** where applicable, and **locale-aware** dates/numbers.
+- 1.1.1.10 All form fields shall have **clear error messages** (announced to assistive tech), **keyboard operability**, **sufficient color contrast**, and **scalable text**.
 
 <a name="guest-user"></a>
 #### **1.1.2 Guest User**
 - 1.1.2.1 Guest users shall be able to **view public assistance requests** but cannot interact with them.
 - 1.1.2.2 To **post a request** or **volunteer**, guest users shall **register and log in**.
+- 1.1.2.3 Public pages shall maintain **sufficient color contrast**, **text scalability**, and **full keyboard navigation**.
+- 1.1.2.4 Where interaction is disabled for guests, the UI shall **clearly explain why** and how to enable access (register/login).
 
 <a name="registered-user"></a>
 #### **1.1.3 Registered User**
@@ -84,16 +93,26 @@ This document outlines the complete set of functional and non-functional require
 - 1.1.3.3 Registered users shall have access to a **dashboard** displaying their current activities and past activities.
 - 1.1.3.4 Requesters shall be able to cancel or update their tasks.
 - 1.1.3.5 Registered users shall be able to enter location for tasks manually.
+- 1.1.3.6 Users shall be able to **view and export** their own activity history; an **activity feed** shall be **exportable in Activity Streams 2.0** where applicable. *(Activity Streams 2.0; Portability)*
+- 1.1.3.7 Users shall have **data rights controls**: view/download their data, **withdraw consent**, and **request deletion** via the UI.
+- 1.1.3.8 Location entry shall support **locale formats**; exact location is **hidden from public by default**. 
+- 1.1.3.9 The dashboard shall show **community impact indicators** (e.g., fulfilled requests, hours contributed) in **accessible visual and textual forms**.
+- 1.1.3.10 Create/edit flows shall be **WCAG-conformant** (labels, focus order, contrast, keyboard operability).
 
 <a name="administrator"></a>
 #### **1.1.4 Administrator**
 - 1.1.4.1 Administrators shall be able to **manage registered user accounts**.
 - 1.1.4.2 Administrators shall be able to **monitor and moderate content** posted on the platform.
+- 1.1.4.3 Administrators shall have **reporting, triage, escalation, and resolution** tools for harmful behavior with **auditable logs** and **transparent outcomes**.
+- 1.1.4.4 Administrative capabilities shall follow **role-based access control** and **least-privilege**.
 
 <a name="registered-user-interactions"></a>
 #### **1.1.5 Registered User Interactions**
-- 1.1.5.1 Registered users shall be able to **communicate**.
+- 1.1.5.1 Registered users shall be able to **communicate via a private channel**.
 - 1.1.5.2 Registered users shall be able to **rate and review** each other after task completion.
+- 1.1.5.3 Users shall be able to **report**, **block**, and **mute** other users or content.
+- 1.1.5.4 Rating/review features shall include **guidelines**, **dispute/appeal** mechanisms, and checks that **discourage harassment or bias** (e.g., rate-limits, flagging).
+- 1.1.5.5 Communication UIs shall support **multiple languages**, **alt text** for non-text content, and **keyboard navigation**.
 
 <a name="personal-page"></a>
 #### **1.1.6 Personal Page**
