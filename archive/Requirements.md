@@ -168,11 +168,13 @@ This document outlines the complete set of functional and non-functional require
 - 1.2.6.2 Voluntary donations would sustain the app.
 
 <a name="bookmarking"></a>
-### **1.2.7 Bookmarking**
-- 1.2.7.1 Registered users shall be able to bookmark tasks, and follow each other.
-- 1.2.7.2 Bookmarked items shall be organized using predefined tags provided by community admins, allowing users to select these tags for searching.
-- 1.2.7.3 Registered users shall receive notifications when a bookmarked task is updated.
-- 1.2.7.4 Bookmarks shall be kept private.
+### **1.2.7 Bookmarking
+
+- 1.2.7.1 Registered users shall be able to bookmark tasks, and follow each other.  
+- 1.2.7.2 Bookmarked items shall be organized using predefined tags provided by community admins, allowing users to select these tags for searching.  
+- 1.2.7.3 Registered users shall receive notifications when a bookmarked task is updated.  
+- 1.2.7.4 Bookmarks shall be kept private.  
+- 1.2.7.5 The system shall represent bookmarking and following activities in a standardized format (e.g., Activity Streams 2.0) to enable interoperability and data portability.  
 
 ---
 
@@ -181,24 +183,41 @@ This document outlines the complete set of functional and non-functional require
 
 <a name="performance"></a>
 ### **2.1 Performance and Scalability**
-- 2.1.1 The system shall provide a responsive experience with page load times of under **2 seconds** for 95% of user requests, ensuring smooth interactions across devices.
-- 2.1.2 The system shall efficiently handle varying levels of traffic by supporting up to **5,000 concurrent users** and processing up to **500 requests per second** during peak hours.
-- 2.1.3 The system shall continuously monitor performance metrics—including average response time, server load, and downtime—to maintain optimal operation, targeting a minimum uptime of **99.9%**.
+
+- 2.1.1 The system shall provide a responsive experience with page load times of under 2 seconds for 95% of user requests, ensuring smooth interactions across devices.  
+- 2.1.2 The system shall efficiently handle varying levels of traffic by supporting up to 5,000 concurrent users and processing up to 500 requests per second during peak hours.  
+- 2.1.3 The system shall continuously monitor performance metrics—including average response time, server load, and downtime—to maintain optimal operation, targeting a minimum uptime of 99.9%.  
+
+---
 
 <a name="accessibilityavailability"></a>
 ### **2.2 Accessibility/Availability**
-- 2.2.1 The platform shall conform to **WCAG 2.1 Level AA** standards and ensure that at least **95%** of its pages are designed to be highly accessible to all users, including those with disabilities..
-- 2.2.2 The system shall maintain an availability target of **99.9%** uptime, which translates to no more than approximately **8.77 hours of downtime per year**.
+
+- 2.2.1 The platform shall conform to WCAG 2.1 Level AA standards and ensure that at least 95% of its pages are designed to be highly accessible to all users, including those with disabilities.  
+- 2.2.1.1 This includes providing text alternatives for non-text content, ensuring sufficient color contrast, scalable text, keyboard navigation support, and compatibility with assistive technologies.  
+- 2.2.2 The system shall maintain an availability target of 99.9% uptime, which translates to no more than approximately 8.77 hours of downtime per year.  
+- 2.2.3 The platform shall support internationalization (i18n) by using BCP 47 language tags, handling left-to-right and right-to-left scripts, and applying locale-appropriate formats for dates, numbers, and currencies.  
+
+---
 
 <a name="privacy"></a>
 ### **2.3 Privacy and Security**
-- 2.3.1 The platform shall comply with the **General Data Protection Regulation (GDPR)**, ensuring that all personal data is processed in a lawful, transparent, and purpose-specific manner.
-- 2.3.2 The platform shall adhere to the **Turkish Law on the Protection of Personal Data (KVKK)** by enforcing data minimization, ensuring data accuracy, and implementing robust security measures to prevent unauthorized access and data breaches.
-- 2.3.3 The platform shall present clear and comprehensive privacy policies that detail how user data is collected, stored, processed, and shared, ensuring transparency and user awareness.
+
+- 2.3.1 The platform shall comply with the General Data Protection Regulation (GDPR), ensuring that all personal data is processed in a lawful, transparent, and purpose-specific manner.  
+- 2.3.2 The platform shall adhere to the Turkish Law on the Protection of Personal Data (KVKK) by enforcing data minimization, ensuring data accuracy, and implementing robust security measures to prevent unauthorized access and data breaches.  
+- 2.3.3 The platform shall present clear and comprehensive privacy policies that detail how user data is collected, stored, processed, and shared, ensuring transparency and user awareness.  
+- 2.3.4 Privacy by Design shall be applied: collect only minimum necessary data, support anonymization/pseudonymization where possible, and provide users with clear consent and control over their data.  
+- 2.3.5 All sensitive data shall be encrypted both in transit and at rest, with strong authentication and access control mechanisms.  
+
+---
 
 <a name="uiux-usability"></a>
 ### **2.4 UI/UX (Usability)**
-- 2.4.1 The user interface shall be designed for maximum usability, featuring intuitive navigation and a clear presentation of critical information (such as task details and user ratings) to facilitate a seamless user experience
+
+- 2.4.1 The user interface shall be designed for maximum usability, featuring intuitive navigation and a clear presentation of critical information (such as task details and user ratings) to facilitate a seamless user experience.  
+- 2.4.2 The interface shall follow consistent and predictable navigation patterns, adapting to different devices and contexts (responsive/adaptive design).  
+- 2.4.3 The system shall support inclusive design principles, ensuring equitable access across abilities, cultures, and demographics, and avoiding discriminatory patterns.  
+- 2.4.4 The system shall provide feedback and recognition mechanisms (e.g., likes, badges, or acknowledgments) to encourage participation and highlight contributions.  
 ---
 
 ## Glossary
