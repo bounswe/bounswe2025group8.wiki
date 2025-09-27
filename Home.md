@@ -87,7 +87,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
    <summary>Confirm Task Completion</summary>
 
    - [Confirm Task Completion - Scenario](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Confirm-Task-Completion)
-   - [Confirm Task Completion - Sequence Diagram](https://github.com/user-attachments/assets/5bfcef90-326d-4f72-923c-7c0671613278)
+   - [Confirm Task Completion - Sequence Diagram Old](https://github.com/user-attachments/assets/5bfcef90-326d-4f72-923c-7c0671613278)
 
    </details>
 
@@ -95,7 +95,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
    <summary>Change Profile Information</summary>
 
    - [Change Profile Information - Scenario](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Change-Profile-Information)
-   - [Change Profile Information - Sequence Diagram](https://github.com/user-attachments/assets/ae6689b9-89e5-4ee2-90d5-54b2f0ffd73c)
+   - [Change Profile Information - Sequence Diagram Old](https://github.com/user-attachments/assets/ae6689b9-89e5-4ee2-90d5-54b2f0ffd73c)
 
    </details>
 
