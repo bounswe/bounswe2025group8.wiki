@@ -2,3 +2,4 @@
 - Created Issues: [208](https://github.com/bounswe/bounswe2025group8/issues/208), [209](https://github.com/bounswe/bounswe2025group8/issues/209), [211](https://github.com/bounswe/bounswe2025group8/issues/211)
 - Contributed PRs: [237](https://github.com/bounswe/bounswe2025group8/pull/237), [239](https://github.com/bounswe/bounswe2025group8/pull/239)
 - Reviewed PRs: [239](https://github.com/bounswe/bounswe2025group8/pull/239)
+- Lab report: [Lab 1](https://github.com/bounswe/bounswe2025group8/wiki/Lab1) 
