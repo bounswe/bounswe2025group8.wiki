@@ -55,7 +55,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
    <summary>Select Assignee</summary>
 
    - [Select Assignee - Scenario](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Select-Assignee)
-   - [Select Assignee - Sequence Diagram](https://github.com/user-attachments/assets/78a359bb-b60c-4411-86e5-eb155b503a10)
+   - [Select Assignee - Sequence Diagram](https://github.com/user-attachments/assets/628e0e65-15cb-43fa-a4dc-6463ad211995)
 
    </details>
 
