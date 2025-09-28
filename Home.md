@@ -47,7 +47,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
    <summary>Register</summary>
 
    - [Register - Scenario](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Register)
-   - [Register - Sequence Diagram](https://github.com/user-attachments/assets/7eea7b4a-fa7f-4a32-8257-d27d2d35f88d)
+   - [Register - Sequence Diagram](https://github.com/user-attachments/assets/b266d8cd-2df0-4449-8b4c-0b8d31caae2d)
 
    </details>
 
