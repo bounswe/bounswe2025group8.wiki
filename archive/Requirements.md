@@ -170,11 +170,10 @@ This document outlines the complete set of functional and non-functional require
 - 1.2.1.2 Registered users shall have the ability to customize notification settings (e.g., email, push notifications).
 - 1.2.1.3 Registered users shall be allowed to share their phone numbers only after a task has been assigned. A built-in chat feature is not required.
 - 1.2.1.4 Notifications shall be sent for updates related to users, bookmarked users, tasks, and potentially specific categories.
-- 1.2.1.5 Notification settings shall not be customizable by users.
-- 1.2.1.6 Notifications shall respect user privacy: they shall not include sensitive personal data (e.g., phone number, exact address) unless explicitly authorized.
-- 1.2.1.7 Notification delivery shall support multiple languages and locale-specific date/time formatting.
-- 1.2.1.8 Notifications shall be delivered in accessible formats (screen-reader friendly, distinguishable from background, actionable via keyboard where relevant).
-- 1.2.1.9 All notification events shall be logged securely to provide traceability and accountability.
+- 1.2.1.5 Notifications shall respect user privacy: they shall not include sensitive personal data (e.g., phone number, exact address) unless explicitly authorized.
+- 1.2.1.6 Notification delivery shall support multiple languages and locale-specific date/time formatting.
+- 1.2.1.7 Notifications shall be delivered in accessible formats (screen-reader friendly, distinguishable from background, actionable via keyboard where relevant).
+- 1.2.1.8 All notification events shall be logged securely to provide traceability and accountability.
 
 
 <a name="search"></a>
