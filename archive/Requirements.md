@@ -165,15 +165,6 @@ This document outlines the complete set of functional and non-functional require
 
 <a name="notifications"></a>
 ### **1.2.1 Communication & Notifications**
-- 1.2.1.1 The system shall send **real-time notifications** when a registered user’s request is accepted or updated.
-- 1.2.1.2 Registered users shall have the ability to **customize notification settings** (e.g., email, push notifications).
-- 1.2.1.3 Registered users shall be allowed to share their phone numbers only after a task has been assigned. A built-in chat feature is not required.
-- 1.2.1.4 Notifications shall be sent for updates related to users, bookmarked users, tasks, and potentially specific categories.
-- 1.2.1.5 Notification settings shall not be customizable by users.
-
-
-<a name="search"></a>
-### **1.2.2 Search**
 - 1.2.1.1 The system shall send real-time notifications when a registered user’s request is accepted or updated.
 - 1.2.1.2 Registered users shall have the ability to customize notification settings (e.g., email, push notifications).
 - 1.2.1.3 Registered users shall be allowed to share their phone numbers only after a task has been assigned. A built-in chat feature is not required.
@@ -184,10 +175,23 @@ This document outlines the complete set of functional and non-functional require
 - 1.2.1.8 Notifications shall be delivered in accessible formats (screen-reader friendly, distinguishable from background, actionable via keyboard where relevant).
 - 1.2.1.9 All notification events shall be logged securely to provide traceability and accountability.
 
+
+<a name="search"></a>
+### **1.2.2 Search**
+- 1.2.2.1 The system shall provide a **search function** allowing all users to find assistance requests based on keywords, location, and category.
+- 1.2.2.2 Registered user profiles shall be accessed through searching and filtering. Location and rating shall be used as filters.
+- 1.2.2.3 The engagement metrics, including the number of created tasks, completed tasks, completion rate, and average rating, shall be incorporated into the default task sorting criteria.
+- 1.2.2.4 There shall be an option to filter tasks by rating and a sorting feature.
+- 1.2.2.5 The task titles shall be searchable.
+- 1.2.2.6 The default sorting shall be based on a combination of criteria, including deadline, location, and the registered user's past activity. However, all users shall have the flexibility to customize the sorting criteria according to their preferences.
+- 1.2.2.7 The search and filtering functions shall be **accessible** with keyboard navigation, text alternatives, predictable focus order, and compatibility with assistive technologies.
+- 1.2.2.8 The system shall support **multilingual search** using **standard language tags (BCP 47)** and handle **RTL (Right-to-Left)** scripts where applicable.
+
 <a name="labels"></a>
 ### **1.2.3 Labels**
 - 1.2.3.1 Registered users shall be able to add **tags/labels** to their assistance requests to improve discoverability.
 - 1.2.3.2 The system shall allow filtering based on **labels**.
+- 1.2.3.3 Labels shall support **multiple languages and scripts** (LTR and RTL).
 
 <a name="review-and-rating-system"></a>
 ### **1.2.4 Review & Rating System**
@@ -196,20 +200,26 @@ This document outlines the complete set of functional and non-functional require
 - 1.2.4.3 There shall be reporting system to prevent fake reviews.
 - 1.2.4.4 Reviews shall not be anonymous.
 - 1.2.4.5 Registered users shall be able to see their improvement over time through badges (5 tasks completed, 10 tasks completed etc.; graphs are optional).
+- 1.2.4.6 User activities related to reviews and ratings shall be represented in **Activity Streams 2.0** format to support interoperability and social engagement.
+- 1.2.4.7 Review and rating information shall be available to **assistive technologies** to ensure inclusivity. 
 
 <a name="admin-and-moderation-features"></a>
 ### **1.2.5 Admin & Moderation Features**
 - 1.2.5.1 There could be admins selected from registered users of the communities (optional).
 - 1.2.5.2 Community admins shall be able to close tasks with a comment, delete tasks, suspend accounts, but not have control over privacy-related matters.
 - 1.2.5.3 Foul language shall be reported by registered users.
+- 1.2.5.4 Admin moderation actions (task closures, suspensions, deletions) shall be **logged** and represented in **Activity Streams 2.0** format.
+- 1.2.5.5 Moderation features shall follow **fairness and non-discrimination principles**, ensuring equal treatment across demographics, cultures, and abilities.
 
 <a name="payments-and-monetization"></a>
 ### **1.2.6 Payments & Monetization**
 - 1.2.6.1 There shall not be any kind of payment system.
 - 1.2.6.2 Voluntary donations would sustain the app.
+- 1.2.6.3 If donation tracking is implemented, donation-related activities shall be represented in **Activity Streams 2.0** format for interoperability. 
+- 1.2.6.4 Donation data shall follow **privacy by design principles**: collect only minimal necessary information, ensure anonymization/pseudonymization where possible, and provide clear transparency to users.
 
 <a name="bookmarking"></a>
-### **1.2.7 Bookmarking
+### 1.2.7 Bookmarking
 
 - 1.2.7.1 Registered users shall be able to bookmark tasks, and follow each other.  
 - 1.2.7.2 Bookmarked items shall be organized using predefined tags provided by community admins, allowing users to select these tags for searching.  
