@@ -182,7 +182,7 @@
    <summary>Recover Password</summary>
 
    - [Recover Password - Scenario](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Recover-Password)
-   - [Recover Password - Sequence Diagram](https://github.com/user-attachments/assets/2584331f-a763-477f-ae09-704ec652ef0d)
+   - [Recover Password - Sequence Diagram](https://github.com/user-attachments/assets/f7581028-4c98-4e03-b5ca-f00484ea7e03)
 
    </details>
 
