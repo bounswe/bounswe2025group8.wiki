@@ -1,0 +1,9 @@
+- Assigned Issues: [210](https://github.com/bounswe/bounswe2025group8/issues/210), [213](https://github.com/bounswe/bounswe2025group8/issues/213), [214](https://github.com/bounswe/bounswe2025group8/issues/214), [224](https://github.com/bounswe/bounswe2025group8/issues/224), [241](https://github.com/bounswe/bounswe2025group8/issues/241)
+   - **210**: Review the deliverables of the previous semester to learn from the mistakes
+   - **213**: Update the Wiki page as defined in "Lab Report Guidelines"
+   - **214**: Update the communication plan
+   - **224**: Update the use case diagram and Register sequence diagram according to projects current requirements and implementation.
+   - **241**: Create the personal weekly report
+- Created Issues: [215](https://github.com/bounswe/bounswe2025group8/issues/215), [241](https://github.com/bounswe/bounswe2025group8/issues/241)
+- Contributed PRs: None
+- Attended Meetings: None
