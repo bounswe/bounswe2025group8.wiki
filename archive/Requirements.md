@@ -118,22 +118,34 @@ This document outlines the complete set of functional and non-functional require
 <a name="personal-page"></a>
 #### **1.1.6 Personal Page**
 - 1.1.6.1 The system shall display each registered user’s essential information -including name, past and active tasks, average rating, total completed tasks, and reviews- without revealing the registered user’s location.
-- 1.1.6.2 Registered users shall be able to **edit their personal information**.
+- 1.1.6.2 Registered users shall be able to edit their personal information.
+- 1.1.6.3 Sensitive data (e.g. phone, exact location) shall not be public by default.
+- 1.1.6.4 Personal page content shall be accessible: text alternatives for images (e.g., profile pictures), keyboard navigation, and screen-reader-friendly structure.
+- 1.1.6.5 Personal information editing shall support internationalization (Unicode, BCP 47 tags, locale-aware formatting).
+
 
 <a name="feed"></a>
 #### **1.1.7 Feed**
-- 1.1.7.1 Registered users shall have a **personalized feed** displaying relevant assistance requests.
+- 1.1.7.1 Registered users shall have a personalized feed displaying relevant assistance requests.
 - 1.1.7.2 All users shall be able to filter assistance requests based on relevant criteria (e.g., category, location, urgency) to facilitate easy discovery.
+- 1.1.7.3 The feed shall support Activity Streams 2.0 representation for interoperability and portability.
+- 1.1.7.4 Filters and sorting controls shall be fully accessible (keyboard operable, assistive technology compatible, with sufficient contrast).
+- 1.1.7.5 Feed ranking or personalization algorithms shall be transparent, with explanations provided to users on why items appear.
+
 
 <a name="task-creation-and-management"></a>
 #### **1.1.8 Task Creation & Management**
-- 1.1.8.1 Tasks shall include:  title, description, category, location, deadline, requirements, urgency level and volunteer number.
+- 1.1.8.1 Tasks shall include: title, description, category, location, deadline, requirements, urgency level and volunteer number.
 - 1.1.8.2 All users shall be able to categorize tasks (groceries, tutoring, repairs, etc.).
 - 1.1.8.3 Volunteers shall be able to browse and search available tasks.
 - 1.1.8.4 All users shall be able to track task status (posted, assigned, in-progress, completed).
 - 1.1.8.5 Registered users shall be able to attach photos to task requests when relevant.
 - 1.1.8.6 Registered users shall be able to use auto-creation option for recurring tasks.
 - 1.1.8.7 Recurring tasks should not be re-created if no volunteers were assigned. Non-recurring tasks should expire on the deadline.
+- 1.1.8.8 Task creation/editing forms shall comply with WCAG (labels, focus order, error identification) and support multilingual input.
+- 1.1.8.9 Uploaded photos shall require alt text for accessibility, and metadata (e.g., GPS location in EXIF) shall be stripped or anonymized by default.
+- 1.1.8.10 Task recurrence and deadlines shall respect locale-aware date/time formats. (i18n)
+- 1.1.8.11 Task data shall be stored securely and only shared with authorized users (e.g., assignee, requester). (Security & Protection)
 
 <a name="task-assignment-and-completion"></a>
 #### **1.1.9 Task Assignment & Completion**
@@ -142,6 +154,10 @@ This document outlines the complete set of functional and non-functional require
 - 1.1.9.3 Requesters shall be able to select the assignee among volunteers.
 - 1.1.9.4 Requesters shall be able to change the assignee for a task after it was assigned to a volunteer.
 - 1.1.9.5 Registered users shall not be able to volunteer for a task once it has been assigned. However, if the assignment is canceled, the task shall become available for new volunteers.
+- 1.1.9.6 Communication of sensitive details (phone, address) shall be encrypted in transit and access-logged.
+- 1.1.9.7 Task completion workflows shall provide accessible confirmation dialogs and feedback messages.
+- 1.1.9.8 Assignment and completion activities shall be available for export in Activity Streams 2.0 format where relevant.
+
 
 <a name="system-requirements"></a>
 ## **1.2 System Requirements**
@@ -157,12 +173,15 @@ This document outlines the complete set of functional and non-functional require
 
 <a name="search"></a>
 ### **1.2.2 Search**
-- 1.2.2.1 The system shall provide a **search function** allowing all users to find assistance requests based on keywords, location, and category.
-- 1.2.2.2 Registered user profiles shall be accessed through searching and filtering. Location and rating shall be used as filters.
-- 1.2.2.3 The engagement metrics, including the number of created tasks, completed tasks, completion rate, and average rating, shall be incorporated into the default task sorting criteria
-- 1.2.2.4 There shall be an option to filter tasks by rating and a sorting feature.
-- 1.2.2.5 The task titles shall be searchable.
-- 1.2.2.6 The default sorting shall be based on a combination of criteria, including deadline, location, and the registered user's past activity. However, all users shall have the flexibility to customize the sorting criteria according to their preferences.
+- 1.2.1.1 The system shall send real-time notifications when a registered user’s request is accepted or updated.
+- 1.2.1.2 Registered users shall have the ability to customize notification settings (e.g., email, push notifications).
+- 1.2.1.3 Registered users shall be allowed to share their phone numbers only after a task has been assigned. A built-in chat feature is not required.
+- 1.2.1.4 Notifications shall be sent for updates related to users, bookmarked users, tasks, and potentially specific categories.
+- 1.2.1.5 Notification settings shall not be customizable by users.
+- 1.2.1.6 Notifications shall respect user privacy: they shall not include sensitive personal data (e.g., phone number, exact address) unless explicitly authorized.
+- 1.2.1.7 Notification delivery shall support multiple languages and locale-specific date/time formatting.
+- 1.2.1.8 Notifications shall be delivered in accessible formats (screen-reader friendly, distinguishable from background, actionable via keyboard where relevant).
+- 1.2.1.9 All notification events shall be logged securely to provide traceability and accountability.
 
 <a name="labels"></a>
 ### **1.2.3 Labels**
