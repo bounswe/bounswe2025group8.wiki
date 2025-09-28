@@ -6,4 +6,5 @@
 * Updated UML Sequence diagrams for Select Assignee and Recover Password features based on current implementation → [#225](https://github.com/bounswe/bounswe2025group8/issues/225)
 * Organized physical meeting with Erdem for Monday evening to review and fix issues with last year's deployment → [#231](https://github.com/bounswe/bounswe2025group8/issues/231)
 * Analyzed current backend implementation and reviewed existing API documentation to identify areas for improvement and updates → [#232](https://github.com/bounswe/bounswe2025group8/issues/232)
+* Review and close the Abdullah's Sequence Diagram issue →[#228](https://github.com/bounswe/bounswe2025group8/issues/228)
 * Created weekly personal efforts reporting issue → [#238](https://github.com/bounswe/bounswe2025group8/issues/238)
