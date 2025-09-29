@@ -1,0 +1,11 @@
+- Assigned Issues: [208](https://github.com/bounswe/bounswe2025group8/issues/208), [210](https://github.com/bounswe/bounswe2025group8/issues/210), [219](https://github.com/bounswe/bounswe2025group8/issues/219), [230](https://github.com/bounswe/bounswe2025group8/issues/230), [235](https://github.com/bounswe/bounswe2025group8/issues/235), [236](https://github.com/bounswe/bounswe2025group8/issues/236)
+   - **208**: Plan and create new milestones
+   - **210**: Review the deliverables of the previous semester to learn from the mistakes
+   - **219**: Update the requirements according to the given standards
+   - **230**: Improve Login & Register Feature
+   - **235**: Implement the frontend of the login/register page
+   - **236**: Create the personal weekly report
+- Created Issues: [236](https://github.com/bounswe/bounswe2025group8/issues/236)
+- Contributed PRs: [237](https://github.com/bounswe/bounswe2025group8/pull/237), [239](https://github.com/bounswe/bounswe2025group8/pull/239)
+- Reviewed PRs: [#237](https://github.com/bounswe/bounswe2025group8/pull/237)
+- Attended Meetings: [216](https://github.com/bounswe/bounswe2025group8/issues/216)
