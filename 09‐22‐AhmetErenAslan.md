@@ -1,0 +1,10 @@
+- Assigned Issues: [208](https://github.com/bounswe/bounswe2025group8/issues/208),[209](https://github.com/bounswe/bounswe2025group8/issues/209),[210](https://github.com/bounswe/bounswe2025group8/issues/210), [220](https://github.com/bounswe/bounswe2025group8/issues/220), [235](https://github.com/bounswe/bounswe2025group8/issues/235), [240](https://github.com/bounswe/bounswe2025group8/issues/240)
+   - **208**: Plan and create new milestones
+   - **209**: Archive old files as wanted in the Lab1
+   - **210**: Review the deliverables of the previous semester to learn from the mistakes
+   - **220**: Update the requirements according to the given standards
+   - **235**: Implement the frontend of the login/register page
+   - **240**: Create the personal weekly report
+- Created Issues: [240](https://github.com/bounswe/bounswe2025group8/issues/240)
+- Contributed PRs: [237](https://github.com/bounswe/bounswe2025group8/pull/237), [239](https://github.com/bounswe/bounswe2025group8/pull/239)
+- Attended Meetings: [216](https://github.com/bounswe/bounswe2025group8/issues/216)
