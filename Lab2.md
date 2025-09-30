@@ -10,11 +10,13 @@
 
 ## Üveys Aydemir
 - Reviewed and closed the issue [#225](https://github.com/bounswe/bounswe2025group8/issues/225)
+- Reviewed and closed the issue [#251](https://github.com/bounswe/bounswe2025group8/issues/251)
 
 ## Mustafa Batuhan Büber
 - Written [the Lab2 report](https://github.com/bounswe/bounswe2025group8/wiki/Lab2)
 - Reviewed and closed the issue [#233](https://github.com/bounswe/bounswe2025group8/issues/233)
 - Updated the issue [#251](https://github.com/bounswe/bounswe2025group8/issues/251)
+- Created the issue [#253](https://github.com/bounswe/bounswe2025group8/issues/253)
 
 ## Alperen Garip
 - Reviewed the issue [#232](https://github.com/bounswe/bounswe2025group8/issues/232)
