@@ -19,7 +19,7 @@
 - Created the issue [#253](https://github.com/bounswe/bounswe2025group8/issues/253)
 
 ## Alperen Garip
-- Reviewed the issue [#232](https://github.com/bounswe/bounswe2025group8/issues/232)
+- Reviewed and closed the issue [#232](https://github.com/bounswe/bounswe2025group8/issues/232)
 
 ## Salih Erdem Koçak
 - Reviewed and closed the issue [#243](https://github.com/bounswe/bounswe2025group8/issues/243)
