@@ -103,7 +103,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
    <summary>Cancel Assistance Request</summary>
 
    - [Cancel Assistance Request - Scenario](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Cancel-Assistance-Request)
-   - [Cancel Assistance Request - Sequence Diagram](https://github.com/user-attachments/assets/220171ab-dec6-47e5-a2b5-b428c7727d32)
+   - [Cancel Assistance Request - Sequence Diagram](https://github.com/user-attachments/assets/f86132c1-0368-4b7f-a59d-5e0375fbac26)
 
    </details>
 
@@ -111,7 +111,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
    <summary>Ban User</summary>
 
    - [Ban User - Scenario](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Ban-User)
-   - [Ban User - Sequence Diagram](https://github.com/user-attachments/assets/9b18d365-a7bf-4be5-a71b-09342f3c7e56)
+   - [Ban User - Sequence Diagram](https://github.com/user-attachments/assets/1bf52628-ce93-4b70-80aa-2d1f53718543)
 
    </details>
 
