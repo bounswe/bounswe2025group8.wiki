@@ -20,7 +20,8 @@
 - Reviewed and closed the issue [#227](https://github.com/bounswe/bounswe2025group8/issues/227)
 
 ## Ali Sönmez
-- Reviewed the issue [#224](https://github.com/bounswe/bounswe2025group8/issues/224)
+- Reviewed and closed the issue [#224](https://github.com/bounswe/bounswe2025group8/issues/224)
+- Reviewed the issue [#231](https://github.com/bounswe/bounswe2025group8/issues/231)
 - Created the issue [#251](https://github.com/bounswe/bounswe2025group8/issues/251)
 
 ## Hayrettin Eren Yıldız
