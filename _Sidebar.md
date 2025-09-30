@@ -84,7 +84,8 @@
    <summary>Cancel Assistance Request</summary>
 
    - [Cancel Assistance Request - Scenario](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Cancel-Assistance-Request)
-   - [Cancel Assistance Request - Sequence Diagram](https://github.com/user-attachments/assets/220171ab-dec6-47e5-a2b5-b428c7727d32)
+   - [Cancel Assistance Request - Sequence Diagram](https://github.com/user-attachments/assets/9fd7efc9-b9e0-47ba-8438-e226d654981a)
+
 
    </details>
 
@@ -92,7 +93,7 @@
    <summary>Ban User</summary>
 
    - [Ban User - Scenario](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Ban-User)
-   - [Ban User - Sequence Diagram](https://github.com/user-attachments/assets/9b18d365-a7bf-4be5-a71b-09342f3c7e56)
+   - [Ban User - Sequence Diagram](https://github.com/user-attachments/assets/3b4452bd-44a6-4399-925d-01076e6249cb)
 
    </details>
 
