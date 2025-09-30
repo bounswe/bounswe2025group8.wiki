@@ -1,5 +1,10 @@
 # Lab 2 Report
 
+- We presented our Milestone 0.5 plan to the assistant.
+- We discussed with the assistant about the structure of the personal weekly effort template.
+- We decided to state the deadlines not only as text in the issue, but also in GitHub projects.
+- We planned to send an email to the assistant about the customer meeting appointment. 
+
 ## Ahmet Eren Aslan
 - Reviewed the issue [#226](https://github.com/bounswe/bounswe2025group8/issues/226)
 
@@ -8,6 +13,7 @@
 
 ## Mustafa Batuhan Büber
 - Written [the Lab2 report](https://github.com/bounswe/bounswe2025group8/wiki/Lab2)
+- Reviewed and closed the issue [#233](https://github.com/bounswe/bounswe2025group8/issues/233)
 - Updated the issue [#251](https://github.com/bounswe/bounswe2025group8/issues/251)
 
 ## Alperen Garip
