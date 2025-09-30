@@ -7,7 +7,8 @@
 - Reviewed and closed the issue [#225](https://github.com/bounswe/bounswe2025group8/issues/225)
 
 ## Mustafa Batuhan Büber
-- Written the Lab2 report
+- Written [the Lab2 report](https://github.com/bounswe/bounswe2025group8/wiki/Lab2)
+- Updated the issue [#251](https://github.com/bounswe/bounswe2025group8/issues/251)
 
 ## Alperen Garip
 - Reviewed the issue [#232](https://github.com/bounswe/bounswe2025group8/issues/232)
