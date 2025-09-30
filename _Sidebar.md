@@ -175,7 +175,7 @@
    <summary>Select Assignee</summary>
 
    - [Select Assignee - Scenario](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Select-Assignee)
-   - [Select Assignee - Sequence Diagram](https://github.com/user-attachments/assets/78a359bb-b60c-4411-86e5-eb155b503a10)
+   - [Select Assignee - Sequence Diagram](https://github.com/user-attachments/assets/549436ca-10c9-4785-9f8a-b734eceba26b)
 
    </details>
 
