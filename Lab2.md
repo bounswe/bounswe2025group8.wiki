@@ -26,6 +26,7 @@
 ## Hayrettin Eren Yıldız
 - Reviewed and closed the issue [#229](https://github.com/bounswe/bounswe2025group8/issues/229)
 - Reviewed and closed the issue [#242](https://github.com/bounswe/bounswe2025group8/issues/242)
+- Reviewed and closed the issue [#250](https://github.com/bounswe/bounswe2025group8/issues/250)
 
 ## Eray Yüklü
 - Reviewed and closed the issue [#248](https://github.com/bounswe/bounswe2025group8/issues/248)
