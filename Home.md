@@ -72,7 +72,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
    <summary>Rate and Review</summary>
 
    - [Rate and Review - Scenario](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Rate-and-Review)
-   - [Rate and Review - Sequence Diagram](https://github.com/user-attachments/assets/ab319beb-991d-49e1-8dd3-1471eb981f0f)
+   - [Rate and Review - Sequence Diagram](https://github.com/user-attachments/assets/a4c9fe7a-b688-4d22-a58f-28c5dc2b6c7f)
 
    </details>
 
@@ -80,7 +80,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
    <summary>Post Assistance Request</summary>
 
    - [Post Assistance Request - Scenario](https://github.com/bounswe/bounswe2025group8/wiki/Scenario:-Post-Assistance-Request)
-   - [Post Assistance Request - Sequence Diagram](https://github.com/user-attachments/assets/d063c7a8-7a05-4fb2-a022-179c8f8d2cac)
+   - [Post Assistance Request - Sequence Diagram](https://github.com/user-attachments/assets/30f11426-6c44-426a-b224-bc9af1834b32)
 
    </details>
 
