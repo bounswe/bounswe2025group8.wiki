@@ -8,7 +8,7 @@
 ---
 
 ## Attendees
-?/11 team members attended.
+9/11 team members attended.
 
 - [x] Abdullah Rüzgar
 - [x] Ali Sönmez
@@ -42,13 +42,13 @@
 ## Action Items
 | # | Task | Assignee(s) | Due Date | Issue Link |
 |---|------|-------------|----------|------------|
-| 1 | Schedule customer meeting (Monday 9:00 PM) | Ali | Monday, 9:00 PM | — |
-| 2 | Prepare 10 elicitation questions for the customer meeting | Eray, Erdem, Yusuf Kaan | Before Monday, 9:00 PM | — |
-| 3 | Add Backend documentation to Wiki Home Page | Backend Team | Tuesday, 11:59 PM | — |
+| 1 | Schedule customer meeting (Monday 9:00 PM) | Ali | - | Issue [#264](https://github.com/bounswe/bounswe2025group8/issues/264) |
+| 2 | Prepare 10 elicitation questions for the customer meeting | Eray, Erdem, Yusuf Kaan | Before Monday, 9:00 PM | Issue [#265](https://github.com/bounswe/bounswe2025group8/issues/265) |
+| 3 | Add Backend documentation to Wiki Home Page | Backend Team | Thursday, 11:59 PM | Issue [#267](https://github.com/bounswe/bounswe2025group8/issues/267) |
 | 4 | Implement Login & Register with the Backend integration | Frontend & Mobile Teams | Tuesday, 11:59 PM | Issue [#230](https://github.com/bounswe/bounswe2025group8/issues/230) |
 | 5 | Implement Home Page with the Backend integration | Frontend & Backend Teams | Tuesday, 11:59 PM | Issue [#257](https://github.com/bounswe/bounswe2025group8/issues/257) |
 | 6 | Implement Post Assistance Feature with the Backend integration | Frontend & Backend Teams | Tuesday, 11:59 PM | Issue [#260](https://github.com/bounswe/bounswe2025group8/issues/260) |
-| 8 | Apply backend updates after customer meeting & elicitation outcomes | Backend Team | Thursday, 11:59 PM | — |
+| 8 | Apply backend updates after customer meeting & elicitation outcomes | Backend Team | Thursday, 11:59 PM | Issue [#268](https://github.com/bounswe/bounswe2025group8/issues/268) |
 
 ---
 
