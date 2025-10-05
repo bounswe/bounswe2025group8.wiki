@@ -1,0 +1,13 @@
+- Assigned Issues: [252](https://github.com/bounswe/bounswe2025group8/issues/252), [256](https://github.com/bounswe/bounswe2025group8/issues/256), [258](https://github.com/bounswe/bounswe2025group8/issues/258), [261](https://github.com/bounswe/bounswe2025group8/issues/261), [264](https://github.com/bounswe/bounswe2025group8/issues/264), [274](https://github.com/bounswe/bounswe2025group8/issues/274)
+   - **252**: Configure and prepare GitHub "projects" to use
+   - **256**: Prepare the meeting agenda
+   - **258**: Development of the frontend of "Home Page"
+   - **261**: Development of the frontend of "Post Assistance Feature"
+   - **264**: Schedule a customer meeting
+   - **274**: Create the personal weekly report
+- Created Issues: [251](https://github.com/bounswe/bounswe2025group8/issues/251), [256](https://github.com/bounswe/bounswe2025group8/issues/256), [274](https://github.com/bounswe/bounswe2025group8/issues/274)
+- Reviewed Issues: [224](https://github.com/bounswe/bounswe2025group8/issues/224)
+- Contributed PRs: [270](https://github.com/bounswe/bounswe2025group8/pull/270)
+   - **270**: Add the frontend code of the "Post Assistance Feature"
+- Reviewed PRs: [269](https://github.com/bounswe/bounswe2025group8/pull/269)
+- Attended Meetings: [256](https://github.com/bounswe/bounswe2025group8/issues/256)
