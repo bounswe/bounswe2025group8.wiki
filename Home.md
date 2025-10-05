@@ -37,6 +37,10 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 - [Git Commands Guide](https://github.com/bounswe/bounswe2025group8/wiki/Git-Commands-Guide)
 - [Understanding Web Servers](https://github.com/bounswe/bounswe2025group8/wiki/Understanding-Web-Servers)
 
+## 💾 Implementation Documentations
+- [Backend Implementation - Login/Register](https://github.com/bounswe/bounswe2025group8/wiki/Backend-Documentation-for-Register-and-Login-features)
+- [(Summarized) Backend Implementation - Login/Register](https://github.com/bounswe/bounswe2025group8/wiki/Backend-Documentation-for-Register-and-Login-features)
+
 ## 🔬 Requirement Analysis
 - [Requirements](Requirements)
 - [Elicitation Questions](Elicitation-Questions)
