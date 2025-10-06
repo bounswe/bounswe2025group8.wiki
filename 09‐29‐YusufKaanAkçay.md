@@ -1,0 +1,2 @@
+- Assigned Issues: [263](https://github.com/bounswe/bounswe2025group8/issues/263), [265](https://github.com/bounswe/bounswe2025group8/issues/265), [266](https://github.com/bounswe/bounswe2025group8/issues/266), [268](https://github.com/bounswe/bounswe2025group8/issues/268), [275](https://github.com/bounswe/bounswe2025group8/issues/275), [282](https://github.com/bounswe/bounswe2025group8/issues/282)
+- Attended Meetings: [256](https://github.com/bounswe/bounswe2025group8/issues/256), [275](https://github.com/bounswe/bounswe2025group8/issues/275)
