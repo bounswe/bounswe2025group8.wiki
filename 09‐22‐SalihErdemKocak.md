@@ -6,5 +6,4 @@
 
 - Created Issues: [248](https://github.com/bounswe/bounswe2025group8/issues/248)
 - Reviewed Issues: [207](https://github.com/bounswe/bounswe2025group8/issues/207), [208](https://github.com/bounswe/bounswe2025group8/issues/208), [210](https://github.com/bounswe/bounswe2025group8/issues/210), [211](https://github.com/bounswe/bounswe2025group8/issues/211), [213](https://github.com/bounswe/bounswe2025group8/issues/213), [214](https://github.com/bounswe/bounswe2025group8/issues/214), [216](https://github.com/bounswe/bounswe2025group8/issues/216), [218](https://github.com/bounswe/bounswe2025group8/issues/218), 
-- Contributed PRs: [249](https://github.com/bounswe/bounswe2025group8/pull/249)
-- Attended Meetings: [216](https://github.com/bounswe/bounswe2025group8/issues/216)
+- Attended Meetings: [266](https://github.com/bounswe/bounswe2025group8/issues/266), [275](https://github.com/bounswe/bounswe2025group8/issues/275)
