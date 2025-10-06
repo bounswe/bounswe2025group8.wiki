@@ -1,0 +1,11 @@
+- Assigned Issues: [252](https://github.com/bounswe/bounswe2025group8/issues/252), [258](https://github.com/bounswe/bounswe2025group8/issues/258), [261](https://github.com/bounswe/bounswe2025group8/issues/261), [281](https://github.com/bounswe/bounswe2025group8/issues/281)
+   - **252**: Configure and prepare GitHub "projects" to use
+   - **258**: Development of the frontend of "Home Page"
+   - **261**: Development of the frontend of "Post Assistance Feature"
+   - **281**: Create the personal weekly report
+- Created Issues: [281](https://github.com/bounswe/bounswe2025group8/issues/281)
+- Reviewed Issues: [226](https://github.com/bounswe/bounswe2025group8/issues/226)
+- Contributed PRs: [269](https://github.com/bounswe/bounswe2025group8/pull/269)
+   - **269**: Integrated the backend for login and registration functionalities.
+- Reviewed PRs: [270](https://github.com/bounswe/bounswe2025group8/pull/270)
+- Attended Meetings: [256](https://github.com/bounswe/bounswe2025group8/issues/256)
