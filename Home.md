@@ -44,7 +44,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 ## 🔬 Requirement Analysis
 - [Requirements](Requirements)
 - [Elicitation Questions](Elicitation-Questions)
-- [Elicitation Questions/452](https://github.com/bounswe/bounswe2025group8/wiki/Elicitation-Questions-for-Customer-Meeting---452)
+- [Elicitation Questions/451](https://github.com/bounswe/bounswe2025group8/wiki/Elicitation-Questions-for-Customer-Meeting---452)
 
 ## 📊 Diagrams
 - [UML Class Diagram](UML-Class-Diagram)
