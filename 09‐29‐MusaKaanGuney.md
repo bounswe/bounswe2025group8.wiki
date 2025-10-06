@@ -1,0 +1,7 @@
+- Assigned Issues: [258](https://github.com/bounswe/bounswe2025group8/issues/258), [261](https://github.com/bounswe/bounswe2025group8/issues/261), [276](https://github.com/bounswe/bounswe2025group8/issues/280)
+   - **258**: Refactoring of the frontend of "Home Page"
+   - **261**: Refactoring of the frontend of "Post Assistance Feature"
+   - **280**: Create the personal weekly report
+- Created Issues: [280](https://github.com/bounswe/bounswe2025group8/issues/280)
+- Reviewed Issues: [276](https://github.com/bounswe/bounswe2025group8/issues/276), [278](https://github.com/bounswe/bounswe2025group8/issues/278), [279](https://github.com/bounswe/bounswe2025group8/issues/279)
+- Reviewed PRs: [277](https://github.com/bounswe/bounswe2025group8/pull/277)
