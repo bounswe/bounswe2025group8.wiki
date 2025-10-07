@@ -74,12 +74,12 @@ This document outlines the complete set of functional and non-functional require
 #### **1.1.1 Registration/Login**
 - 1.1.1.1 Guest users shall be able to **register** using their credentials. These credentials are: Name, surname, username, e-mail address and phone number.
 - 1.1.1.2 Registered users shall be able to **log in** using their e-mail address and password.
-- 1.1.1.3 Registered users shall have **password recovery** options available.
+- 1.1.1.3 Registered users shall have **password recovery** options available. Password reset links shall be **single-use** and **valid for one day**.
 - 1.1.1.4 Account activation shall require **e-mail verification**.
-- 1.1.1.5 Passwords shall meet **minimum strength**. _(We should define what we mean by "minimum")_
+- 1.1.1.5 Passwords shall meet **minimum strength as defined in the glossary**, without any additional complexity rules.
 - 1.1.1.6 Credentials shall be **stored with strong one-way hashing**.
 - 1.1.1.7 **2FA** shall be available as an optional control. 
-- 1.1.1.8 Registration shall include **explicit consent** to privacy/terms; collect **minimum necessary data** only.
+- 1.1.1.8 Registration shall include **explicit consent to the privacy policy**, which shall clearly explain what happens when an account or data is deleted. The system shall collect minimum necessary data only.
 - 1.1.1.9 Login/register forms shall support **internationalized input**, **standard language tags (BCP 47)**, **RTL (Right-to-Left)** where applicable, and **locale-aware** dates/numbers.
 - 1.1.1.10 All form fields shall have **clear error messages** (announced to assistive tech), **keyboard operability**, **sufficient color contrast**, and **scalable text**.
 
@@ -133,7 +133,7 @@ This document outlines the complete set of functional and non-functional require
 - 1.1.7.2 All users shall be able to filter assistance requests based on relevant criteria (e.g., category, location, urgency) to facilitate easy discovery.
 - 1.1.7.3 The feed shall support Activity Streams 2.0 representation for interoperability and portability.
 - 1.1.7.4 Filters and sorting controls shall be fully accessible (keyboard operable, assistive technology compatible, with sufficient contrast).
-- 1.1.7.5 Feed ranking or personalization algorithms shall be transparent, with explanations provided to users on why items appear.
+- 1.1.7.5 Feed ranking or personalization algorithms shall be transparent, with explanations provided to users on why items appear. **Tasks of interest, deadlines, and location shall be considered in ranking.**
 
 
 <a name="task-creation-and-management"></a>
@@ -142,9 +142,9 @@ This document outlines the complete set of functional and non-functional require
 - 1.1.8.2 All users shall be able to categorize tasks (groceries, tutoring, repairs, etc.).
 - 1.1.8.3 Volunteers shall be able to browse and search available tasks.
 - 1.1.8.4 All users shall be able to track task status (posted, assigned, in-progress, completed).
-- 1.1.8.5 Registered users shall be able to attach photos to task requests when relevant.
+- 1.1.8.5 Registered users shall be able to attach **multiple** photos (up to 4) to task requests when relevant. Supported formats are left to the team’s discretion, and a reasonable maximum file size limit shall be applied.
 - 1.1.8.6 Registered users shall be able to use auto-creation option for recurring tasks.
-- 1.1.8.7 Recurring tasks should not be re-created if no volunteers were assigned. Non-recurring tasks should expire on the deadline.
+- 1.1.8.7 Recurring tasks should not be re-created if no volunteers were assigned. Non-recurring tasks should expire on the deadline. **Recurring task deadlines shall remain the same unless manually edited by the user.**
 - 1.1.8.8 Task creation/editing forms shall comply with WCAG (labels, focus order, error identification) and support multilingual input.
 - 1.1.8.9 Uploaded photos shall require alt text for accessibility, and metadata (e.g., GPS location in EXIF) shall be stripped or anonymized by default.
 - 1.1.8.10 Task recurrence and deadlines shall respect locale-aware date/time formats. (i18n)
@@ -154,7 +154,7 @@ This document outlines the complete set of functional and non-functional require
 #### **1.1.9 Task Assignment & Completion**
 - 1.1.9.1 Registered users shall only be able to see the exact location and phone number once they are assigned to the task.
 - 1.1.9.2 Requesters shall be able to confirm task completion.
-- 1.1.9.3 Requesters shall be able to select the assignee among volunteers.
+- 1.1.9.3 Requesters shall be able to select the assignee among volunteers. **Both one-by-one and group selection approaches shall be supported.**
 - 1.1.9.4 Requesters shall be able to change the assignee for a task after it was assigned to a volunteer.
 - 1.1.9.5 Registered users shall not be able to volunteer for a task once it has been assigned. However, if the assignment is canceled, the task shall become available for new volunteers.
 - 1.1.9.6 Communication of sensitive details (phone, address) shall be encrypted in transit and access-logged.
@@ -190,13 +190,13 @@ This document outlines the complete set of functional and non-functional require
 
 <a name="labels"></a>
 ### **1.2.3 Labels**
-- 1.2.3.1 Registered users shall be able to add **tags/labels** to their assistance requests to improve discoverability.
+- 1.2.3.1 Registered users shall be able to add tags/labels to their assistance requests to improve discoverability. **Users may propose custom tags, and moderators can create tags upon request.**
 - 1.2.3.2 The system shall allow filtering based on **labels**.
 - 1.2.3.3 Labels shall support **multiple languages and scripts** (LTR and RTL).
 
 <a name="review-and-rating-system"></a>
 ### **1.2.4 Review & Rating System**
-- 1.2.4.1 Reviews shall consist of a score and a comment, no categories.
+- 1.2.4.1 Reviews shall consist of a score and a comment, no categories. **Reviews shall be two-way between requesters and volunteers.**
 - 1.2.4.2 Registered users shall be able to dispute or appeal negative reviews through the reporting system including report type and description.
 - 1.2.4.3 There shall be reporting system to prevent fake reviews.
 - 1.2.4.4 Reviews shall not be anonymous.
@@ -208,7 +208,7 @@ This document outlines the complete set of functional and non-functional require
 ### **1.2.5 Admin & Moderation Features**
 - 1.2.5.1 There could be admins selected from registered users of the communities (optional).
 - 1.2.5.2 Community admins shall be able to close tasks with a comment, delete tasks, suspend accounts, but not have control over privacy-related matters.
-- 1.2.5.3 Foul language shall be reported by registered users.
+- 1.2.5.3 Foul language or inappropriate content shall be reported by registered users; there shall be **no automatic filtering**, and inappropriate content shall be handled **through user reports**.
 - 1.2.5.4 Admin moderation actions (task closures, suspensions, deletions) shall be **logged** and represented in **Activity Streams 2.0** format.
 - 1.2.5.5 Moderation features shall follow **fairness and non-discrimination principles**, ensuring equal treatment across demographics, cultures, and abilities.
 
