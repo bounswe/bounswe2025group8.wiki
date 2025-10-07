@@ -28,6 +28,8 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 ## 🧪 Lab Reports
 - [Lab1](https://github.com/bounswe/bounswe2025group8/wiki/Lab1)
 - [Lab2](https://github.com/bounswe/bounswe2025group8/wiki/Lab2)
+- [Lab3](https://github.com/bounswe/bounswe2025group8/wiki/Lab3)
+
 
 ## 🌐 Git Standards
 - [Branch Naming Standard](https://github.com/bounswe/bounswe2025group8/wiki/Branch-Naming-Standard)
