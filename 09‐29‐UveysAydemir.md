@@ -5,5 +5,5 @@
 - Created Issues: [276](https://github.com/bounswe/bounswe2025group8/issues/251), [276](https://github.com/bounswe/bounswe2025group8/issues/256), [274](https://github.com/bounswe/bounswe2025group8/issues/274)
 - Reviewed Issues: [225](https://github.com/bounswe/bounswe2025group8/issues/225)
 - Contributed PRs: [277](https://github.com/bounswe/bounswe2025group8/pull/277)
-   - **270**: Refactor the frontend code of the "Home Page" and "Post Assistance Feature"
+   - **277**: Refactor the frontend code of the "Home Page" and "Post Assistance Feature"
 - Attended Meetings: [256](https://github.com/bounswe/bounswe2025group8/issues/256)
