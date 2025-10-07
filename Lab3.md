@@ -1,4 +1,4 @@
-# Lab 2 Report
+# Lab 3 Report
 
 - We asked the assistant about their "ROADMAP" definition and showed our roadmap from Github Projects (Milestone 0.5)
 - We decided to make our milestones more concrete and determined clear aims for each milestones.
