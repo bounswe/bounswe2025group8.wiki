@@ -54,7 +54,7 @@
 | Mar 4        | Added the first draft of the glossary                                                                                                                               | aahmeterensal          | [868bb8f](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/868bb8fed4b04db3761f0b8ea06ab6852de442c2)         |
 | Feb 28       | Edits on User Requirements                                                                                                                                          | erayyuklu              | [6b258ea](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/6b258ea01324f89c86e1bcd7f6409ca36f63482a)         |
 | Feb 28       | Added the draft version of requirements                                                                                                                             | sonwezali              | [f45aecd](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/f45aecde60de0fc400305c14e86465acf29d9d20)         |
-| Oct 7        | Updated requirements after customer meeting                                                                                                                           | erdkocak              | [116ca67](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/116ca6739f47a295a0ecdb5b1f7ba1078eac4d6b)         |
+| Oct 7        | Updated requirements after customer meeting                                                                                                                           | erdkocak              | [aa79102](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/aa791020a135f0ceb8cf2d7d811b6a6fa36a9573)        |
 
 <a name="intro"></a>
 ## Introduction
