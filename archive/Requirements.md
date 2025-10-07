@@ -80,7 +80,7 @@ This document outlines the complete set of functional and non-functional require
 - 1.1.1.5 Passwords shall meet **minimum strength as defined in the glossary**, without any additional complexity rules.
 - 1.1.1.6 Credentials shall be **stored with strong one-way hashing**.
 - 1.1.1.7 **2FA** shall be available as an optional control. 
-- 1.1.1.8 Registration shall include **explicit consent to the privacy policy**, which shall clearly explain what happens when an account or data is deleted. The system shall collect minimum necessary data only.
+- 1.1.1.8 Registration shall include explicit consent to privacy/terms; collect minimum necessary data only.
 - 1.1.1.9 Login/register forms shall support **internationalized input**, **standard language tags (BCP 47)**, **RTL (Right-to-Left)** where applicable, and **locale-aware** dates/numbers.
 - 1.1.1.10 All form fields shall have **clear error messages** (announced to assistive tech), **keyboard operability**, **sufficient color contrast**, and **scalable text**.
 
@@ -143,13 +143,14 @@ This document outlines the complete set of functional and non-functional require
 - 1.1.8.2 All users shall be able to categorize tasks (groceries, tutoring, repairs, etc.).
 - 1.1.8.3 Volunteers shall be able to browse and search available tasks.
 - 1.1.8.4 All users shall be able to track task status (posted, assigned, in-progress, completed).
-- 1.1.8.5 Registered users shall be able to attach **multiple** photos (up to 4) to task requests when relevant. Supported formats are left to the team’s discretion, and a reasonable maximum file size limit shall be applied.
+- 1.1.8.5 Registered users shall be able to attach multiple photos (up to 4) to task requests when relevant.
 - 1.1.8.6 Registered users shall be able to use auto-creation option for recurring tasks.
 - 1.1.8.7 Recurring tasks should not be re-created if no volunteers were assigned. Non-recurring tasks should expire on the deadline. **Recurring task deadlines shall remain the same unless manually edited by the user.**
 - 1.1.8.8 Task creation/editing forms shall comply with WCAG (labels, focus order, error identification) and support multilingual input.
 - 1.1.8.9 Uploaded photos shall require alt text for accessibility, and metadata (e.g., GPS location in EXIF) shall be stripped or anonymized by default.
 - 1.1.8.10 Task recurrence and deadlines shall respect locale-aware date/time formats. (i18n)
 - 1.1.8.11 Task data shall be stored securely and only shared with authorized users (e.g., assignee, requester). (Security & Protection)
+- 1.1.8.12 A reasonable maximum file size limit shall be applied while uploading photos.
 
 <a name="task-assignment-and-completion"></a>
 #### **1.1.9 Task Assignment & Completion**
@@ -197,21 +198,23 @@ This document outlines the complete set of functional and non-functional require
 
 <a name="review-and-rating-system"></a>
 ### **1.2.4 Review & Rating System**
-- 1.2.4.1 Reviews shall consist of a score and a comment, no categories. **Reviews shall be two-way between requesters and volunteers.**
+- 1.2.4.1 Reviews shall consist of a score and a comment. 
 - 1.2.4.2 Registered users shall be able to dispute or appeal negative reviews through the reporting system including report type and description.
 - 1.2.4.3 There shall be reporting system to prevent fake reviews.
 - 1.2.4.4 Reviews shall not be anonymous.
 - 1.2.4.5 Registered users shall be able to see their improvement over time through badges (5 tasks completed, 10 tasks completed etc.; graphs are optional).
 - 1.2.4.6 User activities related to reviews and ratings shall be represented in **Activity Streams 2.0** format to support interoperability and social engagement.
 - 1.2.4.7 Review and rating information shall be available to **assistive technologies** to ensure inclusivity. 
+- 1.2.4.8 Reviews shall be two-way between requesters and volunteers.
 
 <a name="admin-and-moderation-features"></a>
 ### **1.2.5 Admin & Moderation Features**
 - 1.2.5.1 There could be admins selected from registered users of the communities (optional).
 - 1.2.5.2 Community admins shall be able to close tasks with a comment, delete tasks, suspend accounts, but not have control over privacy-related matters.
-- 1.2.5.3 Foul language or inappropriate content shall be reported by registered users; there shall be **no automatic filtering**, and inappropriate content shall be handled **through user reports**.
+- 1.2.5.3 Foul language or inappropriate content shall be reported by registered users.
 - 1.2.5.4 Admin moderation actions (task closures, suspensions, deletions) shall be **logged** and represented in **Activity Streams 2.0** format.
 - 1.2.5.5 Moderation features shall follow **fairness and non-discrimination principles**, ensuring equal treatment across demographics, cultures, and abilities.
+- 1.2.5.6 Inappropriate content shall be handled through user reports.
 
 <a name="payments-and-monetization"></a>
 ### **1.2.6 Payments & Monetization**
