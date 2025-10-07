@@ -1,2 +1,8 @@
 - Assigned Issues: [263](https://github.com/bounswe/bounswe2025group8/issues/263), [265](https://github.com/bounswe/bounswe2025group8/issues/265), [266](https://github.com/bounswe/bounswe2025group8/issues/266), [268](https://github.com/bounswe/bounswe2025group8/issues/268), [275](https://github.com/bounswe/bounswe2025group8/issues/275), [282](https://github.com/bounswe/bounswe2025group8/issues/282)
+   - **263**: Organize Customer Alignment Meeting
+   - **265**: Prepare Elicitation Questions
+   - **266**: Customer Meeting Agenda
+   - **268**: Implement Post-Meeting Updates
+   - **275**: Backend Team Online Meeting for Elicitation Questions
+   - **282**: Create the personal weekly report
 - Attended Meetings: [256](https://github.com/bounswe/bounswe2025group8/issues/256), [275](https://github.com/bounswe/bounswe2025group8/issues/275)
