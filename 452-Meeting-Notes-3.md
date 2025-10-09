@@ -53,18 +53,18 @@
 ---
 
 ## Action Items
-| # | Task | Assignee(s) | Due Date | Issue Link |
-|---|------|--------------|----------|------------|
-| 1 | Connect Post Assistance & Home Page to Backend | Frontend Team | 11/10/2025 19:00 | - |
-| 2 | Implement Volunteering feature (Frontend) | Frontend Team | 14/10/2025 15:00 | - |
-| 3 | Implement Profile Visiting feature (Frontend) | Frontend Team | 16/10/2025 19:00 | - |
-| 4 | Prepare Frontend Implementation Documentation (1st Milestone) | Frontend Team | 21/10/2025 | - |
-| 5 | Connect Volunteering feature to Backend (Mobile) | Mobile Team | 12/10/2025 18:00 | - |
-| 6 | Connect Profile Visiting feature to Backend (Mobile) | Mobile Team | 14/10/2025 15:00 | - |
-| 7 | Prepare Mobile Implementation Documentation (1st Milestone) | Mobile Team | 21/10/2025 | - |
-| 8 | Prepare General Implementation Documentation (1st Milestone) | All Teams | 21/10/2025 | - |
-| 9 | Prepare Milestone 1 Presentation | Ali Sönmez | 21/10/2025 | - |
-| 10 | Update due dates of [IMPLEMENTATION] issues | Eray Yüklü | - | - |
+| # | Task | Assignee(s) | Due Date | 
+|---|------|--------------|----------|
+| 1 | Connect Post Assistance & Home Page to Backend | Frontend Team | 11/10/2025 19:00 | 
+| 2 | Implement Volunteering feature (Frontend) | Frontend Team | 14/10/2025 15:00 | 
+| 3 | Implement Profile Visiting feature (Frontend) | Frontend Team | 16/10/2025 19:00 | 
+| 4 | Prepare Frontend Implementation Documentation (1st Milestone) | Frontend Team | 21/10/2025 | 
+| 5 | Connect Volunteering feature to Backend (Mobile) | Mobile Team | 12/10/2025 18:00 | 
+| 6 | Connect Profile Visiting feature to Backend (Mobile) | Mobile Team | 14/10/2025 15:00 | 
+| 7 | Prepare Mobile Implementation Documentation (1st Milestone) | Mobile Team | 21/10/2025 | 
+| 8 | Prepare General Implementation Documentation (1st Milestone) | All Teams | 21/10/2025 | 
+| 9 | Prepare Milestone 1 Presentation | Ali Sönmez | 21/10/2025 | 
+| 10 | Update due dates of [IMPLEMENTATION] issues | Eray Yüklü | 11/10/2025 |
 
 ---
 
