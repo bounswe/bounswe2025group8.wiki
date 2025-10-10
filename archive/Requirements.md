@@ -35,6 +35,7 @@
 
 | **Date**     | **Description**                                                                                                                                                     | **Author**             | **Commit ID** |
 |--------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|----------------|
+| Oct 7        | Updated requirements after customer meeting                                                                                                                           | erdkocak              | [aa79102](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/aa791020a135f0ceb8cf2d7d811b6a6fa36a9573)        |
 | Sep 28       | correction in the 1.2.1 communication & notifications parts.                                                                                                                  | musakaangny            | [0d27474](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/0d274741bc9d79d21964f0ffefaef81091384628)       |
 | Sep 28       | Update sections 1.2.2 to 1.2.6 of the requirements document according to W3C standards                                                                                                                  | aahmeterenasl| [f2a0169](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/f2a0169e7842af54b766047177483ff5988fef9b)      |
 | Sep 28       | Update sections 1.1.6 to 1.2.1 of the requirements document according to W3C standards                                                                                                                  | musakaangny            | [3e2f9c7](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/3e2f9c76abcc0edb2486f5d96731d13566d3493d)       |
@@ -54,7 +55,7 @@
 | Mar 4        | Added the first draft of the glossary                                                                                                                               | aahmeterensal          | [868bb8f](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/868bb8fed4b04db3761f0b8ea06ab6852de442c2)         |
 | Feb 28       | Edits on User Requirements                                                                                                                                          | erayyuklu              | [6b258ea](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/6b258ea01324f89c86e1bcd7f6409ca36f63482a)         |
 | Feb 28       | Added the draft version of requirements                                                                                                                             | sonwezali              | [f45aecd](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/f45aecde60de0fc400305c14e86465acf29d9d20)         |
-| Oct 7        | Updated requirements after customer meeting                                                                                                                           | erdkocak              | [aa79102](https://github.com/bounswe/bounswe2025group8/wiki/Requirements/aa791020a135f0ceb8cf2d7d811b6a6fa36a9573)        |
+
 
 <a name="intro"></a>
 ## Introduction
