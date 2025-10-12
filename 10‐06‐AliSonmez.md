@@ -1,0 +1,16 @@
+- Assigned Issues: [287](https://github.com/bounswe/bounswe2025group8/issues/287), [290](https://github.com/bounswe/bounswe2025group8/issues/290), [303](https://github.com/bounswe/bounswe2025group8/issues/303), [307](https://github.com/bounswe/bounswe2025group8/issues/307), [310](https://github.com/bounswe/bounswe2025group8/issues/310), [312](https://github.com/bounswe/bounswe2025group8/issues/312), [348](https://github.com/bounswe/bounswe2025group8/issues/348)
+   - **287**: Update Milestones and the overall plan
+   - **290**: Volunteering feature of the app
+   - **303**: Visiting profile feature of the app 
+   - **307**: Prepare the meeting agenda
+   - **310**: Frontend documentation for the first milestone
+   - **312**: Prepare presentation for the first milestone
+   - **348**: Create the personal weekly report
+- Created Issues: [285](https://github.com/bounswe/bounswe2025group8/issues/285), [287](https://github.com/bounswe/bounswe2025group8/issues/287), [307](https://github.com/bounswe/bounswe2025group8/issues/307), [327](https://github.com/bounswe/bounswe2025group8/issues/327), [348](https://github.com/bounswe/bounswe2025group8/issues/348)
+- Reviewed Issues: [275](https://github.com/bounswe/bounswe2025group8/issues/275), [285](https://github.com/bounswe/bounswe2025group8/issues/285), [296](https://github.com/bounswe/bounswe2025group8/issues/296), [307](https://github.com/bounswe/bounswe2025group8/issues/307)
+- Contributed PRs: [315](https://github.com/bounswe/bounswe2025group8/pull/315), [332](https://github.com/bounswe/bounswe2025group8/pull/332), [338](https://github.com/bounswe/bounswe2025group8/pull/338)
+   - **315**: Debug the problem of giving "medium" urgency to every request
+   - **332**: Add user profile features and fix the problem related to the api integration in the profile page
+   - **338**: Enhance profile access control and edit permissions
+- Reviewed PRs: [326](https://github.com/bounswe/bounswe2025group8/pull/326), [333](https://github.com/bounswe/bounswe2025group8/pull/333)
+- Attended Meetings: [307](https://github.com/bounswe/bounswe2025group8/issues/307)
