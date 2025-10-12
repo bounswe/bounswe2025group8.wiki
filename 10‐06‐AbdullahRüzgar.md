@@ -13,9 +13,9 @@
 
 
 - Reviewed and Closed Issues:
-[244](https://github.com/bounswe/bounswe2025group8/issues/244), [259](https://github.com/bounswe/bounswe2025group8/issues/259), 
-[262](https://github.com/bounswe/bounswe2025group8/issues/262), [280](https://github.com/bounswe/bounswe2025group8/issues/280),
-[295](https://github.com/bounswe/bounswe2025group8/issues/295), [305](https://github.com/bounswe/bounswe2025group8/issues/305)
+[244](https://github.com/bounswe/bounswe2025group8/issues/244), [259](https://github.com/bounswe/bounswe2025group8/issues/244), 
+[262](https://github.com/bounswe/bounswe2025group8/issues/262), [280](https://github.com/bounswe/bounswe2025group8/issues/262),
+[295](https://github.com/bounswe/bounswe2025group8/issues/295), [305](https://github.com/bounswe/bounswe2025group8/issues/295)
 
 Made Commit to Mobile/Development branch : [Initialization of the new mobile project with previous implementation of core features](https://github.com/bounswe/bounswe2025group8/commit/4530f35ac469ea721646ae187b489268a4adac79) 
 
