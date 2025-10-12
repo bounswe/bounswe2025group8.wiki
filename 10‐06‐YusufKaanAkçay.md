@@ -1,0 +1,8 @@
+- Assigned Issues: [309](https://github.com/bounswe/bounswe2025group8/issues/309), [310](https://github.com/bounswe/bounswe2025group8/issues/310), [349](https://github.com/bounswe/bounswe2025group8/issues/349)
+   - **309**: Prepare the Backend Implementation Documentation of 1st Milestone
+   - **310**: Prepare the Frontend Implementation Documentation of 1st Milestone
+   - **349**: Weekly Effort Page
+- Reviewed Issues: [268](https://github.com/bounswe/bounswe2025group8/issues/268)
+- Contributed PRs: [342](https://github.com/bounswe/bounswe2025group8/pull/342)
+   - **342**: Request Detail page added with edit and delete functionalities
+- Attended Meetings: [307](https://github.com/bounswe/bounswe2025group8/issues/307)
