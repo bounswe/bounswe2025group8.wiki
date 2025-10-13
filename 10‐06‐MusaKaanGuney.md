@@ -1,0 +1,20 @@
+- Assigned Issues: [290](https://github.com/bounswe/bounswe2025group8/issues/290), [303](https://github.com/bounswe/bounswe2025group8/issues/303),  [310](https://github.com/bounswe/bounswe2025group8/issues/310), [325](https://github.com/bounswe/bounswe2025group8/issues/325), [329](https://github.com/bounswe/bounswe2025group8/issues/329), [357](https://github.com/bounswe/bounswe2025group8/issues/357)
+   - **290**: Volunteering feature of the app
+   - **303**: Visiting profile feature of the app 
+   - **310**: Frontend documentation for the first milestone
+   - **325**: Refactor of the Main Layout
+   - **329**: Implementing All Requests page 
+   - **357**: Create the personal weekly report
+- Created Issues: [289](https://github.com/bounswe/bounswe2025group8/issues/289), [290](https://github.com/bounswe/bounswe2025group8/issues/290), [295](https://github.com/bounswe/bounswe2025group8/issues/295), [300](https://github.com/bounswe/bounswe2025group8/issues/300), [303](https://github.com/bounswe/bounswe2025group8/issues/303), [305](https://github.com/bounswe/bounswe2025group8/issues/305), [325](https://github.com/bounswe/bounswe2025group8/issues/325), [329](https://github.com/bounswe/bounswe2025group8/issues/329), [357](https://github.com/bounswe/bounswe2025group8/issues/357)
+- Reviewed Issues: [283](https://github.com/bounswe/bounswe2025group8/issues/283), [317](https://github.com/bounswe/bounswe2025group8/issues/317), [319](https://github.com/bounswe/bounswe2025group8/issues/319), [321](https://github.com/bounswe/bounswe2025group8/issues/321), [327](https://github.com/bounswe/bounswe2025group8/issues/327)
+- Contributed PRs: [322](https://github.com/bounswe/bounswe2025group8/pull/322), [323](https://github.com/bounswe/bounswe2025group8/pull/323), [324](https://github.com/bounswe/bounswe2025group8/pull/324), [333](https://github.com/bounswe/bounswe2025group8/pull/333), [340](https://github.com/bounswe/bounswe2025group8/pull/340), [341](https://github.com/bounswe/bounswe2025group8/pull/341), [344](https://github.com/bounswe/bounswe2025group8/pull/344), [345](https://github.com/bounswe/bounswe2025group8/pull/345),
+   - **322**: Refactoring Main Layout of the pages.
+   - **323**: Improving layout structure and search bar position.
+   - **324**: Implementing All Requests Page.
+   - **333**: Implementing Profile Page.
+   - **340**: Reverting the PR.
+   - **341**: Reverting the PR.
+   - **344**: Refactoring the Profile Page.
+   - **345**: Refactoring the All Requests Page.
+- Reviewed PRs: [318](https://github.com/bounswe/bounswe2025group8/pull/318), [320](https://github.com/bounswe/bounswe2025group8/pull/320), [326](https://github.com/bounswe/bounswe2025group8/pull/326), [328](https://github.com/bounswe/bounswe2025group8/pull/328), [332](https://github.com/bounswe/bounswe2025group8/pull/332), [338](https://github.com/bounswe/bounswe2025group8/pull/338), [342](https://github.com/bounswe/bounswe2025group8/pull/342)
+- Attended Meetings: [307](https://github.com/bounswe/bounswe2025group8/issues/307)
