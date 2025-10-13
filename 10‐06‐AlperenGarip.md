@@ -1,0 +1,8 @@
+- Assigned Issues: [295](https://github.com/bounswe/bounswe2025group8/issues/295) [305](https://github.com/bounswe/bounswe2025group8/issues/305) [311](https://github.com/bounswe/bounswe2025group8/issues/311) [355](https://github.com/bounswe/bounswe2025group8/issues/355)
+   - **295**: Implementing Voluntering a task feature
+   - **305**: Implementing Visiting a profile from task feature
+   - **311**: Mobile documentation for the first milestone
+   - **355**: Creating Weekly effort page
+- Created Issues: [355](https://github.com/bounswe/bounswe2025group8/issues/355)
+- Reviewed and Closed Issues:[271](https://github.com/bounswe/bounswe2025group8/issues/271) [281](https://github.com/bounswe/bounswe2025group8/issues/281)
+- Attended Meetings: [307](https://github.com/bounswe/bounswe2025group8/issues/307)
