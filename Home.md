@@ -33,6 +33,9 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 - [Lab3](https://github.com/bounswe/bounswe2025group8/wiki/Lab3)
 - [Lab4](https://github.com/bounswe/bounswe2025group8/wiki/Lab4)
 
+## 🎬 Demo Documents
+- [Demo1](https://github.com/bounswe/bounswe2025group8/wiki/Demo-Structure)
+
 ## 🌐 Git Standards
 - [Branch Naming Standard](https://github.com/bounswe/bounswe2025group8/wiki/Branch-Naming-Standard)
 - [Commit Message Standards](https://github.com/bounswe/bounswe2025group8/wiki/Commit-Message-Standards)
