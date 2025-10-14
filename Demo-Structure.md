@@ -43,7 +43,7 @@ To improve the user experience, we made several decisions. For example, in our d
 
 ---
 
-## 🧩 Scenario 2 – Elderly User Creates and Manages a Multi-Volunteer Request
+## 🧩 Scenario 2 – Requesting
 
 ### 🎭 Actors
 - **Registered User:** Mustafa  
