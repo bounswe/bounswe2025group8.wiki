@@ -5,7 +5,7 @@
 # UX Strategy
 To improve the user experience, we made several decisions. For example, in our demo implementation, a help requester can access the Post Request button directly from the main menu with a single click. We also use relevant icons for the main menu pages on both mobile and web. Other UX features we’ve implemented include light/dark mode, a search function, and large, readable buttons and text. In the future, we will also add support for multiple languages and enhance accessibility for blind users.Roles :
 
-# Roles:
+# Roles
 
 Present Introduction: Ali  
 
