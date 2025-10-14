@@ -153,6 +153,82 @@ Efe successfully finds two volunteers — **Baran** and **Yusuf** — to help hi
 The **Neighborhood Assistance Board** effectively connects community members who need assistance with others willing to help.
 
 
+# Scripts
+
+
+## Intro — **Ali** (≈40–50s)
+
+* “Hi, we’re **Neighborhood Assistance Board**—we connect neighbors who need help with neighbors who want to help.”
+* “The problem: it’s hard to find **reliable, nearby** help in noisy group chats. Trust and safety are unclear.”
+* “Our approach: **location-aware feeds**, **verified profiles/ratings**, and a **clear task flow**: post → review → volunteer → select → coordinate.”
+* “UX highlights in this build: **one-click ‘Post Request’** on the home menu, consistent **icons**, **search**, **light/dark mode**, and **large, readable controls**.”
+* “Coming next: **multi-language** and better **screen-reader accessibility**.”
+* “We’d love feedback on trust cues, volunteer selection clarity, the withdrawal flow, and accessibility.”
+* “Let’s see it live. **Musa**, take us through Volunteering.”
+
+---
+
+## Web Demo — Scenario 1 (Guest → Volunteer safely) — **Musa Kaan** (≈2–3 min)
+
+* “[Home] I’m **Ahmet**, a guest. I can already browse active requests.”
+* “[Open request] This one: *‘Need help with grocery shopping for an elderly person.’* I’ll **Volunteer**.”
+* “[Blocked → Sign up] I’m prompted to sign up—doing that now.”
+* “[Back to request] Signed up. Now I tap **Volunteer**; I’m listed under volunteers.”
+* “[Open requester profile] The photo looks suspicious for this task—I’ll play it safe and **Withdraw**.”
+* “[Categories] Filtering by **Elderly Support** for better matches.”
+* “[Open another request → check profile] Profile looks genuine with positive reviews. I **Volunteer** confidently.”
+* “That’s how transparency, withdrawal, and filters keep new users safe.”
+* “Over to **Ahmet** for multi-volunteer management.”
+
+---
+
+## Web Demo — Scenario 2 (Create, edit for weather, pick 2 volunteers) — **Ahmet Eren** (≈2–3 min)
+
+* “I’m **Mustafa**. I’ll **Create Request**: *‘Need help mowing a large garden lawn (2 volunteers needed).’*”
+* “Plans changed—rain is expected. I **Edit** the date to next weekend.”
+* “[Volunteers list] Applications are in. I open profiles, check past tasks and reviews.”
+* “I **select Ahmet** and **select Efe**—both get accepted.”
+* “Now my request is staffed with two reliable volunteers.”
+* “We’ll switch to **mobile** for a moving-help story. **Ali**?”
+
+---
+
+## Transition — **Ali** (≈10–15s)
+
+* “On mobile: **Efe** posts a moving request; **Baran** and **Yusuf** volunteer; **Efe** reviews and calls them to coordinate. Three phones, real time. **Abdullah**, you’re Efe.”
+
+---
+
+## Mobile Demo — Scenario 3 (Create + 2 volunteers + coordinate)
+
+### **Abdullah** as Efe (Requester)
+
+* “[Create] Title **‘Need help moving a refrigerator’**, **Moving Help**, **Urgency: Medium**, **People: 2**, **23.10.2025 – 17:00**, **Kağıthane, Gültepe**. **Post**.”
+* “I log out and wait.”
+
+### **Batuhan** as Baran (Volunteer 1)
+
+* “[Feed → open request] Looks good. I tap **Volunteer**.”
+
+### **Alperen** as Yusuf (Volunteer 2)
+
+* “[Feed → same request] I also **Volunteer**.”
+
+### **Abdullah** as Efe (Back to manage)
+
+* “[Log in → Notifications/Request → Manage Volunteers] I see **Baran** and **Yusuf**.”
+* “[Open profiles] Ratings and past tasks look solid. I **Accept** both.”
+* “I tap the phone number to coordinate the move.”
+
+---
+
+## Close — **Ali** (≈20–30s)
+
+* “That’s **Neighborhood Assistance Board**: quick posting, safe volunteering, and confident selection.”
+* “Feedback welcome on: trust signals, selection flow, withdrawal clarity, and accessibility.”
+* “Thank you—happy to take questions.”
+
+
 # Roles
 
 Present Introduction: Ali  
