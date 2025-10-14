@@ -89,6 +89,68 @@ To improve the user experience, we made several decisions. For example, in our d
 - Mustafa feels confident that the job will be handled efficiently by a reliable team.  
 - The scenario highlights how the platform supports **multi-volunteer management**, allowing elderly users to coordinate tasks that require more than one helper while maintaining **trust and flexibility** through profile-based selection.  
 
+Sure — here’s your **scenario rewritten in Markdown** format, cleanly structured and ready for use in documentation, reports, or GitHub project files:
+
+---
+
+# 🧳 Scenario 3: Moving Help Request
+
+## 👥 Characters
+
+### **Efe Solmaz (23, Male)**
+
+* Student at **Istanbul Technical University (ITU)**
+* Lives in **Kağıthane, Gültepe**
+
+### **Baran Çankaya (24, Male)**
+
+* Student at **Boğaziçi University**
+* Lives in **Kağıthane**
+* Has free time, strong build, and enjoys helping others
+
+### **Yusuf Öksüz (25, Male)**
+
+* Student at **Yıldız Technical University (YTU), Electrical & Electronics Engineering**
+* Lives near **Kağıthane**
+
+---
+
+## 📖 Story
+
+**Efe** has recently bought a large refrigerator and needs help moving it to his home one street away.
+He logs into the **Neighborhood Assistance Board** app and creates a new help request:
+
+* **Title:** Need help moving a refrigerator
+* **Description:** Need assistance moving a large refrigerator one street away.
+* **Category:** Moving Help
+* **Urgency:** Medium
+* **Number of people needed:** 2
+* **Photo:** None
+* **Date:** 23.10.2025
+* **Time:** 17:00
+* **Address:** Efe’s address in Kağıthane, Gültepe
+
+After creating the request, Efe logs out and waits for volunteers.
+
+---
+
+**Baran Çankaya**, a nearby student, opens the app in his free time.
+He browses the **Feed Page**, finds Efe’s moving request, views the details, and decides to **volunteer**.
+
+Later, **Yusuf Öksüz** also checks the feed, sees the same task, opens its details, and **volunteers** as well.
+
+---
+
+Efe receives a **notification** that volunteers have joined his request.
+He logs back in, goes to **Manage Volunteers**, and reviews their profiles.
+He visits **Baran’s** and **Yusuf’s** profile pages, sees their **phone numbers**, and calls them to coordinate the move.
+
+---
+
+## ✅ Outcome
+
+Efe successfully finds two volunteers — **Baran** and **Yusuf** — to help him move his new refrigerator.
+The **Neighborhood Assistance Board** effectively connects community members who need assistance with others willing to help.
 
 
 # Roles
