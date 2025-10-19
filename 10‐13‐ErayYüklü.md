@@ -1,0 +1,10 @@
+- Assigned Issues: [336](https://github.com/bounswe/bounswe2025group8/issues/336), [362](https://github.com/bounswe/bounswe2025group8/issues/362), [383](https://github.com/bounswe/bounswe2025group8/issues/383), [390](https://github.com/bounswe/bounswe2025group8/issues/390)
+   - **336**: Reload the Page Bug after Volunteering
+   - **362**: Deploy the current version of the App
+   - **383**: Fix task status: stay POSTED until volunteer_number reached
+   - **390**: Personal Weekly Report
+- Created Issues: [336](https://github.com/bounswe/bounswe2025group8/issues/336), [362](https://github.com/bounswe/bounswe2025group8/issues/362), [383](https://github.com/bounswe/bounswe2025group8/issues/383), [390](https://github.com/bounswe/bounswe2025group8/issues/390)
+- Reviewed Issues: [348](https://github.com/bounswe/bounswe2025group8/issues/348)
+- Contributed PRs: [384](https://github.com/bounswe/bounswe2025group8/pull/384)
+- Reviewed PRs: [389](https://github.com/bounswe/bounswe2025group8/pull/389)
+- Attended Meetings: [373](https://github.com/bounswe/bounswe2025group8/issues/373)
