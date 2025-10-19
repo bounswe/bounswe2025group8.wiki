@@ -4,9 +4,8 @@
    - **373**: Prepare the meeting agenda
 - Created Issues: [367](https://github.com/bounswe/bounswe2025group8/issues/367), [368](https://github.com/bounswe/bounswe2025group8/issues/368), [369](https://github.com/bounswe/bounswe2025group8/issues/369), [370](https://github.com/bounswe/bounswe2025group8/issues/370), [371](https://github.com/bounswe/bounswe2025group8/issues/371), [372](https://github.com/bounswe/bounswe2025group8/issues/372), [373](https://github.com/bounswe/bounswe2025group8/issues/373)
 - Reviewed Issues: [358](https://github.com/bounswe/bounswe2025group8/issues/358)
-- Contributed PRs: [315](https://github.com/bounswe/bounswe2025group8/pull/315), [332](https://github.com/bounswe/bounswe2025group8/pull/332), [338](https://github.com/bounswe/bounswe2025group8/pull/338)
-   - **315**: Debug the problem of giving "medium" urgency to every request
-   - **332**: Add user profile features and fix the problem related to the api integration in the profile page
-   - **338**: Enhance profile access control and edit permissions
-- Reviewed PRs: [326](https://github.com/bounswe/bounswe2025group8/pull/326), [333](https://github.com/bounswe/bounswe2025group8/pull/333)
-- Attended Meetings: [307](https://github.com/bounswe/bounswe2025group8/issues/307)
+- Contributed PRs: [361](https://github.com/bounswe/bounswe2025group8/pull/361), [377](https://github.com/bounswe/bounswe2025group8/pull/377)
+   - **361**: Profile related improvements and a bug fix for requirements
+   - **332**: Bug fix related to volunteering
+- Reviewed PRs: [375](https://github.com/bounswe/bounswe2025group8/pull/375)
+- Attended Meetings: [373](https://github.com/bounswe/bounswe2025group8/issues/373)
