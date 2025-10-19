@@ -3,7 +3,7 @@
 [386](https://github.com/bounswe/bounswe2025group8/issues/386)
    - **382**: Selecting Volunteers and Being a Volunteer Feature
    - **386**: Create the personal weekly report
-- Created Issues: [386](https://github.com/bounswe/bounswe2025group8/issues/317), 
+- Created Issues: [386](https://github.com/bounswe/bounswe2025group8/issues/386), 
 - Reviewed Issues:
 [350](https://github.com/bounswe/bounswe2025group8/issues/350), [382](https://github.com/bounswe/bounswe2025group8/issues/382)
 - Contributed PRs: 
