@@ -1,0 +1,7 @@
+- Assigned Issues: [369](https://github.com/bounswe/bounswe2025group8/issues/369), [372](https://github.com/bounswe/bounswe2025group8/issues/372), [398](https://github.com/bounswe/bounswe2025group8/issues/398)
+   - **369**: Write the UX Design part of the demo structure documentation 
+   - **372**: Write the Script part of the demo structure documentation 
+   - **398**: Write personal weekly report
+- Created Issues: [398](https://github.com/bounswe/bounswe2025group8/issues/398)
+- Reviewed Issues: [349](https://github.com/bounswe/bounswe2025group8/issues/349)
+- Attended Meetings: [373](https://github.com/bounswe/bounswe2025group8/issues/373)
