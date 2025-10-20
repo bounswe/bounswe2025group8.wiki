@@ -1,0 +1,9 @@
+- Assigned Issues: [362](https://github.com/bounswe/bounswe2025group8/issues/362), [373](https://github.com/bounswe/bounswe2025group8/issues/373), [378](https://github.com/bounswe/bounswe2025group8/issues/378)
+   - **362**: Deploy the current version of the App 
+   - **373**: Prepare the meeting agenda
+   - **378**: Document Meeting #4 Notes
+- Created Issues: [378](https://github.com/bounswe/bounswe2025group8/issues/378), [394](https://github.com/bounswe/bounswe2025group8/issues/394)
+- Reviewed Issues: [357](https://github.com/bounswe/bounswe2025group8/issues/357)
+- Contributed PRs:
+- Reviewed PRs: [364](https://github.com/bounswe/bounswe2025group8/pull/364), [365](https://github.com/bounswe/bounswe2025group8/pull/365), [366](https://github.com/bounswe/bounswe2025group8/pull/366), [380](https://github.com/bounswe/bounswe2025group8/pull/380), [381](https://github.com/bounswe/bounswe2025group8/pull/381)
+- Attended Meetings: [Meeting Notes 4](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-4)
