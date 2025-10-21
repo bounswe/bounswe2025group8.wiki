@@ -235,6 +235,6 @@ Present Introduction: Ali
 
 Run Live Demos:  Abdullah , Batuhan, Alperen, Musa Kaan, Ahmet Eren
 
-Observers : Eren , Erdem
+Observers : Eren , Erdem , Üveys
 
 Note-taker: Yusuf Kaan
