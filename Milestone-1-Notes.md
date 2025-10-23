@@ -1,4 +1,4 @@
-# 🧩 Instructor Feedback (Milestone Review)
+# 🧩 Customer Feedback (Milestone Review)
 
 ## 1. Scenario & Feature Coverage  
 - Each scenario should **directly demonstrate a specific feature** of the system.  
