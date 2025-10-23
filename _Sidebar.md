@@ -139,6 +139,9 @@
 - [Lab2](https://github.com/bounswe/bounswe2025group8/wiki/Lab2)
 - [Lab3](https://github.com/bounswe/bounswe2025group8/wiki/Lab3)
 
+## 🧭 Milestone Notes
+- [Milestone 1](https://github.com/bounswe/bounswe2025group8/wiki/Milestone-1-Notes)
+
 # 🗂️ Archive
 <details>
    <summary> 352 archive </summary>
