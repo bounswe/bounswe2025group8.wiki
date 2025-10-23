@@ -26,7 +26,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 - [Customer Meeting 1](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Meeting-451-%E2%80%90-1)
 - [Meeting 3](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-3)
 - [Meeting 4](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-4)
-
+- [Meeting 5](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-5)
 
 ## 🧪 Lab Reports
 - [Lab1](https://github.com/bounswe/bounswe2025group8/wiki/Lab1)
