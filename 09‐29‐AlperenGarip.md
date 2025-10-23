@@ -6,5 +6,5 @@
 
 - Created Issues: [#272](https://github.com/bounswe/bounswe2025group8/issues/272) 
 
-- Reviewed and Closed Issues:[#238](https://github.com/bounswe/bounswe2025group8/issues/238) [#246](https://github.com/bounswe/bounswe2025group8/issues/246) [#232](https://github.com/bounswe/bounswe2025group8/issues/232) 
+- Reviewed and Closed Issues:[#232](https://github.com/bounswe/bounswe2025group8/issues/232) [#238](https://github.com/bounswe/bounswe2025group8/issues/238) [#246](https://github.com/bounswe/bounswe2025group8/issues/246)  
 - Attended Meetings: [#256](https://github.com/bounswe/bounswe2025group8/issues/256) 
