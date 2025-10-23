@@ -1,0 +1,37 @@
+## Üveys Aydemir
+- Responsibilities: Fixing bugs and refactoring UI. Also resolve conflicts in some PRs.
+- Main contributions: During the Milestone 1, I focused on improving the frontend codebase—refactoring some UI components like the home page, sidebar, search bar and the post-assistance feature to make them more system and user friendly. I also helped bring in categories page and the “all requests” page. Also, I created and reviewed several pull requests aimed. On the process side, I stayed active in issue management—handling assigned items, creating new ones where needed, and reviewing teammates’ issues to keep things on track.
+- Code-related significant issues: 
+  - [Refactoring of the frontend of "Home Page"](https://github.com/bounswe/bounswe2025group8/issues/258)
+  - [Refactoring of the frontend of "Post Assistance Feature"](https://github.com/bounswe/bounswe2025group8/issues/261)
+    - [PR 277](https://github.com/bounswe/bounswe2025group8/pull/277)
+  - [Refactor sidebar](https://github.com/bounswe/bounswe2025group8/issues/317) 
+    - [PR 318](https://github.com/bounswe/bounswe2025group8/pull/318)
+  - [Refactor searchbar](https://github.com/bounswe/bounswe2025group8/issues/319) 
+    - [PR 320](https://github.com/bounswe/bounswe2025group8/pull/320)
+  - [Categories page](https://github.com/bounswe/bounswe2025group8/issues/321)
+  - [Refactor ui of categories and password service pages](https://github.com/bounswe/bounswe2025group8/issues/330)
+    - [PR 331](https://github.com/bounswe/bounswe2025group8/pull/331)
+  - [Fix the Design Issue in All Requests Page](https://github.com/bounswe/bounswe2025group8/issues/327)
+    - [PR 328](https://github.com/bounswe/bounswe2025group8/pull/328)
+    - [PR 326](https://github.com/bounswe/bounswe2025group8/pull/326)
+  - [Selecting Volunteers and Being a Volunteer Feature](https://github.com/bounswe/bounswe2025group8/issues/382)
+    - [PR 385](https://github.com/bounswe/bounswe2025group8/pull/385)
+  - [Unseen task details on volunteer tab on profile](https://github.com/bounswe/bounswe2025group8/issues/401)
+    - [PR 402](https://github.com/bounswe/bounswe2025group8/pull/402)
+  - [Empty title and description error in create request](https://github.com/bounswe/bounswe2025group8/issues/405)
+    - [PR 406](https://github.com/bounswe/bounswe2025group8/pull/406)
+- Non-code-related significant issues: 
+  - [#207](https://github.com/bounswe/bounswe2025group8/issues/207)
+  - [#221](https://github.com/bounswe/bounswe2025group8/issues/221)
+  - [#242](https://github.com/bounswe/bounswe2025group8/issues/242)
+  - [#243](https://github.com/bounswe/bounswe2025group8/issues/243)
+  - [#276](https://github.com/bounswe/bounswe2025group8/issues/276)
+  - [#339](https://github.com/bounswe/bounswe2025group8/issues/339)
+  - [#287](https://github.com/bounswe/bounswe2025group8/issues/287)
+  - [#386](https://github.com/bounswe/bounswe2025group8/issues/386)
+- Pull requests that you have created, merged, and reviewed
+    - [init: Frontend/development #237](https://github.com/bounswe/bounswe2025group8/pull/237)
+    - [Frontend/development #239](https://github.com/bounswe/bounswe2025group8/pull/239)
+    - [All implementations in Frontend/development to main for deployment #361](https://github.com/bounswe/bounswe2025group8/pull/361)
+    - [Frontend/development #366](https://github.com/bounswe/bounswe2025group8/pull/366)
