@@ -1,5 +1,5 @@
 ## Üveys Aydemir
-- Responsibilities: Fixing bugs and refactoring UI. Also resolve conflicts in some PRs.
+- Responsibilities: Fixing bugs and refactoring UI in frontend. Also resolve conflicts in some PRs.
 - Main contributions: During the Milestone 1, I focused on improving the frontend codebase—refactoring some UI components like the home page, sidebar, search bar and the post-assistance feature to make them more system and user friendly. I also helped bring in categories page and the “all requests” page. Also, I created and reviewed several pull requests aimed. On the process side, I stayed active in issue management—handling assigned items, creating new ones where needed, and reviewing teammates’ issues to keep things on track.
 - Code-related significant issues: 
   - [Refactoring of the frontend of "Home Page"](https://github.com/bounswe/bounswe2025group8/issues/258)
