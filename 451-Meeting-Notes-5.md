@@ -66,7 +66,7 @@
 | # | Task | Assignee(s) | Due Date |
 |---|------|--------------|----------|
 | 1 | Submit milestone update | Ali | 26/10/2025 23:59 |
-| 2 | Finalize individual documentation sections | All Members | 28/10/2025 13:00 |
+| 2 | Finalize individual documentation sections | All Members | 24/10/2025 13:00 |
 | 3 | Test HTTPS setup and image storing | Backend Team | 28/10/2025 15:00 |
 | 4 | Implement “Mark Post as Complete” feature | Frontend & Mobile Teams | 28/10/2025 15:00 |
 
