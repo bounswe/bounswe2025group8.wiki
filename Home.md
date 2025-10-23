@@ -37,6 +37,9 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 ## 🎬 Demo Documents
 - [Demo1](https://github.com/bounswe/bounswe2025group8/wiki/Demo-Structure)
 
+## 🧭 Milestone Notes
+- [Milestone 1](https://github.com/bounswe/bounswe2025group8/wiki/Milestone-1-Notes)
+
 ## 🌐 Git Standards
 - [Branch Naming Standard](https://github.com/bounswe/bounswe2025group8/wiki/Branch-Naming-Standard)
 - [Commit Message Standards](https://github.com/bounswe/bounswe2025group8/wiki/Commit-Message-Standards)
