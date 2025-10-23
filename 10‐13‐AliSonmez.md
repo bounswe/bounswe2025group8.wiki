@@ -6,6 +6,6 @@
 - Reviewed Issues: [358](https://github.com/bounswe/bounswe2025group8/issues/358)
 - Contributed PRs: [361](https://github.com/bounswe/bounswe2025group8/pull/361), [377](https://github.com/bounswe/bounswe2025group8/pull/377)
    - **361**: Profile related improvements and a bug fix for requirements
-   - **332**: Bug fix related to volunteering
+   - **377**: Bug fix related to volunteering
 - Reviewed PRs: [375](https://github.com/bounswe/bounswe2025group8/pull/375)
 - Attended Meetings: [373](https://github.com/bounswe/bounswe2025group8/issues/373)
