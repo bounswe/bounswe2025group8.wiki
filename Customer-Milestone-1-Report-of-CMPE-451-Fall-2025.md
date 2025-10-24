@@ -74,6 +74,462 @@ Effective communication and a structured approach to our work were vital for our
 
 **Challenges/Limitations:** The initial planning and breakdown of tasks for each 2-3 week iteration required dedicated time and effort. If not done thoroughly, this could occasionally lead to mid-cycle adjustments or a less clear focus for the team.
 
+## Individual Contributions
+
+### Üveys Aydemir
+- Responsibilities: Fixing bugs and refactoring UI in frontend. Also resolve conflicts in some PRs.
+- Main contributions: During the Milestone 1, I focused on improving the frontend codebase—refactoring some UI components like the home page, sidebar, search bar and the post-assistance feature to make them more system and user friendly. I also helped bring in categories page and the “all requests” page. Also, I created and reviewed several pull requests aimed. On the process side, I stayed active in issue management—handling assigned items, creating new ones where needed, and reviewing teammates’ issues to keep things on track.
+- Code-related significant issues: 
+  - [Refactoring of the frontend of "Home Page"](https://github.com/bounswe/bounswe2025group8/issues/258)
+  - [Refactoring of the frontend of "Post Assistance Feature"](https://github.com/bounswe/bounswe2025group8/issues/261)
+    - [PR 277](https://github.com/bounswe/bounswe2025group8/pull/277)
+  - [Refactor sidebar](https://github.com/bounswe/bounswe2025group8/issues/317) 
+    - [PR 318](https://github.com/bounswe/bounswe2025group8/pull/318)
+  - [Refactor searchbar](https://github.com/bounswe/bounswe2025group8/issues/319) 
+    - [PR 320](https://github.com/bounswe/bounswe2025group8/pull/320)
+  - [Categories page](https://github.com/bounswe/bounswe2025group8/issues/321)
+  - [Refactor ui of categories and password service pages](https://github.com/bounswe/bounswe2025group8/issues/330)
+    - [PR 331](https://github.com/bounswe/bounswe2025group8/pull/331)
+  - [Fix the Design Issue in All Requests Page](https://github.com/bounswe/bounswe2025group8/issues/327)
+    - [PR 328](https://github.com/bounswe/bounswe2025group8/pull/328)
+    - [PR 326](https://github.com/bounswe/bounswe2025group8/pull/326)
+  - [Selecting Volunteers and Being a Volunteer Feature](https://github.com/bounswe/bounswe2025group8/issues/382)
+    - [PR 385](https://github.com/bounswe/bounswe2025group8/pull/385)
+  - [Unseen task details on volunteer tab on profile](https://github.com/bounswe/bounswe2025group8/issues/401)
+    - [PR 402](https://github.com/bounswe/bounswe2025group8/pull/402)
+  - [Empty title and description error in create request](https://github.com/bounswe/bounswe2025group8/issues/405)
+    - [PR 406](https://github.com/bounswe/bounswe2025group8/pull/406)
+- Non-code-related significant issues: 
+  - [#207](https://github.com/bounswe/bounswe2025group8/issues/207)
+  - [#221](https://github.com/bounswe/bounswe2025group8/issues/221)
+  - [#242](https://github.com/bounswe/bounswe2025group8/issues/242)
+  - [#243](https://github.com/bounswe/bounswe2025group8/issues/243)
+  - [#276](https://github.com/bounswe/bounswe2025group8/issues/276)
+  - [#339](https://github.com/bounswe/bounswe2025group8/issues/339)
+  - [#287](https://github.com/bounswe/bounswe2025group8/issues/287)
+  - [#386](https://github.com/bounswe/bounswe2025group8/issues/386)
+- Pull requests that you have created, merged, and reviewed
+    - [init: Frontend/development #237](https://github.com/bounswe/bounswe2025group8/pull/237)
+    - [Frontend/development #239](https://github.com/bounswe/bounswe2025group8/pull/239)
+    - [All implementations in Frontend/development to main for deployment #361](https://github.com/bounswe/bounswe2025group8/pull/361)
+    - [Frontend/development #366](https://github.com/bounswe/bounswe2025group8/pull/366)
+
+### Ahmet Eren Aslan
+- **Responsibilities:**  
+  - Frontend development for web, integration with backend APIs, and reviewing major PRs related to the frontend.
+- **Main Contributions:**  
+  - Implemented core frontend features: Login/Register page, Home Page, Post Assistance, Volunteering, and Visiting Profile.  
+  - Integrated backend functionality with frontend components.  
+  - Developed Request Detail page with edit and delete functionalities.  
+  - Maintained weekly reports and documentation for milestone progress.
+- **Code-related Significant Issues:**  
+  - [Issue #235](https://github.com/bounswe/bounswe2025group8/issues/235) – Implemented frontend of Login/Register page  
+  - [Issue #261](https://github.com/bounswe/bounswe2025group8/issues/261) – Developed frontend for Post Assistance feature  
+  - [PR #269](https://github.com/bounswe/bounswe2025group8/pull/269) – Integrated backend for login and registration  
+  - [PR #314](https://github.com/bounswe/bounswe2025group8/pull/314) – API integration for Home Page  
+  - [PR #342](https://github.com/bounswe/bounswe2025group8/pull/342) – Added Request Detail page with edit/delete
+- **Non-code-related Significant Issues:**  
+  - [Issue #220](https://github.com/bounswe/bounswe2025group8/issues/220) – Updated requirements according to W3C standards  
+  - [Issue #310](https://github.com/bounswe/bounswe2025group8/issues/310) – Prepared frontend documentation for the first milestone  
+  - [Issue #378](https://github.com/bounswe/bounswe2025group8/issues/378) – Documented Meeting 4 notes  
+  - [Issue #252](https://github.com/bounswe/bounswe2025group8/issues/252) – Configured GitHub Projects for milestone tracking
+- **Pull Requests Created, Merged, and Reviewed:**  
+  - Created: [#237](https://github.com/bounswe/bounswe2025group8/pull/237), [#239](https://github.com/bounswe/bounswe2025group8/pull/239), [#314](https://github.com/bounswe/bounswe2025group8/pull/314), [#342](https://github.com/bounswe/bounswe2025group8/pull/342)  
+  - Reviewed: [#270](https://github.com/bounswe/bounswe2025group8/pull/270), [#315](https://github.com/bounswe/bounswe2025group8/pull/315), [#326](https://github.com/bounswe/bounswe2025group8/pull/326), [#334](https://github.com/bounswe/bounswe2025group8/pull/334), [#343](https://github.com/bounswe/bounswe2025group8/pull/343), [#344](https://github.com/bounswe/bounswe2025group8/pull/344), [#345](https://github.com/bounswe/bounswe2025group8/pull/345)  
+  - Conflicts & Resolutions: No major conflicts; minor merge conflicts resolved during PR integrations.
+- **Additional Information:**  
+  - Participated actively in meetings and agenda preparation.  
+  - Contributed to milestone planning and deployment preparations.
+
+### Musa Kaan Güney
+- **Responsibilities:**  
+  - Frontend development for web, integration with backend APIs, and reviewing major PRs related to the frontend.
+- **Main Contributions:**  
+  - Implemented core frontend features: Login/Register page, Home Page, Post Assistance, Volunteering, and Visiting Profile.  
+  - Integrated backend functionality with frontend components.  
+  - Maintained weekly reports and documentation for milestone progress.
+  - Refactored the components and pages of frontend.
+  - Developed All Request Page in home page.
+  - Developed Profile page with edit profile features.
+
+- **Code-related Significant Issues:**  
+  - [#235](https://github.com/bounswe/bounswe2025group8/issues/235) – Login & Register  
+  - [#258](https://github.com/bounswe/bounswe2025group8/issues/258) – Home Page
+  - [#261](https://github.com/bounswe/bounswe2025group8/issues/261) – Post Assistance Feature  
+  - [#290](https://github.com/bounswe/bounswe2025group8/issues/290) – Volunteer a Task Feature
+  - [#303](https://github.com/bounswe/bounswe2025group8/issues/303) – Visiting Profile Feature 
+  - [PR#322](https://github.com/bounswe/bounswe2025group8/pull/322) / [PR#323](https://github.com/bounswe/bounswe2025group8/pull/323) / [#325](https://github.com/bounswe/bounswe2025group8/issues/325)  – Refactor MainLayout and Side bar.
+  - [PR#324](https://github.com/bounswe/bounswe2025group8/pull/324) / [PR#345](https://github.com/bounswe/bounswe2025group8/pull/345) / [#329](https://github.com/bounswe/bounswe2025group8/issues/329)– All Requests Page 
+  - [PR#344](https://github.com/bounswe/bounswe2025group8/pull/344) – Profile Page 
+  - [PR#375](https://github.com/bounswe/bounswe2025group8/pull/375) / [#374](https://github.com/bounswe/bounswe2025group8/issues/374) – Edit Profile Feature
+  - [PR#381](https://github.com/bounswe/bounswe2025group8/pull/381) / [#382](https://github.com/bounswe/bounswe2025group8/issues/382) – Select and Be a Volunteer Features
+  - [PR#380](https://github.com/bounswe/bounswe2025group8/pull/380) / [PR#410](https://github.com/bounswe/bounswe2025group8/pull/410) /[#379](https://github.com/bounswe/bounswe2025group8/issues/379) / [#409](https://github.com/bounswe/bounswe2025group8/issues/409) – Request Detail Page
+  - [PR#364](https://github.com/bounswe/bounswe2025group8/pull/364) / [#363](https://github.com/bounswe/bounswe2025group8/issues/363) – Refactor Assets
+
+- **Non-code-related Significant Issues:**  
+  - [Issue #208](https://github.com/bounswe/bounswe2025group8/issues/219) – Update & Add Milestones
+  - [Issue #219](https://github.com/bounswe/bounswe2025group8/issues/219) – Updated requirements according to W3C standards  
+  - [Issue #362](https://github.com/bounswe/bounswe2025group8/issues/362) - Deploy the current version of the App
+
+- **Pull Requests Created, Merged, and Reviewed:**  
+  - Created:  [322](https://github.com/bounswe/bounswe2025group8/pull/322), [323](https://github.com/bounswe/bounswe2025group8/pull/323), [324](https://github.com/bounswe/bounswe2025group8/pull/324), [333](https://github.com/bounswe/bounswe2025group8/pull/333), [340](https://github.com/bounswe/bounswe2025group8/pull/340), [341](https://github.com/bounswe/bounswe2025group8/pull/341), [344](https://github.com/bounswe/bounswe2025group8/pull/344), [345](https://github.com/bounswe/bounswe2025group8/pull/345), [361](https://github.com/bounswe/bounswe2025group8/pull/361), [364](https://github.com/bounswe/bounswe2025group8/pull/364), [375](https://github.com/bounswe/bounswe2025group8/pull/375), [380](https://github.com/bounswe/bounswe2025group8/pull/380), [381](https://github.com/bounswe/bounswe2025group8/pull/381), [410](https://github.com/bounswe/bounswe2025group8/pull/410), [412](https://github.com/bounswe/bounswe2025group8/pull/412), [415](https://github.com/bounswe/bounswe2025group8/pull/415)
+  - Reviewed: [#237](https://github.com/bounswe/bounswe2025group8/pull/237), [239](https://github.com/bounswe/bounswe2025group8/pull/239), [277](https://github.com/bounswe/bounswe2025group8/pull/277), [318](https://github.com/bounswe/bounswe2025group8/pull/318), [320](https://github.com/bounswe/bounswe2025group8/pull/320), [326](https://github.com/bounswe/bounswe2025group8/pull/326), [328](https://github.com/bounswe/bounswe2025group8/pull/328), [332](https://github.com/bounswe/bounswe2025group8/pull/332), [338](https://github.com/bounswe/bounswe2025group8/pull/338), [342](https://github.com/bounswe/bounswe2025group8/pull/342),[376](https://github.com/bounswe/bounswe2025group8/pull/376), [377](https://github.com/bounswe/bounswe2025group8/pull/377), [402](https://github.com/bounswe/bounswe2025group8/pull/402), [413](https://github.com/bounswe/bounswe2025group8/pull/413), [414](https://github.com/bounswe/bounswe2025group8/pull/414)
+  - Conflicts & Resolutions: No major conflicts; minor merge conflicts resolved during PR integrations.
+
+- **Additional Information:**  
+  - Participated actively in meetings.  
+  - Contributed to milestone planning and deployment preparations.
+
+### Alperen Garip
+- **Responsibilities:**  
+  - Developer for the **mobile application (React Native/Expo)**.  
+  - Helped to implement key mobile features, backend integrations, and bug fixes.  
+  - Reviewed and merged PRs related to mobile development.  
+  - Maintained weekly effort logs and documentation for Customer Milestone 1.
+
+- **Main Contributions:**  
+  - [PR #411](https://github.com/bounswe/bounswe2025group8/pull/411) – Helped to solve a bug about number of volunteered while selecting.
+  - [PR #417](https://github.com/bounswe/bounswe2025group8/pull/417) – Reviewed and merged teammates’ PRs related to mobile functionality.  
+  - [PR #418](https://github.com/bounswe/bounswe2025group8/pull/418) – Resolved a privacy bug where phone numbers were visible to non-assigned users.  
+  - [PR #421](https://github.com/bounswe/bounswe2025group8/pull/421) – Fixed request detail errors and configured deployed backend IP for the mobile app.  
+  - [PR #422](https://github.com/bounswe/bounswe2025group8/pull/422) – Added new signup field validations for improved user experience.  
+  - Documented personal weekly effort reports and milestone progress on the wiki.
+
+- **Code-related Significant Issues:**  
+  - [Issue #391](https://github.com/bounswe/bounswe2025group8/issues/391) – Fixed request details error as volunteer/guest.  
+  - [PR #417](https://github.com/bounswe/bounswe2025group8/pull/417) – Reviewed and merged teammate’s fixes for status message and related errors.
+  - [PR #418](https://github.com/bounswe/bounswe2025group8/pull/418) – Fixed phone number visibility bug.  
+  - [PR #421](https://github.com/bounswe/bounswe2025group8/pull/421) – Fixed request details and configured deployed IP.  
+  - [PR #422](https://github.com/bounswe/bounswe2025group8/pull/422) – Added signup field validations.  
+
+
+- **Non-code-related Significant Issues:**  
+    - [Issue #224](https://github.com/bounswe/bounswe2025group8/issues/224) – Updated Use Case Diagram and the Register Feature Diagram.
+    - [Issue #369](https://github.com/bounswe/bounswe2025group8/issues/369) – Wrote UX Design part of Demo documentation.
+    - [Issue #372](https://github.com/bounswe/bounswe2025group8/issues/372) – Wrote Script part of Demo documentation.
+  - Closed and reviewed several coordination and meeting issues (#232, #238, #246, #271, #281, #349).  
+  - Updated personal effort logs on the wiki for each week.
+
+- **Pull Requests Created, Merged, and Reviewed:**  
+  - **Created:**  [#418](https://github.com/bounswe/bounswe2025group8/pull/418),[#421](https://github.com/bounswe/bounswe2025group8/pull/421),[#422](https://github.com/bounswe/bounswe2025group8/pull/422)
+  - **Merged:** [#417](https://github.com/bounswe/bounswe2025group8/pull/417)  
+  - **Reviewed:** [#417](https://github.com/bounswe/bounswe2025group8/pull/417)  
+  - **Conflicts & Resolutions:** No major conflicts occurred; minor syncs handled during merges into `mobile/development`.
+
+- **Additional Information:**  
+  - Maintained the [Efforts Page – Alperen Garip](https://github.com/bounswe/bounswe2025group8/wiki/Personal-Efforts-Page-%E2%80%90%E2%80%90-Alperen-Garip).  
+  - Participated in weekly meetings, lab meetings and milestone planning.  
+  - Contributed to documentation and demo preparations for Customer Milestone 1.
+
+### Eray Yüklü
+
+- **Responsibilities**
+   - Backend architecture maintenance and documentation from previous semester (CMPE 352)
+   - Requirements engineering and W3C standards compliance
+   - Customer meeting preparation and elicitation question development
+   - Frontend development (transitioned mid-milestone due to team workload distribution)
+   - Cross-platform integration and deployment coordination
+   - Meeting facilitation, note-taking, and issue management
+
+- **Main Contributions**
+   - **Backend Foundation & Documentation:** Successfully migrated and maintained the backend system developed in CMPE 352, ensuring its reliability for Milestone 1. Reviewed and approved the backend migration PR [#249](https://github.com/bounswe/bounswe2025group8/pull/249), analyzed existing API documentation, and identified areas for improvement [#232](https://github.com/bounswe/bounswe2025group8/issues/232).
+   - **Requirements & Standards Compliance:** Updated UML Sequence diagrams for Select Assignee and Recover Password features to reflect current implementation [#225](https://github.com/bounswe/bounswe2025group8/issues/225). Reviewed and validated sequence diagram implementations from team members [#228](https://github.com/bounswe/bounswe2025group8/issues/228).
+   - **Customer Engagement & Elicitation:** Organized and facilitated customer alignment meeting [#263](https://github.com/bounswe/bounswe2025group8/issues/263), prepared comprehensive elicitation questions [#265](https://github.com/bounswe/bounswe2025group8/issues/265), created detailed meeting agenda [#266](https://github.com/bounswe/bounswe2025group8/issues/266), and implemented post-meeting requirement updates [#268](https://github.com/bounswe/bounswe2025group8/issues/268). Led backend team meeting specifically for elicitation question preparation [#275](https://github.com/bounswe/bounswe2025group8/issues/275).
+
+   - **Frontend Development (Critical Mid-Milestone Transition):** Recognizing the frontend team's heavy workload and leveraging the stable backend foundation, transitioned to active frontend development role for the second half of Milestone 1. This demonstrated versatility across project domains, which is highly valued in this course. Key implementations include:
+      - Developed Volunteer a Task feature [#290](https://github.com/bounswe/bounswe2025group8/issues/290)
+      - Implemented Select Volunteer functionality [#335](https://github.com/bounswe/bounswe2025group8/issues/335) with PR [#334](https://github.com/bounswe/bounswe2025group8/pull/334)
+      - Created Request Details Page with comprehensive functionality [PR #342](https://github.com/bounswe/bounswe2025group8/pull/342)
+      - Fixed critical page reload bug after volunteering action [#347](https://github.com/bounswe/bounswe2025group8/issues/347)
+      - Reviewed the resolved UI issues including categories, cards, and password reset flows [PR #331](https://github.com/bounswe/bounswe2025group8/pull/331)
+
+   - **Backend Logic Refinement:** Implemented critical task status management logic to enforce count-based POSTED/ASSIGNED transitions [#383](https://github.com/bounswe/bounswe2025group8/issues/383) with PR [#384](https://github.com/bounswe/bounswe2025group8/pull/384), ensuring tasks remain in POSTED status until volunteer capacity is reached.
+
+   - **Deployment & Integration:** Led deployment efforts for Milestone 1 [#362](https://github.com/bounswe/bounswe2025group8/issues/362), resolved critical backend-frontend connection issues on remote server [#404](https://github.com/bounswe/bounswe2025group8/issues/404) with PR [#416](https://github.com/bounswe/bounswe2025group8/pull/416). Conducted intensive cross-platform troubleshooting with mobile team to resolve authentication issues [#419](https://github.com/bounswe/bounswe2025group8/issues/419), implementing CORS configuration fixes [PR #420](https://github.com/bounswe/bounswe2025group8/pull/420) through synchronous HTTP status monitoring between GCP VM server and Expo-Go mobile environment.
+
+   - **Demo Preparation:** Created comprehensive demo users and sample tasks for Milestone 1 presentation [#425](https://github.com/bounswe/bounswe2025group8/issues/425) to showcase platform functionality effectively.
+
+   - **Project Management & Documentation:** Systematically created and organized parent-child issue hierarchies from meeting notes with proper labels and assignments [Issues #217-232](https://github.com/bounswe/bounswe2025group8/issues). Took detailed meeting notes and maintained wiki documentation for Meeting 1 ([Wiki Link](https://github.com/bounswe/bounswe2025group8/wiki/451---Meeting-Notes-1)) and Meeting 3 ([Wiki Link](https://github.com/bounswe/bounswe2025group8/wiki/451---Meeting-Notes-3)). Created Lab 3 report documentation ([Wiki Link](https://github.com/bounswe/bounswe2025group8/wiki/Lab3)). Updated and managed milestone implementation issue due dates [#313](https://github.com/bounswe/bounswe2025group8/issues/313).
+
+   - **Code-related Significant Issues**
+      - [Issue #225](https://github.com/bounswe/bounswe2025group8/issues/225) – Updated UML Sequence diagrams for Select Assignee and Recover Password
+      - [Issue #232](https://github.com/bounswe/bounswe2025group8/issues/232) – Analyzed backend implementation and reviewed API documentation
+      - [Issue #290](https://github.com/bounswe/bounswe2025group8/issues/290) – Implemented Volunteer a Task frontend feature
+      - [Issue #335](https://github.com/bounswe/bounswe2025group8/issues/335) – Developed Select Volunteer frontend functionality
+      - [Issue #347](https://github.com/bounswe/bounswe2025group8/issues/347) – Fixed page reload bug after volunteering
+      - [Issue #383](https://github.com/bounswe/bounswe2025group8/issues/383) – Implemented task status logic for POSTED/ASSIGNED transitions
+      - [Issue #404](https://github.com/bounswe/bounswe2025group8/issues/404) – Resolved backend-frontend connection issues on deployment server
+      - [Issue #419](https://github.com/bounswe/bounswe2025group8/issues/419) – Fixed authentication issues for mobile platform access
+
+   - **Non-code-related Significant Issues**
+      - [Issue #216](https://github.com/bounswe/bounswe2025group8/issues/216) – Attended and participated in Thursday evening team meeting
+      - [Issue #263](https://github.com/bounswe/bounswe2025group8/issues/263) – Organized Customer Alignment Meeting
+      - [Issue #265](https://github.com/bounswe/bounswe2025group8/issues/265) – Prepared comprehensive elicitation questions for customer meeting
+      - [Issue #266](https://github.com/bounswe/bounswe2025group8/issues/266) – Created detailed customer meeting agenda
+      - [Issue #268](https://github.com/bounswe/bounswe2025group8/issues/268) – Implemented post-meeting requirement updates
+      - [Issue #275](https://github.com/bounswe/bounswe2025group8/issues/275) – Organized backend team meeting for elicitation questions
+      - [Issue #296](https://github.com/bounswe/bounswe2025group8/issues/296) – Created Lab 3 report and documentation
+      - [Issue #307](https://github.com/bounswe/bounswe2025group8/issues/307) – Took detailed notes during Meeting 3
+      - [Issue #313](https://github.com/bounswe/bounswe2025group8/issues/313) – Updated due dates for Milestone 1 implementation issues
+      - [Issue #362](https://github.com/bounswe/bounswe2025group8/issues/362) – Coordinated deployment of current application version
+      - [Issue #425](https://github.com/bounswe/bounswe2025group8/issues/425) – Created demo users and tasks for Milestone 1 presentation
+      - [Issue #446](https://github.com/bounswe/bounswe2025group8/issues/446) – Documented Milestone 1 personal contributions
+
+- **Pull Requests Created, Merged, and Reviewed**
+
+   - Created & Merged
+      - [PR #334](https://github.com/bounswe/bounswe2025group8/pull/334) – feat: FRONTEND - Select Volunteer Page
+      - [PR #342](https://github.com/bounswe/bounswe2025group8/pull/342) – feat: FRONTEND - Request Details Page
+      - [PR #384](https://github.com/bounswe/bounswe2025group8/pull/384) – feat(task-status): enforce count-based POSTED/ASSIGNED logic
+      - [PR #416](https://github.com/bounswe/bounswe2025group8/pull/416) – fix(deployment): point frontend API to 35.222.191.20:8000
+      - [PR #420](https://github.com/bounswe/bounswe2025group8/pull/420) – fix(auth): allow all origins (intensive cross-platform debugging with mobile team)
+
+   - Reviewed & Merged
+      - [PR #249](https://github.com/bounswe/bounswe2025group8/pull/249) – Old Backend Added (critical migration from CMPE 352)
+      - [PR #331](https://github.com/bounswe/bounswe2025group8/pull/331) – fix(ui): categories, cards, forgot and reset password
+      - [PR #389](https://github.com/bounswe/bounswe2025group8/pull/389) – Reviewed and approved frontend improvements
+
+   - Issues Reviewed
+      - [#228](https://github.com/bounswe/bounswe2025group8/issues/228) – Diagram Update(Cancel Assistance & Ban User)
+      - [#235](https://github.com/bounswe/bounswe2025group8/issues/235) – Login/Register frontend review
+      - [#252](https://github.com/bounswe/bounswe2025group8/issues/252) – GitHub Projects configuration review
+      - [#253](https://github.com/bounswe/bounswe2025group8/issues/253),[#348](https://github.com/bounswe/bounswe2025group8/issues/348) – Other Team Members' Personal Weekly Report review
+      - [#285](https://github.com/bounswe/bounswe2025group8/issues/285) – Requirements Update Review
+      - [#330](https://github.com/bounswe/bounswe2025group8/issues/330) – Frontend UI Refactors Review
+
+
+   - Conflicts & Resolutions: No major merge conflicts encountered. Minor conflicts during PR integrations were resolved through careful coordination with team members. The authentication fix PR [#420](https://github.com/bounswe/bounswe2025group8/pull/420) required extensive synchronous debugging sessions with the mobile team, monitoring HTTP status codes between the GCP VM server and Expo-Go mobile environment to identify and resolve CORS configuration issues.
+
+   - Additional Information
+
+      - Cross-Domain Expertise: Demonstrated versatility by actively contributing to backend architecture, requirements engineering, customer engagement, frontend development, and deployment operations throughout Milestone 1. This comprehensive involvement across multiple project domains aligns with course expectations for holistic participation.
+
+      - Meeting Participation: Consistently attended all team meetings ([#216](https://github.com/bounswe/bounswe2025group8/issues/216), [#256](https://github.com/bounswe/bounswe2025group8/issues/256), [#275](https://github.com/bounswe/bounswe2025group8/issues/275), [#373](https://github.com/bounswe/bounswe2025group8/issues/373)), took detailed notes, and facilitated discussions. Created comprehensive meeting documentation on the project wiki.
+
+      - Issue Management Excellence: Systematically created 15+ well-structured parent-child issues from meeting notes in Week 1 ([#217-232](https://github.com/bounswe/bounswe2025group8/issues?q=is%3Aissue%20%23217%20%23218%20%23219%20%23220%20%23221%20%23222%20%23223%20%23224%20%23225%20%23226%20%23227%20%23228%20%23229%20%23230%20%23231%20%23232)), establishing clear task hierarchy with appropriate labels, assignments, and categorization. Maintained consistent weekly personal reporting ([#238](https://github.com/bounswe/bounswe2025group8/issues/238), [#278](https://github.com/bounswe/bounswe2025group8/issues/278), [#336](https://github.com/bounswe/bounswe2025group8/issues/336), [#390](https://github.com/bounswe/bounswe2025group8/issues/390)).
+
+      - Physical Collaboration: Organized in-person meeting with team member Erdem to review and resolve deployment issues from previous semester [#231](https://github.com/bounswe/bounswe2025group8/issues/231), demonstrating commitment to hands-on problem-solving.
+I met with frontend team in the CMPE Lounge in the Week-3's weekend and we implemented the features that I mentioned above.
+Also we met with entire team 1 day before 1st Milestone and worked long hours, handle the deployment problems and authentication problems with Mobile team collaboratively.
+
+      - Strategic Pivot: Successfully transitioned from backend-focused role to active frontend development when team needs shifted, maintaining high-quality contributions across both domains. This flexibility was crucial for Milestone 1 success given the stable backend foundation from CMPE 352 and increased frontend workload.
+
+      - Deployment Leadership: Took ownership of critical last-minute deployment challenges, coordinating across web and mobile platforms to ensure successful Milestone 1 demonstration. The authentication fix particularly required intensive collaborative debugging sessions with the mobile team.
+
+### Hayrettin Eren YILDIZ
+- **Responsibilities:** Built the mobile app using React Native, reviewed and approved pull requests, contributed to implementing key app features by integrating with the backend and fixing critical bugs, and consistently tracked weekly progress while preparing documentation for the first project milestone.
+- **Main contributions:** 
+  - Implemented Post Feature and Select Volunteer features and related bugs.
+  - Implemented Visiting Profile from post feature.
+  - Helped the other members of mobile team while implementing features and review/merge their PR's. 
+  - Maintained weekly reports and documentation for milestone progress.
+- **Code-related significant issues:**
+   - [Implementing Login & Register](https://github.com/bounswe/bounswe2025group8/issues/244)
+      - [Login, signup and home page](https://github.com/bounswe/bounswe2025group8/commit/4530f35ac469ea721646ae187b489268a4adac79)
+   - [Implementing Home Page](https://github.com/bounswe/bounswe2025group8/issues/259)
+      - [Login, signup and home page](https://github.com/bounswe/bounswe2025group8/commit/4530f35ac469ea721646ae187b489268a4adac79)
+   - [Implementing Post Assistance Feature](https://github.com/bounswe/bounswe2025group8/issues/262)
+      - [PR Add voluntering and reaching profile from post on mobile](https://github.com/bounswe/bounswe2025group8/pull/346)
+   - [Volunteer a Task Feature](https://github.com/bounswe/bounswe2025group8/issues/295)
+      - [PR Add voluntering and reaching profile from post on mobile](https://github.com/bounswe/bounswe2025group8/pull/346)
+   - [Visiting Profile Feature](https://github.com/bounswe/bounswe2025group8/issues/305)
+      - [PR Add voluntering and reaching profile from post on mobile](https://github.com/bounswe/bounswe2025group8/pull/346)
+   - [[BUG] Leave a review opening edit request window](https://github.com/bounswe/bounswe2025group8/issues/351)
+      - [PR 392](https://github.com/bounswe/bounswe2025group8/pull/392)
+   - [[BUG] Cannot visit profile from Assigned Volunteers section in Request Details](https://github.com/bounswe/bounswe2025group8/issues/352)
+      - [PR 346](https://github.com/bounswe/bounswe2025group8/pull/346)
+   - [[BUG] Error loading request details as a volunteer or guest](https://github.com/bounswe/bounswe2025group8/issues/391)
+   - [Implementing Login & Register features for frontend (reviewed)](https://github.com/bounswe/bounswe2025group8/issues/235)
+      - [PR 237](https://github.com/bounswe/bounswe2025group8/pull/237), [PR 239](https://github.com/bounswe/bounswe2025group8/pull/239)
+   - [Deploy the current version of the App (reviewed)](https://github.com/bounswe/bounswe2025group8/issues/362)
+   - [Reload the Page Bug after Volunteering (added a comment about a bug)](https://github.com/bounswe/bounswe2025group8/issues/336)
+      - [PR 365](https://github.com/bounswe/bounswe2025group8/pull/365)
+
+- **Non-code-related significant issues:**
+   - [Update Wiki Home Page ](https://github.com/bounswe/bounswe2025group8/issues/213)
+   - [Update Communication Plan](https://github.com/bounswe/bounswe2025group8/issues/214)
+   - [Diagram Update for Confirm & Change Profile](https://github.com/bounswe/bounswe2025group8/issues/227)
+   - [Configure GitHub Projects](https://github.com/bounswe/bounswe2025group8/issues/252)
+   - [Demo Documentation - Mobile Scenario](https://github.com/bounswe/bounswe2025group8/issues/371)
+
+- **Pull requests that you have created, merged, and reviewed:**
+   - [Add voluntering and reaching profile from post on mobile (created by me)](https://github.com/bounswe/bounswe2025group8/pull/346)
+   - [fix(mobile): bug about number of volunteered while selecting (created by me)](https://github.com/bounswe/bounswe2025group8/pull/411)
+   - [Getting categories from backend api (reviewed)](https://github.com/bounswe/bounswe2025group8/pull/400)
+   - [Fixed status message and removed slot numbers, volunteer count causing errors (reviewed)](https://github.com/bounswe/bounswe2025group8/pull/411)
+   - [Fixed Phone number being displayed when user is not assigned (worked on)](https://github.com/bounswe/bounswe2025group8/pull/418)
+   - [Fixed errors in request details, configured deployed IP (worked on and merged)](https://github.com/bounswe/bounswe2025group8/pull/421)
+   - [Fixed authentication logic (worked on and merged)](https://github.com/bounswe/bounswe2025group8/pull/422)
+   - [Added mobile project folder from mobile/development branch to main (merged)](https://github.com/bounswe/bounswe2025group8/pull/423)
+
+- **Additional information:**
+   - Less important issues I reviewed or I opened.
+      - [#229](https://github.com/bounswe/bounswe2025group8/issues/229)
+      - [#236](https://github.com/bounswe/bounswe2025group8/issues/236)
+      - [#241](https://github.com/bounswe/bounswe2025group8/issues/241)
+      - [#242](https://github.com/bounswe/bounswe2025group8/issues/242)
+      - [#245](https://github.com/bounswe/bounswe2025group8/issues/245)
+      - [#250](https://github.com/bounswe/bounswe2025group8/issues/250)
+      - [#253](https://github.com/bounswe/bounswe2025group8/issues/253)
+      - [#272](https://github.com/bounswe/bounswe2025group8/issues/272)
+      - [#273](https://github.com/bounswe/bounswe2025group8/issues/273)
+      - [#276](https://github.com/bounswe/bounswe2025group8/issues/276)
+      - [#313](https://github.com/bounswe/bounswe2025group8/issues/313)
+      - [#387](https://github.com/bounswe/bounswe2025group8/issues/387)
+      - [#388](https://github.com/bounswe/bounswe2025group8/issues/388)
+      - [#393](https://github.com/bounswe/bounswe2025group8/issues/393)
+      - [#395](https://github.com/bounswe/bounswe2025group8/issues/395)
+      - [#211](https://github.com/bounswe/bounswe2025group8/issues/211)
+      - [#215](https://github.com/bounswe/bounswe2025group8/issues/215)
+      - [#246](https://github.com/bounswe/bounswe2025group8/issues/246)
+      - [#271](https://github.com/bounswe/bounswe2025group8/issues/271)
+      - [#311](https://github.com/bounswe/bounswe2025group8/issues/311)
+      - [#350](https://github.com/bounswe/bounswe2025group8/issues/350)
+      - [#396](https://github.com/bounswe/bounswe2025group8/issues/396)
+      - [#424](https://github.com/bounswe/bounswe2025group8/issues/424)
+
+### Ali Sonmez
+
+- **Responsibilities:**  
+  - Project planner
+  - Communicator  
+  - Developer in the **Frontend Team** 
+  
+- **Main Contributions:**  
+  - Planning what to implement when
+  - Organizing meetings
+  - Frontend codes for:
+     - Login & Register pages
+     - Post Assistance
+  - Debugging both Frontend and Backend
+
+- **Code-related Significant Issues:**  
+  - [#235](https://github.com/bounswe/bounswe2025group8/issues/235) – Login & Register  
+  - [#258](https://github.com/bounswe/bounswe2025group8/issues/258) – Home Page
+  - [#261](https://github.com/bounswe/bounswe2025group8/issues/261) – Post Assistance Feature  
+  - [#290](https://github.com/bounswe/bounswe2025group8/issues/290) – Volunteer a Task Feature
+  - [#303](https://github.com/bounswe/bounswe2025group8/issues/303) – Visiting Profile Feature 
+
+- **Non-code-related Significant Issues:**  
+  - [#218](https://github.com/bounswe/bounswe2025group8/issues/218) – Requirement Update
+  - [#264](https://github.com/bounswe/bounswe2025group8/issues/264) – Schedule Customer Meeting
+  - [#287](https://github.com/bounswe/bounswe2025group8/issues/287) – Update & Add Milestones
+
+- **Pull Requests Created, Merged, and Reviewed:**  
+  - **Created/Contributed:**  [#237](https://github.com/bounswe/bounswe2025group8/pull/237), [#239](https://github.com/bounswe/bounswe2025group8/pull/239), [#270](https://github.com/bounswe/bounswe2025group8/pull/270), [#315](https://github.com/bounswe/bounswe2025group8/pull/315), [#332](https://github.com/bounswe/bounswe2025group8/pull/332), [#338](https://github.com/bounswe/bounswe2025group8/pull/338), [#361](https://github.com/bounswe/bounswe2025group8/pull/361), [#377](https://github.com/bounswe/bounswe2025group8/pull/377)
+  - **Merged/Reviewed:** [#269](https://github.com/bounswe/bounswe2025group8/pull/269), [#326](https://github.com/bounswe/bounswe2025group8/pull/326), [#333](https://github.com/bounswe/bounswe2025group8/pull/333), [#375](https://github.com/bounswe/bounswe2025group8/pull/375)  
+  - **Conflicts & Resolutions:** No major conflicts occurred; minor syncs handled during merges into `frontend/development`.
+
+- **Additional Information:**  
+  - Thought thoroughly on what to do better than the previous semester.
+  - Thought about the meeting agendas.
+  - Thought about planning and how to optimize our work.
+
+### Abdullah Rüzgar
+
+- Responsibilities: 
+  *  Development of mobile
+  *  Setup of GitHub Projects
+
+- Main contributions: 
+  * Setup Github Project for improved project management with automated workflows and backlog, iteration, roadmap views
+  * Setup fresh Mobile project and migrated some reusable pages such as login, register
+  * Collaborated implementation of Customer Milestone 1 features within the mobile team 
+  * Tested the mobile features for bugs and created several bug issues with clear descriptions and reproduction steps
+  * Fixed critical bugs in the mobile code
+  * Wrote "Evaluation of Tools & Processes for Project Management" part of the milestone report
+  * Created mobile scenario for the Milestone Demo and participated in the mobile functionality demonstration
+
+- Code-related significant issues: 
+
+  * [#244 [MOBILE] Login & Register](https://github.com/bounswe/bounswe2025group8/issues/244)
+    * [Login, signup and home page](https://github.com/bounswe/bounswe2025group8/commit/4530f35ac469ea721646ae187b489268a4adac79)
+
+  * [#259 [MOBILE] Home Page](https://github.com/bounswe/bounswe2025group8/issues/259) 
+    * [Login, signup and home page](https://github.com/bounswe/bounswe2025group8/commit/4530f35ac469ea721646ae187b489268a4adac79)
+
+  * [#262 [MOBILE] Post Assistance Feature](https://github.com/bounswe/bounswe2025group8/issues/262)
+    * [PR#346 Add volunteering and reaching profile from post](https://github.com/bounswe/bounswe2025group8/pull/346)
+
+  * [#295 [MOBILE] Volunteer a Task Feature](https://github.com/bounswe/bounswe2025group8/issues/295)
+    * [PR#346 Add volunteering and reaching profile from post](https://github.com/bounswe/bounswe2025group8/pull/346)
+
+  * [#305 [MOBILE] Visiting Profile Feature](https://github.com/bounswe/bounswe2025group8/issues/305)
+    * [PR#346 Add volunteering and reaching profile from post](https://github.com/bounswe/bounswe2025group8/pull/346)
+
+  * [#424 [MOBILE] Select Volunteer Feature](https://github.com/bounswe/bounswe2025group8/issues/424)
+    * [PR#346 Add volunteering and reaching profile from post](https://github.com/bounswe/bounswe2025group8/pull/346)
+    * [PR#411 fix(mobile): bug about number of volunteered while selecting](https://github.com/bounswe/bounswe2025group8/pull/411)
+
+  * [#351 [MOBILE][BUG] Leave a review opening edit request window](https://github.com/bounswe/bounswe2025group8/issues/351)
+    * [PR#392 fixed [MOBILE][BUG] Leave a review opening edit request window](https://github.com/bounswe/bounswe2025group8/pull/392)
+
+  * [#352 [MOBILE][BUG] Cannot visit profile from Assigned Volunteers section in Request Details](https://github.com/bounswe/bounswe2025group8/issues/352)
+    * [PR#346 Add volunteering and reaching profile from post](https://github.com/bounswe/bounswe2025group8/pull/346)
+
+  * [#354 [MOBILE][BUG] Logging out in the middle of Create Assistance Request](https://github.com/bounswe/bounswe2025group8/issues/354)
+    * [PR#389 fixed log-out error](https://github.com/bounswe/bounswe2025group8/pull/389) 
+
+  * [#391 [MOBILE][BUG] Error loading request details as a volunteer or guest](https://github.com/bounswe/bounswe2025group8/issues/391)
+    * [PR#421 Fixed errors in request details, configured deployed IP](https://github.com/bounswe/bounswe2025group8/pull/421)
+
+
+- Non-code-related significant issues: 
+  * [Setup Github Projects](https://github.com/bounswe/bounswe2025group8/issues/242)
+  * [Configure GitHub Projects](https://github.com/bounswe/bounswe2025group8/issues/252)
+  * [Demo Documentation - Mobile Scenario](https://github.com/bounswe/bounswe2025group8/issues/371)
+  * [Tools and Processes Evaluation Document](https://github.com/bounswe/bounswe2025group8/issues/435)
+  * [Diagram Update - Abdullah (Cancel Assistance & Ban User)](https://github.com/bounswe/bounswe2025group8/issues/228)
+
+- Pull requests that you have created, merged, and reviewed
+
+  * [PR#346 Add voluntering and reaching profile from post on mobile](https://github.com/bounswe/bounswe2025group8/pull/346) - Reviewed and merged with no conflicts
+  * [PR#389 fixed [MOBILE][BUG] Logging out in the middle of Create Assistance Request](https://github.com/bounswe/bounswe2025group8/pull/389) - Created by me
+  * [PR#392 fixed [MOBILE][BUG] Leave a review opening edit request window](https://github.com/bounswe/bounswe2025group8/pull/392) - Created by me
+  * [PR#400 Implemented getting categories from backend](https://github.com/bounswe/bounswe2025group8/pull/400) - Created by me
+  * [PR#411 fix(mobile): bug about number of volunteered while selecting](https://github.com/bounswe/bounswe2025group8/pull/411) - Reviewed and merged with no conflicts
+  * [PR#417 Fixed status message and errors](https://github.com/bounswe/bounswe2025group8/pull/417) - Created by me
+  * [PR#418 Fixed phone number being displayed when user is not assigned](https://github.com/bounswe/bounswe2025group8/pull/418) - Reviewed and merged
+  * [PR#421 Fixed errors in request details, configured deployed IP](https://github.com/bounswe/bounswe2025group8/pull/421) - Reviewed PR
+  * [PR#422 Fixed authentication logic](https://github.com/bounswe/bounswe2025group8/pull/422) - Reviewed PR
+  * [PR#423 Added mobile project folder from mobile/development branch](https://github.com/bounswe/bounswe2025group8/pull/423) - Created by me
+    * Due to merge conflicts while merging mobile/development into the main branch, we created a merge branch and uploaded the mobile project folder then opened a PR from the merge branch which was based on main.
+  * Commit: [pushed listVolunteers method in api.ts since github saw no changes in merge pr](https://github.com/bounswe/bounswe2025group8/commit/406b2066a081f91d132d466ad9db9d42aeda8ecf)
+    * In PR#422 GitHub didn't recognize changes to the listVolunteers() function and saw no conflicts when it should have. So we pushed changes directly to the mobile/development branch to impose our changes as a solution.
+
+### Yusuf Kaan Akçay
+
+- **Responsibilities:**  
+  - Contributor to **planning**, **elicitation**, and **documentation** processes  
+  - Actively involved in **team coordination** and **customer communication**  
+  - Supported both **frontend** and **backend** documentation and analysis efforts  
+
+- **Main Contributions:**  
+  - Contributed to the **elicitation process** by preparing agendas and question sets for customer meetings  
+  - Helped refine and update **Rate & Review** and **Post Assistance** diagrams in collaboration with the team  
+  - Contributed to preparing **backend and frontend implementation documentation** for the first milestone  
+  - Participated in **planning and review discussions** to align tasks with milestone goals  
+
+- **Code-related Significant Issues:**  
+  - [#342](https://github.com/bounswe/bounswe2025group8/pull/342) – Contributed to the **Request Detail Page** implementation, including edit and delete functionalities  
+
+- **Non-code-related Significant Issues:**  
+  - [#210](https://github.com/bounswe/bounswe2025group8/issues/210) – Project Review and Planning  
+  - [#226](https://github.com/bounswe/bounswe2025group8/issues/226) – Updated Diagrams (Rate & Review, Post Assistance)  
+  - [#263](https://github.com/bounswe/bounswe2025group8/issues/263) – Organized Customer Alignment Meeting  
+  - [#265](https://github.com/bounswe/bounswe2025group8/issues/265) – Prepared Elicitation Questions  
+  - [#266](https://github.com/bounswe/bounswe2025group8/issues/266) – Drafted Customer Meeting Agenda  
+  - [#268](https://github.com/bounswe/bounswe2025group8/issues/268) – Supported Post-Meeting Update Implementation  
+  - [#309](https://github.com/bounswe/bounswe2025group8/issues/309) – Contributed to Backend Implementation Documentation  
+  - [#310](https://github.com/bounswe/bounswe2025group8/issues/310) – Contributed to Frontend Implementation Documentation  
+  - [#370](https://github.com/bounswe/bounswe2025group8/issues/370) – Prepared Web Scenarios  
+
+
+- **Pull Requests Created, Merged, and Reviewed:**  
+  - **Contributed:** [#342](https://github.com/bounswe/bounswe2025group8/pull/342)  
+  - **Conflicts & Resolutions:** No major conflicts encountered; minor syncs resolved collaboratively.  
+
+
 ## Additional Links to Design
 
 - [Revised Software Requirements Specification](https://github.com/bounswe/bounswe2025group8/wiki/Requirements)
