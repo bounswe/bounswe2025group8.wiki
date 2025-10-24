@@ -74,6 +74,8 @@ Effective communication and a structured approach to our work were vital for our
 
 **Challenges/Limitations:** The initial planning and breakdown of tasks for each 2-3 week iteration required dedicated time and effort. If not done thoroughly, this could occasionally lead to mid-cycle adjustments or a less clear focus for the team.
 
+## Covered Requirements
+
 ## Individual Contributions
 
 ### Üveys Aydemir
