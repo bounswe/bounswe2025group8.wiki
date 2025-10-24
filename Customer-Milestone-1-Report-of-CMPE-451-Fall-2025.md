@@ -531,6 +531,40 @@ Also we met with entire team 1 day before 1st Milestone and worked long hours, h
   - **Contributed:** [#342](https://github.com/bounswe/bounswe2025group8/pull/342)  
   - **Conflicts & Resolutions:** No major conflicts encountered; minor syncs resolved collaboratively.  
 
+### Salih Erdem Koçak
+
+- **Responsibilities:**  
+  - Developer in the **Backend Team** 
+  - Backend architecture maintenance and documentation from previous semester (CMPE 352)
+  - Requirements engineering and W3C standards compliance
+  - Customer meeting preparation and elicitation question development
+- **Main Contributions:**  
+#### Backend Foundation & Documentation
+Successfully migrated and maintained the backend system developed in CMPE 352, ensuring its reliability for Milestone 1. Created PR [#249](https://github.com/bounswe/bounswe2025group8/pull/249), analyzed existing API documentation, and identified areas for improvement [#232](https://github.com/bounswe/bounswe2025group8/issues/232) together with Eray.
+
+#### Customer Engagement & Elicitation
+Joined customer alignment meeting [#263](https://github.com/bounswe/bounswe2025group8/issues/263), prepared comprehensive elicitation questions [#265](https://github.com/bounswe/bounswe2025group8/issues/265). Attended backend team meeting specifically for elicitation question preparation [#275](https://github.com/bounswe/bounswe2025group8/issues/275).
+
+#### Bug Fix
+Fixed the reload bug related to the backend not being correctly operated, opened the pr [#365] (https://github.com/bounswe/bounswe2025group8/pull/365), at the end the pr would not merged because same fix also applied on a parallel branch from a teammate.
+
+
+- **Code-related Significant Issues:**  
+  - [#231](https://github.com/bounswe/bounswe2025group8/issues/231) – Deployment
+  - [#232](https://github.com/bounswe/bounswe2025group8/issues/232) – Backend Documentation
+
+- **Non-code-related Significant Issues:**  
+  - [#223](https://github.com/bounswe/bounswe2025group8/issues/223) – Diagram Update
+  - [#265](https://github.com/bounswe/bounswe2025group8/issues/265) – Prepare Elicitation Questions
+  - [#285](https://github.com/bounswe/bounswe2025group8/issues/285) – Requirement Update
+
+- **Pull Requests Created:**  
+  - **Created/Contributed:**  [#249](https://github.com/bounswe/bounswe2025group8/pull/249), [#365](https://github.com/bounswe/bounswe2025group8/pull/365)
+  
+  - **Conflicts & Resolutions:** No major conflicts occurred.
+
+- **Additional Information:**  
+  - Actively joined meetings and labs, discuss the project with my teammates.
 
 ## Additional Links to Design
 
