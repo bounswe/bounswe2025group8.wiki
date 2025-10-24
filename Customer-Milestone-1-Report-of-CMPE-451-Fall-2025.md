@@ -663,6 +663,7 @@ Also we met with entire team 1 day before 1st Milestone and worked long hours, h
   * Issue [#305: [MOBILE] Visiting Profile Feature](https://github.com/bounswe/bounswe2025group8/issues/305) - I helped my teammates by testing whether the feature worked correctly and pointing out bugs.
   * Issue [#424: [MOBILE] Select Volunteer Feature](https://github.com/bounswe/bounswe2025group8/issues/424) - I helped my teammates by testing whether the feature worked correctly and pointing out bugs.
     * PR [#411](https://github.com/bounswe/bounswe2025group8/pull/411) Bug about number of volunteered while selecting
+  * Issue [#453: [MOBILE] Deploy Mobile App](https://github.com/bounswe/bounswe2025group8/issues/424) - The mobile app has been successfully built and is now installable via APK. We added the APK file ([neighborhood-assistance-0.1.0-beta.apk](https://github.com/bounswe/bounswe2025group8/releases/download/customer-milestone-1_cmpe451-fall2025/neighborhood-assistance-0.1.0-beta.apk)) to [the release](https://github.com/bounswe/bounswe2025group8/releases/tag/customer-milestone-1_cmpe451-fall2025)
 
 - **Non-code-related significant issues:**
   * [Issue #210: Review](https://github.com/bounswe/bounswe2025group8/issues/210) - Reviewed the previous project and contributed to plan.
