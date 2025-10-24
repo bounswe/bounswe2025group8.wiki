@@ -539,14 +539,11 @@ Also we met with entire team 1 day before 1st Milestone and worked long hours, h
   - Requirements engineering and W3C standards compliance
   - Customer meeting preparation and elicitation question development
 - **Main Contributions:**  
-#### Backend Foundation & Documentation
-Successfully migrated and maintained the backend system developed in CMPE 352, ensuring its reliability for Milestone 1. Created PR [#249](https://github.com/bounswe/bounswe2025group8/pull/249), analyzed existing API documentation, and identified areas for improvement [#232](https://github.com/bounswe/bounswe2025group8/issues/232) together with Eray.
+  - **Backend Foundation & Documentation:** Successfully migrated and maintained the backend system developed in CMPE 352, ensuring its reliability for Milestone 1. Created PR [#249](https://github.com/bounswe/bounswe2025group8/pull/249), analyzed existing API documentation, and identified areas for improvement [#232](https://github.com/bounswe/bounswe2025group8/issues/232) together with Eray.
 
-#### Customer Engagement & Elicitation
-Joined customer alignment meeting [#263](https://github.com/bounswe/bounswe2025group8/issues/263), prepared comprehensive elicitation questions [#265](https://github.com/bounswe/bounswe2025group8/issues/265). Attended backend team meeting specifically for elicitation question preparation [#275](https://github.com/bounswe/bounswe2025group8/issues/275).
+  - **Customer Engagement & Elicitation:** Joined customer alignment meeting [#263](https://github.com/bounswe/bounswe2025group8/issues/263), prepared comprehensive elicitation questions [#265](https://github.com/bounswe/bounswe2025group8/issues/265). Attended backend team meeting specifically for elicitation question preparation [#275](https://github.com/bounswe/bounswe2025group8/issues/275).
 
-#### Bug Fix
-Fixed the reload bug related to the backend not being correctly operated, opened the pr [#365] (https://github.com/bounswe/bounswe2025group8/pull/365), at the end the pr would not merged because same fix also applied on a parallel branch from a teammate.
+  - **Bug Fix:** Fixed the reload bug related to the backend not being correctly operated, opened the pr [#365] (https://github.com/bounswe/bounswe2025group8/pull/365), at the end the pr would not merged because same fix also applied on a parallel branch from a teammate.
 
 
 - **Code-related Significant Issues:**  
