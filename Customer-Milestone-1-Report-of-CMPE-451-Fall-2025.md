@@ -649,7 +649,7 @@ Also we met with entire team 1 day before 1st Milestone and worked long hours, h
   *  Deployment of mobile
 
 - Main contributions: 
-  * Collaborated implementation of Customer Milestone 1 features within the mobile team 
+  * Collaborated implementation of Milestone 1 features within the mobile team 
   * Tested the mobile features for bugs and fixed them with the mobile team
   * Created a mobile scenario for the Milestone Demo and participated in the mobile functionality demonstration
 
