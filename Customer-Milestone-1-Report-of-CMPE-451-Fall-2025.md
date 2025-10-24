@@ -644,16 +644,16 @@ Also we met with entire team 1 day before 1st Milestone and worked long hours, h
 
 ### Mustafa Batuhan Büber
 
-- Responsibilities: 
+- **Responsibilities:** 
   *  Development of mobile
   *  Deployment of mobile
 
-- Main contributions: 
+- **Main contributions:** 
   * Collaborated implementation of Milestone 1 features within the mobile team 
   * Tested the mobile features for bugs and fixed them with the mobile team
   * Created a mobile scenario for the Milestone Demo and participated in the mobile functionality demonstration
 
-- Code-related significant issues: 
+- **Code-related significant issues:**
 
   * Issue [#244: [MOBILE] Login & Register](https://github.com/bounswe/bounswe2025group8/issues/244) - I helped my teammates by testing whether the feature worked correctly and pointing out bugs.
     * PR [#306](https://github.com/bounswe/bounswe2025group8/pull/306) Fix IP and port settings, and fix web login issue
@@ -664,20 +664,20 @@ Also we met with entire team 1 day before 1st Milestone and worked long hours, h
   * Issue [#424: [MOBILE] Select Volunteer Feature](https://github.com/bounswe/bounswe2025group8/issues/424) - I helped my teammates by testing whether the feature worked correctly and pointing out bugs.
     * PR [#411](https://github.com/bounswe/bounswe2025group8/pull/411) Bug about number of volunteered while selecting
 
-- Non-code-related significant issues: 
+- **Non-code-related significant issues:**
   * [Issue #210: Review](https://github.com/bounswe/bounswe2025group8/issues/210) - Reviewed the previous project and contributed to plan.
   * [Issue #229: Update Diagrams](https://github.com/bounswe/bounswe2025group8/issues/229) - Updated **Attach Photo** and **Update Assistance** UML diagrams according to the new class diagram.
   * [Issue #256: Meeting 2](https://github.com/bounswe/bounswe2025group8/issues/256) - I was the note taker in Meeting 2. I created the Meeting 2 Notes page with the meeting context, and I created all the necessary issues.
   * [Issue #251: Lab2 Report](https://github.com/bounswe/bounswe2025group8/issues/251) - I wrote the Lab 2 report for the team.
   * [Issue #371: Demo Documentation](https://github.com/bounswe/bounswe2025group8/issues/371) - We created a mobile scenario for the demo.
 
-- Pull requests that I have created and worked on:
+- **Pull requests that I have created and worked on:**
   * PR [#306](https://github.com/bounswe/bounswe2025group8/pull/306) Fix IP and port settings, and fix web login issue
 
-- Pull requests that I have worked on:
+- **Pull requests that I have worked on:**
   * PR [#411](https://github.com/bounswe/bounswe2025group8/pull/411) Bug about number of volunteered while selecting
 
-- Pull requests that I have reviewed:
+- **Pull requests that I have reviewed:**
   * PR [#417](https://github.com/bounswe/bounswe2025group8/pull/418) Fixed status message and errors
   * PR [#418](https://github.com/bounswe/bounswe2025group8/pull/418) Fixed phone number being displayed when user is not assigned
   * PR [#421](https://github.com/bounswe/bounswe2025group8/pull/421) Fixed errors in request details, configured deployed IP
