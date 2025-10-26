@@ -13,5 +13,5 @@
 [406](https://github.com/bounswe/bounswe2025group8/pull/406),
    - **402**: fix(profile): unseen volunteered task details
    - **406**: fix(createrequest): avoid empty input for title and description
-- Attended Meetings: [Meeting 5](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-5)
+- Attended Meetings: [Meeting 5](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-5), [Demo 1](https://github.com/bounswe/bounswe2025group8/wiki/Demo-Structure)
  
