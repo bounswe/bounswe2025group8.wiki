@@ -1,10 +1,10 @@
 - Assigned Issues: [362](https://github.com/bounswe/bounswe2025group8/issues/362), [363](https://github.com/bounswe/bounswe2025group8/issues/363), [374](https://github.com/bounswe/bounswe2025group8/issues/374), [379](https://github.com/bounswe/bounswe2025group8/issues/379), [382](https://github.com/bounswe/bounswe2025group8/issues/382), [395](https://github.com/bounswe/bounswe2025group8/issues/395), 
-   - **362**: Prepare demo structure documentation
-   - **363**: Write the introduction part of the demo structure documentation 
-   - **374**: Prepare the meeting agenda
-   - **379**: Prepare the meeting agenda
-   - **382**: Prepare the meeting agenda
-   - **395**: Prepare the meeting agenda
+   - **362**: Deploy the Current Version of the App
+   - **363**: Refactor Assets
+   - **374**: Implement Editing Profile Feature
+   - **379**: Refactor Request Card Component
+   - **382**: Select volunteers and being a volunteer features
+   - **395**: Personal weekly effort 5 
 
 
 - Created Issues: [363](https://github.com/bounswe/bounswe2025group8/issues/363), [374](https://github.com/bounswe/bounswe2025group8/issues/374), [379](https://github.com/bounswe/bounswe2025group8/issues/379), [382](https://github.com/bounswe/bounswe2025group8/issues/382), [395](https://github.com/bounswe/bounswe2025group8/issues/395)
