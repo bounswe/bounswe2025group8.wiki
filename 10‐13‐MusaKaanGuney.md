@@ -4,7 +4,7 @@
    - **374**: Implement Editing Profile Feature
    - **379**: Refactor Request Card Component
    - **382**: Select volunteers and being a volunteer features
-   - **395**: Personal weekly effort 5 
+   - **395**: Personal weekly effort 4 
 
 
 - Created Issues: [363](https://github.com/bounswe/bounswe2025group8/issues/363), [374](https://github.com/bounswe/bounswe2025group8/issues/374), [379](https://github.com/bounswe/bounswe2025group8/issues/379), [382](https://github.com/bounswe/bounswe2025group8/issues/382), [395](https://github.com/bounswe/bounswe2025group8/issues/395)
