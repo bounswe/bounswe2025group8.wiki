@@ -3,4 +3,4 @@
 - [10-06‐ErayYüklü](https://github.com/bounswe/bounswe2025group8/wiki/10%E2%80%9006%E2%80%90ErayYüklü)
 - [10-13‐ErayYüklü](https://github.com/bounswe/bounswe2025group8/wiki/10%E2%80%9013%E2%80%90ErayYüklü)
 - [Milestone-1 Personal Contributions](https://github.com/bounswe/bounswe2025group8/wiki/Milestone-1-%E2%80%90-Personal-Contributions---Eray-Yüklü)
-
+- [10-20‐ErayYüklü](https://github.com/bounswe/bounswe2025group8/wiki/10%E2%80%9020%E2%80%90ErayYüklü)
