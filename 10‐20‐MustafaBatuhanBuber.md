@@ -1,3 +1,6 @@
+### Attended Meetings
+- Issue [#427](https://github.com/bounswe/bounswe2025group8/issues/427)
+
 ### Assigned Issues
 - Issue [#424](https://github.com/bounswe/bounswe2025group8/issues/424), [#436](https://github.com/bounswe/bounswe2025group8/issues/436), [#453](https://github.com/bounswe/bounswe2025group8/issues/453),
 
