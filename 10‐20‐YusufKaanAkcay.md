@@ -1,0 +1,7 @@
+- Assigned Issues: [433](https://github.com/bounswe/bounswe2025group8/issues/433), [438](https://github.com/bounswe/bounswe2025group8/issues/438), [464](https://github.com/bounswe/bounswe2025group8/issues/464)
+   - **433**: Customer Feedback and Reflections Document
+   - **438**: HTTPS Configuration and Image Storing Functionality
+
+- Created Issues: [429](https://github.com/bounswe/bounswe2025group8/issues/429), [430](https://github.com/bounswe/bounswe2025group8/issues/430), [431](https://github.com/bounswe/bounswe2025group8/issues/431), [432](https://github.com/bounswe/bounswe2025group8/issues/432), [433](https://github.com/bounswe/bounswe2025group8/issues/433), [434](https://github.com/bounswe/bounswe2025group8/issues/434), [435](https://github.com/bounswe/bounswe2025group8/issues/435), [436](https://github.com/bounswe/bounswe2025group8/issues/436), [437](https://github.com/bounswe/bounswe2025group8/issues/437), [438](https://github.com/bounswe/bounswe2025group8/issues/438), [439](https://github.com/bounswe/bounswe2025group8/issues/439), [440](https://github.com/bounswe/bounswe2025group8/issues/440), [441](https://github.com/bounswe/bounswe2025group8/issues/441), [450](https://github.com/bounswe/bounswe2025group8/issues/450), [464](https://github.com/bounswe/bounswe2025group8/issues/464)
+
+- Attended Meetings: [427](https://github.com/bounswe/bounswe2025group8/issues/427)
