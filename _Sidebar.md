@@ -132,7 +132,11 @@
 # 📅 Meeting Notes
 - [Meeting 1](https://github.com/bounswe/bounswe2025group8/wiki/451---Meeting-Notes-1)
 - [Meeting 2](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-2)
+- [Customer Meeting 1](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Meeting-451-%E2%80%90-1)
 - [Meeting 3](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-3)
+- [Meeting 4](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-4)
+- [Meeting 5](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-5)
+- [Meeting 6](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-6)
 
 # 🧪 Lab Reports
 - [Lab1](https://github.com/bounswe/bounswe2025group8/wiki/Lab1)
