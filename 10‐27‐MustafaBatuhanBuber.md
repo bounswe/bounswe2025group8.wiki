@@ -2,7 +2,7 @@
 - Issue [#467](https://github.com/bounswe/bounswe2025group8/issues/467)
 
 ### Reviewed & Closed Issues
-- Issue [#435](https://github.com/bounswe/bounswe2025group8/issues/435), [#436](https://github.com/bounswe/bounswe2025group8/issues/436), [#457](https://github.com/bounswe/bounswe2025group8/issues/457), [#458](https://github.com/bounswe/bounswe2025group8/issues/458), [#464](https://github.com/bounswe/bounswe2025group8/issues/464), [#467](https://github.com/bounswe/bounswe2025group8/issues/467)
+- Issue [#434](https://github.com/bounswe/bounswe2025group8/issues/434), [#435](https://github.com/bounswe/bounswe2025group8/issues/435), [#436](https://github.com/bounswe/bounswe2025group8/issues/436), [#457](https://github.com/bounswe/bounswe2025group8/issues/457), [#458](https://github.com/bounswe/bounswe2025group8/issues/458), [#464](https://github.com/bounswe/bounswe2025group8/issues/464), [#467](https://github.com/bounswe/bounswe2025group8/issues/467)
 
 ### Assigned Issues
 - Issue [#439](https://github.com/bounswe/bounswe2025group8/issues/439), [#440](https://github.com/bounswe/bounswe2025group8/issues/440), [#469](https://github.com/bounswe/bounswe2025group8/issues/469), [#470](https://github.com/bounswe/bounswe2025group8/issues/470), [#472](https://github.com/bounswe/bounswe2025group8/issues/472)
