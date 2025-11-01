@@ -11,7 +11,7 @@
 - Issue [#472](https://github.com/bounswe/bounswe2025group8/issues/472), [#474](https://github.com/bounswe/bounswe2025group8/issues/474)
 
 ### Efforts
-- Issue [#440: [MOBILE] Mark Post as Complete Feature](https://github.com/bounswe/bounswe2025group8/issues/440) - I implemented Mark as Complete feature, and tested it.
-- Issue [#474: [MOBILE][BUG] Multiple assignees bug](https://github.com/bounswe/bounswe2025group8/issues/474) - I fixed the bug, and tested it.
+- Issue [#440: [MOBILE] Mark Post as Complete Feature](https://github.com/bounswe/bounswe2025group8/issues/440), PR [#476](https://github.com/bounswe/bounswe2025group8/pull/476) - I implemented Mark as Complete feature, and tested it.
+- Issue [#474: [MOBILE][BUG] Multiple assignees bug](https://github.com/bounswe/bounswe2025group8/issues/474), PR [#476](https://github.com/bounswe/bounswe2025group8/pull/476) - I fixed the bug, and tested it.
 - Issue [#470: [MOBILE] Rate & Review Feature](https://github.com/bounswe/bounswe2025group8/issues/470) - ...
 
