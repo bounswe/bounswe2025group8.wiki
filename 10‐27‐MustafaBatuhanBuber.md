@@ -8,7 +8,7 @@
 - Issue [#439](https://github.com/bounswe/bounswe2025group8/issues/439), [#440](https://github.com/bounswe/bounswe2025group8/issues/440), [#469](https://github.com/bounswe/bounswe2025group8/issues/469), [#470](https://github.com/bounswe/bounswe2025group8/issues/470), [#472](https://github.com/bounswe/bounswe2025group8/issues/472)
 
 ### Created Issues
-- Issue [#472](https://github.com/bounswe/bounswe2025group8/issues/472)
+- Issue [#472](https://github.com/bounswe/bounswe2025group8/issues/472), [#474](https://github.com/bounswe/bounswe2025group8/issues/474)
 
 ### Efforts
 - Issue [#440: [MOBILE] Mark Post as Complete Feature](https://github.com/bounswe/bounswe2025group8/issues/440) - I implemented Mark as Complete feature, and tested it.
