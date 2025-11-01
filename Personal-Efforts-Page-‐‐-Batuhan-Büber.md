@@ -5,3 +5,4 @@
 - [Week 4 : 10-13](https://github.com/bounswe/bounswe2025group8/wiki/10%E2%80%9013%E2%80%90MustafaBatuhanBuber)
 - [Milestone 1 Personal Contribution](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
 - [Week 5 : 10-20](https://github.com/bounswe/bounswe2025group8/wiki/10%E2%80%9020%E2%80%90MustafaBatuhanBuber)
+- [Week 6 : 10-27](https://github.com/bounswe/bounswe2025group8/wiki/10%E2%80%9027%E2%80%90MustafaBatuhanBuber)
