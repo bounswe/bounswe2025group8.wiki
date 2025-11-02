@@ -12,6 +12,9 @@
 [309](https://github.com/bounswe/bounswe2025group8/issues/309), 
 [310](https://github.com/bounswe/bounswe2025group8/issues/310), 
 [311](https://github.com/bounswe/bounswe2025group8/issues/311), 
+[299](https://github.com/bounswe/bounswe2025group8/issues/299), 
+[439](https://github.com/bounswe/bounswe2025group8/issues/439), 
+[441](https://github.com/bounswe/bounswe2025group8/issues/292)
 
 - Contributed PRs: [454](https://github.com/bounswe/bounswe2025group8/pull/454),[455](https://github.com/bounswe/bounswe2025group8/pull/455)
    - **454**: Refactor backend status of the task.
