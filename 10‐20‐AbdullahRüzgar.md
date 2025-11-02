@@ -1,4 +1,4 @@
-Attended Thursday evening team meeting - [#427](https://github.com/bounswe/bounswe2025group8/issues/373)
+Attended Thursday evening team meeting - [#427](https://github.com/bounswe/bounswe2025group8/issues/427)
 
 Created issues - [#424](https://github.com/bounswe/bounswe2025group8/issues/424) [#449](https://github.com/bounswe/bounswe2025group8/issues/449) 
 
