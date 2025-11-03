@@ -10,6 +10,7 @@ Assigned issues [#440](https://github.com/bounswe/bounswe2025group8/issues/440) 
 
 Reviewed and closed issues 
 [#453](https://github.com/bounswe/bounswe2025group8/issues/453)
+[#470](https://github.com/bounswe/bounswe2025group8/issues/470)
 [#482](https://github.com/bounswe/bounswe2025group8/issues/482)
 [#485](https://github.com/bounswe/bounswe2025group8/issues/485)
 
