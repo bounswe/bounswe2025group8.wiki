@@ -34,6 +34,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 - [Lab2](https://github.com/bounswe/bounswe2025group8/wiki/Lab2)
 - [Lab3](https://github.com/bounswe/bounswe2025group8/wiki/Lab3)
 - [Lab4](https://github.com/bounswe/bounswe2025group8/wiki/Lab4)
+- [Lab5](https://github.com/bounswe/bounswe2025group8/wiki/Lab5)
 
 ## 🎬 Demo Documents
 - [Demo1](https://github.com/bounswe/bounswe2025group8/wiki/Demo-Structure)
