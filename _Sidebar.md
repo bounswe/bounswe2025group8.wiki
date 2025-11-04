@@ -142,6 +142,8 @@
 - [Lab1](https://github.com/bounswe/bounswe2025group8/wiki/Lab1)
 - [Lab2](https://github.com/bounswe/bounswe2025group8/wiki/Lab2)
 - [Lab3](https://github.com/bounswe/bounswe2025group8/wiki/Lab3)
+- [Lab4](https://github.com/bounswe/bounswe2025group8/wiki/Lab4)
+- [Lab5](https://github.com/bounswe/bounswe2025group8/wiki/Lab5)
 
 # 📚 Milestone Reviews
 - [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
