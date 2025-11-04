@@ -2,7 +2,7 @@
 - Issue [#](https://github.com/bounswe/bounswe2025group8/issues/)
 
 ### Reviewed & Closed Issues
-- Issue [#467](https://github.com/bounswe/bounswe2025group8/issues/467)
+- Issue [#486](https://github.com/bounswe/bounswe2025group8/issues/486)
 
 ### Assigned Issues
 - Issue [#496](https://github.com/bounswe/bounswe2025group8/issues/496)
