@@ -7,3 +7,4 @@
 - [Milestone 1 Personal Contribution](https://github.com/bounswe/bounswe2025group8/wiki/Uveys-Milestone-1-Personal-Contribution)
 - [Week 5](https://github.com/bounswe/bounswe2025group8/wiki/10%E2%80%9020%E2%80%90UveysAydemir)
 - [Week 6](https://github.com/bounswe/bounswe2025group8/wiki/10%E2%80%9027%E2%80%90UveysAydemir)
+- [Week 7](https://github.com/bounswe/bounswe2025group8/wiki/11%E2%80%9003%E2%80%90UveysAydemir)
