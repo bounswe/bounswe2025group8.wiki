@@ -1,3 +1,5 @@
+Attended Meetings: [Meeting 7](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-7)
+
 Assigned issues [490](https://github.com/bounswe/bounswe2025group8/issues/490) [491](https://github.com/bounswe/bounswe2025group8/issues/491) [513](https://github.com/bounswe/bounswe2025group8/issues/513) [500](https://github.com/bounswe/bounswe2025group8/issues/500) [509](https://github.com/bounswe/bounswe2025group8/issues/509) [517](https://github.com/bounswe/bounswe2025group8/issues/517) [540](https://github.com/bounswe/bounswe2025group8/issues/540)
 
 * 490: Prepared the section Implementation Plan for Lab 5: MVP Implementation & Planning. (Written Implementation Plan with Ahmet Eren)
