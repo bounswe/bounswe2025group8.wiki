@@ -17,7 +17,8 @@
    - **539**: Uveys - Personal Weekly Effort 7
 - Created Issues: [504](https://github.com/bounswe/bounswe2025group8/issues/504),[539](https://github.com/bounswe/bounswe2025group8/issues/539)
 - Reviewed Issues:
-[492](https://github.com/bounswe/bounswe2025group8/issues/492)
+[492](https://github.com/bounswe/bounswe2025group8/issues/492),
+[502](https://github.com/bounswe/bounswe2025group8/issues/502)
 - Contributed PRs: 
 [518](https://github.com/bounswe/bounswe2025group8/pull/518),
 [524](https://github.com/bounswe/bounswe2025group8/pull/524),
