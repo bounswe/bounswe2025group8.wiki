@@ -18,4 +18,4 @@
 
 - Reviewed PRs: [503](https://github.com/bounswe/bounswe2025group8/pull/503), [533](https://github.com/bounswe/bounswe2025group8/pull/533)
 
-- Assigned Issues: [502](https://github.com/bounswe/bounswe2025group8/issues/502)
+- Attended Meetings: [502](https://github.com/bounswe/bounswe2025group8/issues/502)
