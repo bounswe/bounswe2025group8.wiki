@@ -2,7 +2,7 @@
 - Issue [#502](https://github.com/bounswe/bounswe2025group8/issues/502)
 
 ### Pull Requests
-- PR [#494](https://github.com/bounswe/bounswe2025group8/pull/494), [#495](https://github.com/bounswe/bounswe2025group8/pull/494)
+- PR [#494](https://github.com/bounswe/bounswe2025group8/pull/494), [#495](https://github.com/bounswe/bounswe2025group8/pull/495)
 
 ### Reviewed & Closed Issues
 - Issue [#486](https://github.com/bounswe/bounswe2025group8/issues/486), [#543](https://github.com/bounswe/bounswe2025group8/issues/543)
