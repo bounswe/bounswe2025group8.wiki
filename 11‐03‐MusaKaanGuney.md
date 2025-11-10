@@ -30,7 +30,9 @@
 [544](https://github.com/bounswe/bounswe2025group8/issues/544),
 
 
-- Reviewed Issues: [489](https://github.com/bounswe/bounswe2025group8/issues/489), 
+- Reviewed Issues: 
+[298](https://github.com/bounswe/bounswe2025group8/issues/298), 
+[489](https://github.com/bounswe/bounswe2025group8/issues/489), 
 [473](https://github.com/bounswe/bounswe2025group8/issues/473), 
 [437](https://github.com/bounswe/bounswe2025group8/issues/437), 
 [504](https://github.com/bounswe/bounswe2025group8/issues/504), 
