@@ -34,10 +34,12 @@
 [473](https://github.com/bounswe/bounswe2025group8/issues/473), 
 [437](https://github.com/bounswe/bounswe2025group8/issues/437), 
 [504](https://github.com/bounswe/bounswe2025group8/issues/504), 
+[504](https://github.com/bounswe/bounswe2025group8/issues/514),
 [508](https://github.com/bounswe/bounswe2025group8/issues/508), 
 [471](https://github.com/bounswe/bounswe2025group8/issues/471), 
 [534](https://github.com/bounswe/bounswe2025group8/issues/534), 
 [541](https://github.com/bounswe/bounswe2025group8/issues/541), 
+
 
 
 - Contributed PRs:
