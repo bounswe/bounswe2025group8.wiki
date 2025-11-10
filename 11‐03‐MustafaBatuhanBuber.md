@@ -1,7 +1,7 @@
 ### Attended Meetings
 - Issue [#502](https://github.com/bounswe/bounswe2025group8/issues/502)
 
-### PRs
+### PRs
 - PR [#494](https://github.com/bounswe/bounswe2025group8/pull/494), [#495](https://github.com/bounswe/bounswe2025group8/pull/494)
 
 ### Reviewed & Closed Issues
