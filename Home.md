@@ -39,6 +39,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 - [Lab5](https://github.com/bounswe/bounswe2025group8/wiki/Lab5)
 - [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group8/wiki/Lab-5:-MVP-Implementation-&-Planning)
 - [Lab 6: Test Plan](https://github.com/bounswe/bounswe2025group8/wiki/Lab-6:-Test-Plan)
+- [Lab6](https://github.com/bounswe/bounswe2025group8/wiki/Lab6)
 
 ## 🎬 Demo Documents
 - [Demo1](https://github.com/bounswe/bounswe2025group8/wiki/Demo-Structure)
