@@ -1,6 +1,7 @@
-- Assigned Issues: [520](https://github.com/bounswe/bounswe2025group8/issues/520), [550](https://github.com/bounswe/bounswe2025group8/issues/550)
+- Assigned Issues: [520](https://github.com/bounswe/bounswe2025group8/issues/520), [550](https://github.com/bounswe/bounswe2025group8/issues/550), [490](https://github.com/bounswe/bounswe2025group8/issues/490)
    - **520**: Implement task photo feature
    - **550**: Prepare personal weekly report 7
+   - **490**: Prepare lab5
 
 - Created Issues: [550](https://github.com/bounswe/bounswe2025group8/issues/550)
 
