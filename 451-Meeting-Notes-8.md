@@ -47,7 +47,8 @@
 ## Action Items
 | # | Task | Assignee(s) | Due Date |
 |---|------|--------------|----------|
-| 1 | Profile Photo feature | Erdem Koçak & Mobile Team | 16/11/2025 23:59 |
+| 1 | Profile Photo feature for mobile | Erdem Koçak & Mobile Team | 16/11/2025 23:59 |
+| 1 | Profile Photo feature for web | Yusuf Kaan Akçay & Frontend Team | 16/11/2025 23:59 |
 | 2 | Resolve Merge Conflicts | Backend Team | 15/11/2025 15:00 |
 
 
