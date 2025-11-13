@@ -147,6 +147,7 @@
 - [Lab5](https://github.com/bounswe/bounswe2025group8/wiki/Lab5)
 - [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group8/wiki/Lab-5:-MVP-Implementation-&-Planning)
 - [Lab 6: Test Plan](https://github.com/bounswe/bounswe2025group8/wiki/Lab-6:-Test-Plan)
+- [Lab6](https://github.com/bounswe/bounswe2025group8/wiki/Lab6)
 
 # 📚 Milestone Reviews
 - [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
