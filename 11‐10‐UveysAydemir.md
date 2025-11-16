@@ -1,12 +1,12 @@
 - Assigned Issues: 
-[586](https://github.com/bounswe/bounswe2025group8/issues/586)
+[586](https://github.com/bounswe/bounswe2025group8/issues/586),
 [587](https://github.com/bounswe/bounswe2025group8/issues/587),
 [588](https://github.com/bounswe/bounswe2025group8/issues/588)
    - **586**: [FRONTEND] Scenario 1,2 E2E Test
    - **587**: [FRONTEND] Apply accessibility requirements
    - **588**: Uveys - Personal Weekly Effort 8
 - Created Issues: 
-[586](https://github.com/bounswe/bounswe2025group8/issues/586)
+[586](https://github.com/bounswe/bounswe2025group8/issues/586),
 [587](https://github.com/bounswe/bounswe2025group8/issues/587),
 [588](https://github.com/bounswe/bounswe2025group8/issues/588)
    - **586**: [FRONTEND] Scenario 1,2 E2E Test
