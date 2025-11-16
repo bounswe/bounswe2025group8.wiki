@@ -8,7 +8,7 @@
 
 - Created Issues: [583](https://github.com/bounswe/bounswe2025group8/issues/583)
 
-- Reviewed Issues: [559](https://github.com/bounswe/bounswe2025group8/issues/559),[445](https://github.com/bounswe/bounswe2025group8/issues/445),[268](https://github.com/bounswe/bounswe2025group8/issues/268),[263](https://github.com/bounswe/bounswe2025group8/issues/263),
+- Reviewed Issues: [559](https://github.com/bounswe/bounswe2025group8/issues/559),[445](https://github.com/bounswe/bounswe2025group8/issues/445),[268](https://github.com/bounswe/bounswe2025group8/issues/268),[263](https://github.com/bounswe/bounswe2025group8/issues/263)
 
 - Contributed PRs: [579](https://github.com/bounswe/bounswe2025group8/pull/579), [580](https://github.com/bounswe/bounswe2025group8/pull/580)
    - **579**: Add profile photo upload functionality mobile
