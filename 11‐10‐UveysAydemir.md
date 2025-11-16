@@ -14,7 +14,7 @@
    - **588**: Uveys - Personal Weekly Effort 8
 - Contributed PRs: 
 [560](https://github.com/bounswe/bounswe2025group8/pull/560),
-[578](https://github.com/bounswe/bounswe2025group8/pull/578),
+[578](https://github.com/bounswe/bounswe2025group8/pull/578)
    - **560**: feat: create example selenium test for login
    - **578**: feat:a11y for pages and components
 - Attended Meetings: [Meeting 8](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-8)
