@@ -14,6 +14,7 @@
 
 - [Week 7](https://github.com/bounswe/bounswe2025group8/wiki/11%E2%80%9003%E2%80%90MusaKaanGuney)
 
+- [Week 8](https://github.com/bounswe/bounswe2025group8/wiki/11%E2%80%9010%E2%80%90MusaKaanGuney)
 
 
 
