@@ -45,6 +45,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 
 ## 🎬 Demo Documents
 - [Demo1](https://github.com/bounswe/bounswe2025group8/wiki/Demo-Structure)
+- [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group8/wiki/Lab-7:-Milestone-2-Demo-Preparation)
 
 ## 📚 Milestone Reviews
 - [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
