@@ -2,16 +2,17 @@
 - Issue [#](https://github.com/bounswe/bounswe2025group8/issues/)
 
 ### Pull Requests
-- PR [#557](https://github.com/bounswe/bounswe2025group8/pull/557)
+- PR [#604](https://github.com/bounswe/bounswe2025group8/pull/604)
 
 ### Reviewed & Closed Issues
-- Issue [#537](https://github.com/bounswe/bounswe2025group8/issues/537)
+- Issue [#537](https://github.com/bounswe/bounswe2025group8/issues/537) old
 
 ### Assigned Issues
-- Issue #558](https://github.com/bounswe/bounswe2025group8/issues/558)
+- Issue [#601](https://github.com/bounswe/bounswe2025group8/issues/601), [#604](https://github.com/bounswe/bounswe2025group8/issues/604)
 
 ### Created Issues
-- Issue [#558](https://github.com/bounswe/bounswe2025group8/issues/558)
+- Issue [#604](https://github.com/bounswe/bounswe2025group8/issues/604)
 
 ### Efforts
-- Issue [#500: [MOBILE] Location-Based Filtering Feature](https://github.com/bounswe/bounswe2025group8/issues/500), PR [#557: batuhan/mobile/Implement location-based filtering](https://github.com/bounswe/bounswe2025group8/pull/557) - I implemented
+- Issue [#601: [MOBILE] Implement Accessibility Features for Blind People](https://github.com/bounswe/bounswe2025group8/issues/601) - Meeting with Üveys to discuss how to implement those features.
+- Issue [#604: [MOBILE] Fix Mark as Complete even if the volunteer number are not enough](https://github.com/bounswe/bounswe2025group8/issues/604), PR [#606: batuhan/mobile/Fix the Mark as Complete bug](https://github.com/bounswe/bounswe2025group8/pull/606) - The condition for `canMarkComplete` was tied to task status instead of the assigned volunteer count. I changed it to check if at least one volunteer is assigned.
