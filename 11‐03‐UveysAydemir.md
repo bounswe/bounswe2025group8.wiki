@@ -21,7 +21,7 @@
 [502](https://github.com/bounswe/bounswe2025group8/issues/502)
 - Contributed PRs: 
 [518](https://github.com/bounswe/bounswe2025group8/pull/518),
-[524](https://github.com/bounswe/bounswe2025group8/pull/524),
+[524](https://github.com/bounswe/bounswe2025group8/pull/524)
    - **518**: fix:empty location on create request
    - **524**: feat: add high contrast and dark mode to whole project
 - Attended Meetings: [Meeting 7](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-7)
