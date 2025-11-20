@@ -12,11 +12,11 @@
    - **608**: [FRONTEND] Fix Request Card in Different Theme
    - **609**: [FRONTEND] Make RequestCard Showing Image of the Task
    - **620**: Meeting-9 Agenda
-   - **623**: Uveys - Personal Weekly Effort 8
+   - **623**: Uveys - Personal Weekly Effort 9
 
 - Created Issues: 
 [623](https://github.com/bounswe/bounswe2025group8/issues/623)
-   - **623**: Uveys - Personal Weekly Effort 8
+   - **623**: Uveys - Personal Weekly Effort 9
 
 - Reviewed Issues: 
 [600](https://github.com/bounswe/bounswe2025group8/issues/600),
