@@ -7,7 +7,7 @@
 - [10-27‐ErayYüklü](https://github.com/bounswe/bounswe2025group8/wiki/10%E2%80%9027%E2%80%90ErayYüklü)
 - [11-03‐ErayYüklü](https://github.com/bounswe/bounswe2025group8/wiki/11%E2%80%9003%E2%80%90ErayYüklü)
 - [11-10‐ErayYüklü](https://github.com/bounswe/bounswe2025group8/wiki/11%E2%80%9010%E2%80%90ErayYüklü)
-
+- [11-17‐ErayYüklü](https://github.com/bounswe/bounswe2025group8/wiki/11%E2%80%9017%E2%80%90ErayYüklü)
 
 
 
