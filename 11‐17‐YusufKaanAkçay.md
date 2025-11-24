@@ -10,7 +10,8 @@
 [554](https://github.com/bounswe/bounswe2025group8/issues/554),
 
 
-
+- **Contributed PRs:**  [569](https://github.com/bounswe/bounswe2025group8/pull/569) 
+   - **569**: [FRONTEND] Profile Picture Feature 
 
 
 - Reviewed PRs: 
