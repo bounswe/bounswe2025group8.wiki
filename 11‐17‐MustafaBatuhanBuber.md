@@ -1,11 +1,8 @@
 ### Attended Meetings
-- Issue [#](https://github.com/bounswe/bounswe2025group8/issues/)
+- Issue [#641](https://github.com/bounswe/bounswe2025group8/issues/641)
 
 ### Pull Requests
 - PR [#604](https://github.com/bounswe/bounswe2025group8/pull/604)
-
-### Reviewed & Closed Issues
-- Issue [#537](https://github.com/bounswe/bounswe2025group8/issues/537) old
 
 ### Assigned Issues
 - Issue [#601](https://github.com/bounswe/bounswe2025group8/issues/601), [#604](https://github.com/bounswe/bounswe2025group8/issues/604)
