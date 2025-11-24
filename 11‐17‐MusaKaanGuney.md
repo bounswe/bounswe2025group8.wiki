@@ -1,6 +1,6 @@
 - Assigned Issues: 
-[576](https://github.com/bounswe/bounswe2025group8/issues/598),
-[577](https://github.com/bounswe/bounswe2025group8/issues/598),
+[576](https://github.com/bounswe/bounswe2025group8/issues/576),
+[577](https://github.com/bounswe/bounswe2025group8/issues/577),
 [598](https://github.com/bounswe/bounswe2025group8/issues/598),
 [599](https://github.com/bounswe/bounswe2025group8/issues/599),
 [600](https://github.com/bounswe/bounswe2025group8/issues/600),
