@@ -138,7 +138,7 @@
 
 ### **Üveys** as Ray Charles Jr. (Volunteer)
 
-* “[Login] I’m **Ray**, a retired pianist. Since I am visually impaired, I’m navigating the site using the built-in **Screen Reader** support.”
+* “[Login] I’m **Ray**, a retired pianist. Since I am visually impaired, I’m navigating the app using the built-in **Screen Reader** support.”
 * “[Feed navigation] The screen reader announces the available tasks. I hear *‘Beginner Piano Workshop’*.”
 * “[Action] That matches my skills perfectly. I listen to the details and execute the **Volunteer** command.”
 * “Application sent. Now, I wait for the requester.”
