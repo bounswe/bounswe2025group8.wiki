@@ -8,6 +8,6 @@ Assigned issues [#558](https://github.com/bounswe/bounswe2025group8/issues/558)
 
 Contributed PR's  [#557](https://github.com/bounswe/bounswe2025group8/pull/557) 
 
-* Implement location-based filtering [#536](https://github.com/bounswe/bounswe2025group8/pull/536) - Review and merge
+* Implement location-based filtering [#557](https://github.com/bounswe/bounswe2025group8/pull/557) - Review and merge
 
 Reviewed and closed issues [#558](https://github.com/bounswe/bounswe2025group8/issues/558) 
