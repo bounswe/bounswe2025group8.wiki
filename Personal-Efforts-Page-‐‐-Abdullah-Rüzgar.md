@@ -8,3 +8,6 @@
 - [Week 5](https://github.com/bounswe/bounswe2025group8/wiki/10%E2%80%9020%E2%80%90AbdullahR%C3%BCzgar)
 - [Week 6](https://github.com/bounswe/bounswe2025group8/wiki/10%E2%80%9027%E2%80%90AbdullahR%C3%BCzgar)
 - [Week 7](https://github.com/bounswe/bounswe2025group8/wiki/11%E2%80%9003%E2%80%90AbdullahR%C3%BCzgar)
+- [Week 8](https://github.com/bounswe/bounswe2025group8/wiki/11%E2%80%9010%E2%80%90AbdullahR%C3%BCzgar)
+- [Week 9](https://github.com/bounswe/bounswe2025group8/wiki/11%E2%80%9017%E2%80%90AbdullahR%C3%BCzgar)
+- [Week 10](https://github.com/bounswe/bounswe2025group8/wiki/11%E2%80%9024%E2%80%90AbdullahR%C3%BCzgar)
