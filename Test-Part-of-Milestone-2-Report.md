@@ -18,7 +18,7 @@ The backend team expanded the existing test infrastructure across multiple layer
 
 **Issue Reference:** [#553 - Increase Backend Test Coverage](https://github.com/bounswe/bounswe2025group8/issues/553)
 
-**Final Test Count:** 145 passing tests  
+**Final Test Count:** 148 passing tests  
 **Execution Time:** 7.697 seconds  
 **Test Success Rate:** 100%
 
