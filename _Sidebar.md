@@ -154,6 +154,7 @@
 
 # 📚 Milestone Reviews
 - [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
+- [Customer Milestone 2 Report](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025)
 
 # 🧭 Milestone Notes
 - [Milestone 1](https://github.com/bounswe/bounswe2025group8/wiki/Milestone-1-Notes)
