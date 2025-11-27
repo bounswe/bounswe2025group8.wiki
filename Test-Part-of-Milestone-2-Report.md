@@ -147,7 +147,7 @@ The mobile team established a dual-layer testing strategy using Detox for E2E te
 | Backend | 26 | 148 | +569% | Unit, Integration, API |
 | Frontend | 0 | 35+ | New | E2E (Selenium) |
 | Mobile | 0 | 19 | New | E2E (Detox) + Unit (Jest) |
-| **Total** | **26** | **202+** | **+604%** | Multi-layered |
+| **Total** | **26** | **202+** | **+777%** | Multi-layered |
 
 ### 4.2 Key Achievements
 
