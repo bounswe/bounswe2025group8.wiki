@@ -67,7 +67,7 @@ The frontend team established E2E testing infrastructure from scratch using Sele
 
 ### 2.2 Test Scenarios
 
-#### Scenario 1: User Registration ([#562](https://github.com/bounswe/bounswe2025group8/issues/562))
+#### Scenario 1: User Registration ([#586](https://github.com/bounswe/bounswe2025group8/issues/586))
 **Test File:** `test_create_register_page.py` | **Count:** 6 tests  
 Coverage: Page loading, successful registration, duplicate email handling, password validation, terms acceptance
 
@@ -83,11 +83,11 @@ Coverage: Multi-step form (general info, location, deadline, photo upload)
 **Test File:** `test_volunteer_request.py` | **Count:** 5+ tests  
 Coverage: Request browsing, volunteer application, status changes, withdrawal
 
-#### Scenario 5: Guest Browsing ([#562](https://github.com/bounswe/bounswe2025group8/issues/562))
+#### Scenario 5: Guest Browsing ([#565](https://github.com/bounswe/bounswe2025group8/issues/565))
 **Test File:** `test_guest_browsing.py` | **Count:** 12 tests  
 Coverage: Navigation, sidebar functionality, search, category filtering, access restrictions
 
-#### Scenario 6: Filter by Category ([#565](https://github.com/bounswe/bounswe2025group8/issues/565))
+#### Scenario 6: Filter by Category ([#562](https://github.com/bounswe/bounswe2025group8/issues/562))
 **Count:** 3+ tests  
 Coverage: Category filtering, multiple selections, filter reset
 
