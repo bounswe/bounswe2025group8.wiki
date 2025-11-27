@@ -22,7 +22,7 @@ Overall, the feedback stresses clearer scenario design, improved administrative 
 
 After the feedback we have received in the demo of [Milestone 1](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025), we have updated our roadmap and the necessary deliverables for a proper MVP. We kept our plans flexible and open to continuous feedback. In addition to [the deliverables of Milestone 1](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025#list-and-status-of-all-project-deliverables), we implemented some crucial features such as **Rate & Review** and **Accessibility for the Visually Impaired** (For our milestone plans, visit: [Milestone 1.5 - DaVinci](https://github.com/bounswe/bounswe2025group8/milestone/7) and [Milestone 2 – MVP Delivery](https://github.com/bounswe/bounswe2025group8/milestone/3)). These features demonstrated the key concepts of the project since a community cannot be constructed without a feedback mechanism and accessibility for disadventageous people.
 
-Moreover, we put a lot of effort to documenting what we do to make inter-team (Frontend, Mobile, and Backend) communication easier rather than just non-functional documentations, which can be seen in #603. Also, we kept taking detailed notes in [the labs](https://github.com/bounswe/bounswe2025group8/wiki#-lab-reports) and our [internal meetings](https://github.com/bounswe/bounswe2025group8/wiki#-meeting-notes) as we previously did.
+Moreover, we put a lot of effort to documenting what we do to make inter-team (Frontend, Mobile, and Backend) communication easier rather than just non-functional documentations, which can be seen in [#603](https://github.com/bounswe/bounswe2025group8/issues/603) . Also, we kept taking detailed notes in [the labs](https://github.com/bounswe/bounswe2025group8/wiki#-lab-reports) and our [internal meetings](https://github.com/bounswe/bounswe2025group8/wiki#-meeting-notes) as we previously did.
 
 However, there were also some mistakes, which is a great opportunity to learn more. First of all, our scenario was not a good one to show what we want to express. It had some flow issues and the mock data was not realistic enough. Even though, the features that are needed to create a community is present, our platform lacks emotions and the soul of a community supporter application. To overcome these issues, we are planning to focus on features like **badge**, **comments**, and **creating a community guideline** (To see all of the features we are planning to implement, please have a look at the [milestones](https://github.com/bounswe/bounswe2025group8/milestones)) so that we can create an environment where people respect and help each other with the least amount of admin touch.
 
@@ -238,7 +238,7 @@ As feature complexity increased, iteration planning required more precise effort
 
 Splitting the initially given milestones into smaller ones is our main approach in planning so that we can track our process closer. This process proved its success in both the first and the second milestones. To follow these plans we make use of [issues](https://github.com/bounswe/bounswe2025group8/issues), [GitHub Projectss](https://github.com/orgs/bounswe/projects/117), and our [team meetings](https://github.com/bounswe/bounswe2025group8/wiki#-meeting-notes) in addition to the lab sessions.
 
-We have increased the amount of face-to-face intra-team meetings for getting feedback from each other faster to keep pace with our intense feature implementations. Also, there were implementation differences between Frontend and Mobile, and these have been resolved by each team taking on additional responsibilities. Additionally, to be more specific with the needs in the Backend, the other teams documented the needs, as can be seen in #603. In return, the Backend team prepared multiple reports: #624, [admin report](https://github.com/bounswe/bounswe2025group8/wiki/Admin-User-API-Documentation), etc. Thus, we were able to communicate more precise than before.
+We have increased the amount of face-to-face intra-team meetings for getting feedback from each other faster to keep pace with our intense feature implementations. Also, there were implementation differences between Frontend and Mobile, and these have been resolved by each team taking on additional responsibilities. Additionally, to be more specific with the needs in the Backend, the other teams documented the needs, as can be seen in [#603](https://github.com/bounswe/bounswe2025group8/issues/603). In return, the Backend team prepared multiple reports: [#624](https://github.com/bounswe/bounswe2025group8/issues/624), [admin report](https://github.com/bounswe/bounswe2025group8/wiki/Admin-User-API-Documentation), etc. Thus, we were able to communicate more precise than before.
 
 ### Future Plans
 
@@ -743,26 +743,26 @@ These included mismatched API routes, outdated field names, and broken imports c
   - Teaching team members accessibility
 
 - **Code-related Significant Issues:**  
-   - #401
-   - #405
-   - #492
-   - #499
-   - #504
-   - #508
-   - #586
-   - #587
-   - #600
-   - #608
+   - [#401](https://github.com/bounswe/bounswe2025group8/issues/401)
+   - [#405](https://github.com/bounswe/bounswe2025group8/issues/405)
+   - [#492](https://github.com/bounswe/bounswe2025group8/issues/492)
+   - [#499](https://github.com/bounswe/bounswe2025group8/issues/499)
+   - [#504](https://github.com/bounswe/bounswe2025group8/issues/504)
+   - [#508](https://github.com/bounswe/bounswe2025group8/issues/508)
+   - [#586](https://github.com/bounswe/bounswe2025group8/issues/586)
+   - [#587](https://github.com/bounswe/bounswe2025group8/issues/587)
+   - [#600](https://github.com/bounswe/bounswe2025group8/issues/600)
+   - [#608](https://github.com/bounswe/bounswe2025group8/issues/608)
    
 - **Non-code-related Significant Issues:**  
-  - #490 Prepare Acceptance Test Plan part of the MVP report in Lab5
-  - #551 Prepare a Documentation for Tests
-  - #601 Give briefing about accessibility in mobile development
-  - #620: Meeting-9 Agenda
+  - [#490](https://github.com/bounswe/bounswe2025group8/issues/490) Prepare Acceptance Test Plan part of the MVP report in Lab5
+  - [#551](https://github.com/bounswe/bounswe2025group8/issues/551) Prepare a Documentation for Tests
+  - [#601](https://github.com/bounswe/bounswe2025group8/issues/601) Give briefing about accessibility in mobile development
+  - [#620](https://github.com/bounswe/bounswe2025group8/issues/620): Meeting-9 Agenda
   - Role In [MVP Demo](https://github.com/bounswe/bounswe2025group8/wiki/Lab-7:-Milestone-2-Demo-Preparation)
-  - 
+  
 - **Pull Requests Created, Merged, and Reviewed:**  
-  - **Created/Contributed:**  #402, #406, #518, #524, #560, #578, #612, #617, #621, #622
+  - **Created/Contributed:**  [#402](https://github.com/bounswe/bounswe2025group8/pull/402), [#406](https://github.com/bounswe/bounswe2025group8/pull/406), [#518](https://github.com/bounswe/bounswe2025group8/pull/518), [#524](https://github.com/bounswe/bounswe2025group8/pull/524), [#560](https://github.com/bounswe/bounswe2025group8/pull/560), [#578](https://github.com/bounswe/bounswe2025group8/pull/578), [#612](https://github.com/bounswe/bounswe2025group8/pull/612), [#617](https://github.com/bounswe/bounswe2025group8/pull/617), [#621](https://github.com/bounswe/bounswe2025group8/pull/621), [#622](https://github.com/bounswe/bounswe2025group8/pull/622)
   - **Conflicts & Resolutions:** No major conflicts occurred
 
 ### Alperen GARİP
@@ -781,14 +781,10 @@ These included mismatched API routes, outdated field names, and broken imports c
    - [#500](https://github.com/bounswe/bounswe2025group8/issues/500) – Location-Based Filtering Feature
    - [#551](https://github.com/bounswe/bounswe2025group8/issues/551) – Implement Tests in Mobile
 
-
-
 - **Non-code-related Significant Issues:**  
   - [#502](https://github.com/bounswe/bounswe2025group8/issues/502) – Meeting 7 Notes Taken.
   - [#551](https://github.com/bounswe/bounswe2025group8/issues/551) – Help to prepare the test documentation for backend.
   - [#598](https://github.com/bounswe/bounswe2025group8/issues/598) – Status of software requirements compliance is prepared. 
-
-
 
 - **Pull Requests Created/ Contributed** 
   - [#557](https://github.com/bounswe/bounswe2025group8/pull/557) - Location-Based Filtering
@@ -797,10 +793,8 @@ These included mismatched API routes, outdated field names, and broken imports c
   - [#648](https://github.com/bounswe/bounswe2025group8/pull/648) – Add mobile test setup
   - [#649](https://github.com/bounswe/bounswe2025group8/pull/649) – Scenario tests are added to mobile
   - [#663](https://github.com/bounswe/bounswe2025group8/pull/663) – Rate & Review Feature 
-
-
   
-- **Merged/Reviewed:** [#557](https://github.com/bounswe/bounswe2025group8/pull/557),[#626](https://github.com/bounswe/bounswe2025group8/pull/626),[#635](https://github.com/bounswe/bounswe2025group8/pull/635),[#648](https://github.com/bounswe/bounswe2025group8/pull/648),[#649](https://github.com/bounswe/bounswe2025group8/pull/649),[#663](https://github.com/bounswe/bounswe2025group8/pull/663)
+- **Merged/Reviewed:** [#557](https://github.com/bounswe/bounswe2025group8/pull/557), [#626](https://github.com/bounswe/bounswe2025group8/pull/626), [#635](https://github.com/bounswe/bounswe2025group8/pull/635), [#648](https://github.com/bounswe/bounswe2025group8/pull/648), [#649](https://github.com/bounswe/bounswe2025group8/pull/649), [#663](https://github.com/bounswe/bounswe2025group8/pull/663)
 
 - **Conflicts & Resolutions:** Several minor conflicts resolved in PR merges to 'mobile/development' branch but no major conflict happened and resolved.
 
@@ -826,22 +820,19 @@ These included mismatched API routes, outdated field names, and broken imports c
   - **E2E Testing:** Developed Selenium test suites for filtering posts by category, and other critical user workflows.  
   - **Documentation:** Maintained detailed weekly reports and updated milestone documentation.  
 
-
-
 - **Code-related Significant Issues:**  
-  - #471  – Rate & Review frontend and backend implementation  
-  - #576  – Fix a Bug Related to Rate&Review in backend
-  - #562  – E2E tests for Scenario 6 
+  - [#471](https://github.com/bounswe/bounswe2025group8/issues/471)  – Rate & Review frontend and backend implementation  
+  - [#576](https://github.com/bounswe/bounswe2025group8/issues/576)  – Fix a Bug Related to Rate&Review in backend
+  - [#562](https://github.com/bounswe/bounswe2025group8/issues/562)  – E2E tests for Scenario 6 
 
 - **Non-code-related Significant Issues:**  
-  - #490 – Prepare Goals/Objectives for MVP part of the MVP report in Lab5
-  - #603 – Documented necessary backend endpoints  
-  - #674 - "The requirements addressed in this milestone" part of the Milestone Review
-
+  - [#490](https://github.com/bounswe/bounswe2025group8/issues/490) – Prepare Goals/Objectives for MVP part of the MVP report in Lab5
+  - [#603](https://github.com/bounswe/bounswe2025group8/issues/603) – Documented necessary backend endpoints  
+  - [#674](https://github.com/bounswe/bounswe2025group8/issues/674) - "The requirements addressed in this milestone" part of the Milestone Review
 
 - **Pull Requests Created, Merged, and Reviewed:**  
-  - Created/ Contributed:  #454, #455, #527, #529, #531, #533, #535, #590, #610, #612, #615, #616, #617, #618, #619, #632, #634 
-  - Reviewed/Merged: #503, #524, #525, #528, #546, #570, #581, #582, #621, #628, #629, #633 
+  - Created/ Contributed:  [#454](https://github.com/bounswe/bounswe2025group8/pull/454), [#455](https://github.com/bounswe/bounswe2025group8/pull/455), [#527](https://github.com/bounswe/bounswe2025group8/pull/527), [#529](https://github.com/bounswe/bounswe2025group8/pull/529), [#531](https://github.com/bounswe/bounswe2025group8/pull/531), [#533](https://github.com/bounswe/bounswe2025group8/pull/533), [#535](https://github.com/bounswe/bounswe2025group8/pull/535), [#590](https://github.com/bounswe/bounswe2025group8/pull/590), [#610](https://github.com/bounswe/bounswe2025group8/pull/610), [#612](https://github.com/bounswe/bounswe2025group8/pull/612), [#615](https://github.com/bounswe/bounswe2025group8/pull/615), [#616](https://github.com/bounswe/bounswe2025group8/pull/616), [#617](https://github.com/bounswe/bounswe2025group8/pull/617), [#618](https://github.com/bounswe/bounswe2025group8/pull/618), [#619](https://github.com/bounswe/bounswe2025group8/pull/619), [#632](https://github.com/bounswe/bounswe2025group8/pull/632), [#634](https://github.com/bounswe/bounswe2025group8/pull/634) 
+  - Reviewed/Merged: [#503](https://github.com/bounswe/bounswe2025group8/pull/503), [#524](https://github.com/bounswe/bounswe2025group8/pull/524), [#525](https://github.com/bounswe/bounswe2025group8/pull/525), [#528](https://github.com/bounswe/bounswe2025group8/pull/528), [#546](https://github.com/bounswe/bounswe2025group8/pull/546), [#570](https://github.com/bounswe/bounswe2025group8/pull/570), [#581](https://github.com/bounswe/bounswe2025group8/pull/581), [#582](https://github.com/bounswe/bounswe2025group8/pull/582), [#621](https://github.com/bounswe/bounswe2025group8/pull/621), [#628](https://github.com/bounswe/bounswe2025group8/pull/628), [#629](https://github.com/bounswe/bounswe2025group8/pull/629), [#633](https://github.com/bounswe/bounswe2025group8/pull/633) 
   - **Conflicts & Resolutions:** Minor merge conflicts resolved during PR integration; no major conflicts.  
 
 - **Additional Information:**  
@@ -858,18 +849,18 @@ These included mismatched API routes, outdated field names, and broken imports c
   - Implement several features in mobile
 
 - **Code-related Significant Issues:**  
-  - #520 – Task Request Images
-  - #568 – Profile Photo Feature both backend and mobile
-  - #555 – Backend Testing
+  - [#520](https://github.com/bounswe/bounswe2025group8/issues/520) – Task Request Images
+  - [#568](https://github.com/bounswe/bounswe2025group8/issues/568) – Profile Photo Feature both backend and mobile
+  - [#555](https://github.com/bounswe/bounswe2025group8/issues/555) – Backend Testing
 
 - **Non-code-related Significant Issues:**  
-  - #490 – Prepare Acceptance Test Plan for MVP part of the MVP report in Lab5
-  - #551 – Prepare a Documentation for Tests
+  - [#490](https://github.com/bounswe/bounswe2025group8/issues/490) – Prepare Acceptance Test Plan for MVP part of the MVP report in Lab5
+  - [#551](https://github.com/bounswe/bounswe2025group8/issues/551) – Prepare a Documentation for Tests
 
 - **Pull Requests Created, Merged, and Reviewed:**  
-  - **Created/Contributed:**  #526, #579, #580, #627, #658, #659, #660, #664
+  - **Created/Contributed:**  [#526](https://github.com/bounswe/bounswe2025group8/pull/526), [#579](https://github.com/bounswe/bounswe2025group8/pull/579), [#580](https://github.com/bounswe/bounswe2025group8/pull/580), [#627](https://github.com/bounswe/bounswe2025group8/pull/627), [#658](https://github.com/bounswe/bounswe2025group8/pull/658), [#659](https://github.com/bounswe/bounswe2025group8/pull/659), [#660](https://github.com/bounswe/bounswe2025group8/pull/660), [#664](https://github.com/bounswe/bounswe2025group8/pull/664)
 
-  - **Merged/Reviewed:** #523, #529, #624, #663
+  - **Merged/Reviewed:** [#523](https://github.com/bounswe/bounswe2025group8/pull/523), [#529](https://github.com/bounswe/bounswe2025group8/pull/529), [#624](https://github.com/bounswe/bounswe2025group8/pull/624), [#663](https://github.com/bounswe/bounswe2025group8/pull/663)
 
   - **Conflicts & Resolutions:** No major conflicts occurred; minor ones handled during merges into `backend/development` and `mobile/development`.
 
@@ -900,7 +891,7 @@ Between Customer Milestone 1 and Customer Milestone 2, I contributed extensively
 
 **Non-code-related (Top 3)**
 
-1. **Prepare Milestone Review [#674](https://github.com/bounswe/bounswe2025group8/issues/679)**  
+1. **Prepare Milestone Review [#674](https://github.com/bounswe/bounswe2025group8/issues/674)**  
    Contributed to the evaluation of tools and processes used by the team. Assessed effectiveness of tools, workflows, and development practices for Milestone 2 reporting.
 
 2. **Prepare the "Lab 7: Milestone 2 Demo Preparation" Report [#598](https://github.com/bounswe/bounswe2025group8/issues/598)**  
@@ -908,7 +899,6 @@ Between Customer Milestone 1 and Customer Milestone 2, I contributed extensively
 
 3. **Abdullah Rüzgar – Milestone 2 Individual Contribution [#679](https://github.com/bounswe/bounswe2025group8/issues/679)**  
    Documented personal contributions between Customer Milestone 1 and Milestone 2 following the required format, providing traceable references to issues, pull requests, and completed tasks.
-
 
 #### Pull Requests That I Have Created, Merged, or Reviewed
 
@@ -935,7 +925,7 @@ Between Customer Milestone 1 and Customer Milestone 2, I contributed extensively
 No significant merge conflicts or integration issues were encountered during this milestone period. All pull requests were merged smoothly, and any minor inconsistencies were resolved through routine code reviews without requiring special intervention.
 
 #### Additional Information
-- Regularly attended Thursday evening team meetings (Issues: **#427, #467, #520, #566, #620, #676**).  
+- Regularly attended Thursday evening team meetings (Issues: **[#427](https://github.com/bounswe/bounswe2025group8/issues/427), [#467](https://github.com/bounswe/bounswe2025group8/issues/467), [#520](https://github.com/bounswe/bounswe2025group8/issues/520), [#566](https://github.com/bounswe/bounswe2025group8/issues/566), [#620](https://github.com/bounswe/bounswe2025group8/issues/620), [#676](https://github.com/bounswe/bounswe2025group8/issues/676)**).  
 - Created multiple weekly effort reports documenting ongoing tasks and progress.  
 - Actively supported team members during debugging, testing, and integration phases.  
 - Contributed to maintaining consistent project organization via GitHub Projects.
@@ -954,19 +944,19 @@ No significant merge conflicts or integration issues were encountered during thi
   - Debugging both Frontend and, sometimes, Backend
 
 - **Code-related Significant Issues:**  
-  - #499 – Location-Based Filtering
-  - #516 – Admin: Remove Task
-  - #564 – E2E test for [Scenario 3](https://github.com/bounswe/bounswe2025group8/wiki/Lab-5:-MVP-Implementation-&-Planning#scenario-3--create-a-request)
+  - [#499](https://github.com/bounswe/bounswe2025group8/issues/499) – Location-Based Filtering
+  - [#516](https://github.com/bounswe/bounswe2025group8/issues/516) – Admin: Remove Task
+  - [#564](https://github.com/bounswe/bounswe2025group8/issues/564) – E2E test for [Scenario 3](https://github.com/bounswe/bounswe2025group8/wiki/Lab-5:-MVP-Implementation-&-Planning#scenario-3--create-a-request)
 
 - **Non-code-related Significant Issues:**  
-  - #437 – Update milestone deliverables
-  - #490 – Prepare Goals/Objectives for MVP part of the MVP report in Lab5
-  - #551 – Prepare a Documentation for Tests
+  - [#437](https://github.com/bounswe/bounswe2025group8/issues/437) – Update milestone deliverables
+  - [#490](https://github.com/bounswe/bounswe2025group8/issues/490) – Prepare Goals/Objectives for MVP part of the MVP report in Lab5
+  - [#551](https://github.com/bounswe/bounswe2025group8/issues/551) – Prepare a Documentation for Tests
 
 - **Pull Requests Created, Merged, and Reviewed:**  
-  - **Created/Contributed:**  #407, #455, #529, #546, #581, #661, #662, #669
+  - **Created/Contributed:**  [#407](https://github.com/bounswe/bounswe2025group8/pull/407), [#455](https://github.com/bounswe/bounswe2025group8/pull/455), [#529](https://github.com/bounswe/bounswe2025group8/pull/529), [#546](https://github.com/bounswe/bounswe2025group8/pull/546), [#581](https://github.com/bounswe/bounswe2025group8/pull/581), [#661](https://github.com/bounswe/bounswe2025group8/pull/661), [#662](https://github.com/bounswe/bounswe2025group8/pull/662), [#669](https://github.com/bounswe/bounswe2025group8/pull/669)
 
-  - **Merged/Reviewed:** #385, #403, #406, #454, #503, #533, #615, #619 
+  - **Merged/Reviewed:** [#385](https://github.com/bounswe/bounswe2025group8/pull/385), [#403](https://github.com/bounswe/bounswe2025group8/pull/403), [#406](https://github.com/bounswe/bounswe2025group8/pull/406), [#454](https://github.com/bounswe/bounswe2025group8/pull/454), [#503](https://github.com/bounswe/bounswe2025group8/pull/503), [#533](https://github.com/bounswe/bounswe2025group8/pull/533), [#615](https://github.com/bounswe/bounswe2025group8/pull/615), [#619](https://github.com/bounswe/bounswe2025group8/pull/619) 
 
   - **Conflicts & Resolutions:** No major conflicts occurred; minor syncs handled during merges into `frontend/development` and `main`.
 
@@ -991,21 +981,20 @@ No significant merge conflicts or integration issues were encountered during thi
    - [#509](https://github.com/bounswe/bounswe2025group8/issues/509) – Dark Mode & High-Contrast
    - [#500](https://github.com/bounswe/bounswe2025group8/issues/500) – Location-Based Filtering Feature
 
-
 - **Non-code-related Significant Issues:**  
   - [#566](https://github.com/bounswe/bounswe2025group8/issues/566) – Meeting-8 Agenda
   - [#563](https://github.com/bounswe/bounswe2025group8/issues/563) – Create Lab Report 6
   - [#490](https://github.com/bounswe/bounswe2025group8/issues/490) – Prepare Lab 5: MVP Implementation & Planning Report
 
 - **Pull Requests Created/ Contributed** 
-  - [#668](https://github.com/bounswe/bounswe2025group8/issues/668) – Scenario tests are added to mobile
-  - [#665](https://github.com/bounswe/bounswe2025group8/issues/665) – Add mobile test setup
-  - [#663](https://github.com/bounswe/bounswe2025group8/issues/663) - Rate & Review with multiple category 
-  - [#607](https://github.com/bounswe/bounswe2025group8/issues/607) – feat: accessibility feature for blind person implemented
-  - [#557](https://github.com/bounswe/bounswe2025group8/issues/557) - Location-Based Filtering
-  - [#538](https://github.com/bounswe/bounswe2025group8/issues/538) – feat: Implement Dark Mode & High Contrast Mode feature
+  - [#668](https://github.com/bounswe/bounswe2025group8/pull/668) – Scenario tests are added to mobile
+  - [#665](https://github.com/bounswe/bounswe2025group8/pull/665) – Add mobile test setup
+  - [#663](https://github.com/bounswe/bounswe2025group8/pull/663) - Rate & Review with multiple category 
+  - [#607](https://github.com/bounswe/bounswe2025group8/pull/607) – feat: accessibility feature for blind person implemented
+  - [#557](https://github.com/bounswe/bounswe2025group8/pull/557) - Location-Based Filtering
+  - [#538](https://github.com/bounswe/bounswe2025group8/pull/538) – feat: Implement Dark Mode & High Contrast Mode feature
   
-- **Merged/Reviewed:** [#494](https://github.com/bounswe/bounswe2025group8/issues/494), [#495](https://github.com/bounswe/bounswe2025group8/issues/495), [#536](https://github.com/bounswe/bounswe2025group8/issues/536), [#552](https://github.com/bounswe/bounswe2025group8/issues/552), [#606](https://github.com/bounswe/bounswe2025group8/issues/606), [#658](https://github.com/bounswe/bounswe2025group8/issues/658), [#659](https://github.com/bounswe/bounswe2025group8/issues/659), [#664](https://github.com/bounswe/bounswe2025group8/issues/664), [#666](https://github.com/bounswe/bounswe2025group8/issues/666), [#667](https://github.com/bounswe/bounswe2025group8/issues/667)
+- **Merged/Reviewed:** [#494](https://github.com/bounswe/bounswe2025group8/pull/494), [#495](https://github.com/bounswe/bounswe2025group8/pull/495), [#536](https://github.com/bounswe/bounswe2025group8/pull/536), [#552](https://github.com/bounswe/bounswe2025group8/pull/552), [#606](https://github.com/bounswe/bounswe2025group8/pull/606), [#658](https://github.com/bounswe/bounswe2025group8/pull/658), [#659](https://github.com/bounswe/bounswe2025group8/pull/659), [#664](https://github.com/bounswe/bounswe2025group8/pull/664), [#666](https://github.com/bounswe/bounswe2025group8/pull/666), [#667](https://github.com/bounswe/bounswe2025group8/pull/667)
 
 - **Conflicts & Resolutions:** Several minor conflicts resolved in PR merges to 'mobile/development' branch but no major conflict happened and resolved.
 
