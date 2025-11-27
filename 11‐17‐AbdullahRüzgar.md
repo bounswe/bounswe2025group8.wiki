@@ -10,6 +10,6 @@ Assigned issues [#601](https://github.com/bounswe/bounswe2025group8/issues/601) 
 
 Contributed PR's [#626](https://github.com/bounswe/bounswe2025group8/pull/626)
 
-* Add photo upload and display for tasks in mobile app [#626](https://github.com/bounswe/bounswe2025group8/pull/626) - Created by me
+* Switch to global Country/State/City data source [#626](https://github.com/bounswe/bounswe2025group8/pull/626) - Created by me
 
 
