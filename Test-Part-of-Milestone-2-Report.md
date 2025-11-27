@@ -50,9 +50,9 @@ The backend team expanded the existing test infrastructure across multiple layer
 - Expanded with photo operations, bookmark scenarios, pagination tests
 
 ### 1.3 Team Contributions
-- **Eray** ([#554](https://github.com/bounswe/bounswe2025group8/issues/554), [PR #606](https://github.com/bounswe/bounswe2025group8/pull/606)): 51 tests (Task/Volunteer modules, integration)
-- **Erdem** ([#555](https://github.com/bounswe/bounswe2025group8/issues/555), [PR #607](https://github.com/bounswe/bounswe2025group8/pull/607)): 75 tests (User/Auth/Comment modules)
-- **Yusuf Kaan** ([#556](https://github.com/bounswe/bounswe2025group8/issues/556), [PR #608](https://github.com/bounswe/bounswe2025group8/pull/608)): Auxiliary modules, Postman expansion
+- **Eray** ([#554](https://github.com/bounswe/bounswe2025group8/issues/554), [PR #630](https://github.com/bounswe/bounswe2025group8/pull/630)): 51 tests (Task/Volunteer modules, integration)
+- **Erdem** ([#555](https://github.com/bounswe/bounswe2025group8/issues/555), [PR #627](https://github.com/bounswe/bounswe2025group8/pull/627)): 75 tests (User/Auth/Comment modules)
+- **Yusuf Kaan** ([#556](https://github.com/bounswe/bounswe2025group8/issues/556), [PR #584](https://github.com/bounswe/bounswe2025group8/pull/584)): Auxiliary modules, Postman expansion
 
 ## 2. Frontend Testing
 
