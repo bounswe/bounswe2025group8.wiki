@@ -5,10 +5,10 @@
 This milestone marks a significant step forward in establishing automated testing across the Neighborhood Assistance Board project. All three development teams successfully implemented test suites for their respective platforms.
 
 **Key Achievements:**
-- Backend: Expanded from 26 tests to **129 tests** (397% increase)
+- Backend: Expanded from 26 tests to **148 tests** (569% increase)
 - Frontend: Implemented **35+ E2E tests** (previously had none)
 - Mobile: Implemented **6 E2E tests** and **13 unit tests** (previously had none)
-- Total: **183+ automated tests** across all platforms
+- Total: **202+ automated tests** across all platforms
 
 ## 1. Backend Testing
 
@@ -18,7 +18,7 @@ The backend team expanded the existing test infrastructure across multiple layer
 
 **Issue Reference:** [#553 - Increase Backend Test Coverage](https://github.com/bounswe/bounswe2025group8/issues/553)
 
-**Final Test Count:** 129 passing tests  
+**Final Test Count:** 145 passing tests  
 **Execution Time:** 7.697 seconds  
 **Test Success Rate:** 100%
 
@@ -52,7 +52,7 @@ The backend team expanded the existing test infrastructure across multiple layer
 ### 1.3 Team Contributions
 - **Eray** ([#554](https://github.com/bounswe/bounswe2025group8/issues/554), [PR #630](https://github.com/bounswe/bounswe2025group8/pull/630)): 51 tests (Task/Volunteer modules, integration)
 - **Erdem** ([#555](https://github.com/bounswe/bounswe2025group8/issues/555), [PR #627](https://github.com/bounswe/bounswe2025group8/pull/627)): 75 tests (User/Auth/Comment modules)
-- **Yusuf Kaan** ([#556](https://github.com/bounswe/bounswe2025group8/issues/556), [PR #584](https://github.com/bounswe/bounswe2025group8/pull/584)): Auxiliary modules, Postman expansion
+- **Yusuf Kaan** ([#556](https://github.com/bounswe/bounswe2025group8/issues/556), [PR #584](https://github.com/bounswe/bounswe2025group8/pull/584)): 19 tests (Auxiliary modules, Postman expansion)
 
 ## 2. Frontend Testing
 
@@ -144,10 +144,10 @@ The mobile team established a dual-layer testing strategy using Detox for E2E te
 
 | Platform | Previous | Current | Increase | Test Type |
 |----------|----------|---------|----------|-----------|
-| Backend | 26 | 129 | +397% | Unit, Integration, API |
+| Backend | 26 | 148 | +569% | Unit, Integration, API |
 | Frontend | 0 | 35+ | New | E2E (Selenium) |
 | Mobile | 0 | 19 | New | E2E (Detox) + Unit (Jest) |
-| **Total** | **26** | **183+** | **+604%** | Multi-layered |
+| **Total** | **26** | **202+** | **+604%** | Multi-layered |
 
 ### 4.2 Key Achievements
 
@@ -165,7 +165,7 @@ The mobile team established a dual-layer testing strategy using Detox for E2E te
 
 ### 4.3 Team Contributions
 
-**Backend:** 103 new tests added by Eray (51), Erdem (75), and Yusuf Kaan  
+**Backend:** 103 new tests added by Eray (51), Erdem (75), and Yusuf Kaan(19)  
 **Frontend:** 35+ E2E tests across 6 scenarios  
 **Mobile:** 6 E2E + 13 unit tests
 
@@ -176,7 +176,7 @@ The mobile team established a dual-layer testing strategy using Detox for E2E te
 This milestone established automated testing across all platforms. The backend expanded from 26 to 129 tests with new serializer and API coverage. Frontend and mobile teams built testing infrastructures from scratch with 35+ and 19 tests respectively.
 
 **Results:**
-- 183+ total tests across all platforms
+- 202+ total tests across all platforms
 - Backend: 100% passing rate
 - Frontend: E2E coverage of critical flows
 - Mobile: Dual-layer testing approach
@@ -194,12 +194,12 @@ This milestone established automated testing across all platforms. The backend e
 ### Backend
 - Main Issue: [#553](https://github.com/bounswe/bounswe2025group8/issues/553)
 - Sub-issues: [#554](https://github.com/bounswe/bounswe2025group8/issues/554), [#555](https://github.com/bounswe/bounswe2025group8/issues/555), [#556](https://github.com/bounswe/bounswe2025group8/issues/556)
-- PRs: [#606](https://github.com/bounswe/bounswe2025group8/pull/606), [#607](https://github.com/bounswe/bounswe2025group8/pull/607), [#608](https://github.com/bounswe/bounswe2025group8/pull/608)
+- PRs: [#630](https://github.com/bounswe/bounswe2025group8/pull/630), [#627](https://github.com/bounswe/bounswe2025group8/pull/627), [#584](https://github.com/bounswe/bounswe2025group8/pull/584)
 
 ### Frontend
 - Main Issue: [#561](https://github.com/bounswe/bounswe2025group8/issues/561)
 - Sub-issues: [#562](https://github.com/bounswe/bounswe2025group8/issues/562), [#564](https://github.com/bounswe/bounswe2025group8/issues/564), [#565](https://github.com/bounswe/bounswe2025group8/issues/565), [#586](https://github.com/bounswe/bounswe2025group8/issues/586)
-- PRs: [#597](https://github.com/bounswe/bounswe2025group8/pull/597), [#598](https://github.com/bounswe/bounswe2025group8/pull/598), [#599](https://github.com/bounswe/bounswe2025group8/pull/599), [#600](https://github.com/bounswe/bounswe2025group8/pull/600), [#601](https://github.com/bounswe/bounswe2025group8/pull/601)
+- PRs: [#634](https://github.com/bounswe/bounswe2025group8/pull/634), [#581](https://github.com/bounswe/bounswe2025group8/pull/581), [#628](https://github.com/bounswe/bounswe2025group8/pull/628), [#629](https://github.com/bounswe/bounswe2025group8/pull/629), [#633](https://github.com/bounswe/bounswe2025group8/pull/633), [#560](https://github.com/bounswe/bounswe2025group8/pull/560), [#621](https://github.com/bounswe/bounswe2025group8/pull/621)
 
 ### Mobile
 - PRs: [#635](https://github.com/bounswe/bounswe2025group8/pull/635), [#665](https://github.com/bounswe/bounswe2025group8/pull/665), [#668](https://github.com/bounswe/bounswe2025group8/pull/668)
