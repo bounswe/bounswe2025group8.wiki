@@ -1,15 +1,38 @@
-Attended Thursday evening team meeting - [#620](https://github.com/bounswe/bounswe2025group8/issues/620)
+Attended Thursday evening team meeting - [#502](https://github.com/bounswe/bounswe2025group8/issues/520)
  
-Assigned issues [#601](https://github.com/bounswe/bounswe2025group8/issues/601) [#678](https://github.com/bounswe/bounswe2025group8/issues/678) 
+Created issues - [#493](https://github.com/bounswe/bounswe2025group8/issues/493) 
+[#537](https://github.com/bounswe/bounswe2025group8/issues/537) 
+[#541](https://github.com/bounswe/bounswe2025group8/issues/541) 
 
-* [MOBILE] Implement accessibility features for blind people [#601](https://github.com/bounswe/bounswe2025group8/issues/601)
+Assigned issues [#491](https://github.com/bounswe/bounswe2025group8/issues/491) [#493](https://github.com/bounswe/bounswe2025group8/issues/493)
+[#500](https://github.com/bounswe/bounswe2025group8/issues/500) [#509](https://github.com/bounswe/bounswe2025group8/issues/509)
+[#513](https://github.com/bounswe/bounswe2025group8/issues/513) [#517](https://github.com/bounswe/bounswe2025group8/issues/517)
+[#537](https://github.com/bounswe/bounswe2025group8/issues/537) [#541](https://github.com/bounswe/bounswe2025group8/issues/541)
 
-* Week 9 Personal Efforts [#678](https://github.com/bounswe/bounswe2025group8/issues/678) 
+* [MOBILE] Update/Delete post Feature [#491](https://github.com/bounswe/bounswe2025group8/issues/491)
 
-* Prepare the "Lab 7: Milestone 2 Demo Preparation" Report [#598](https://github.com/bounswe/bounswe2025group8/issues/598) - Created scenario
+* [IMPLEMENTATION] Location-Based Filtering Feature [#493](https://github.com/bounswe/bounswe2025group8/issues/493)
 
-Contributed PR's [#626](https://github.com/bounswe/bounswe2025group8/pull/626)
+* [MOBILE] Location-Based Filtering Feature [#500](https://github.com/bounswe/bounswe2025group8/issues/500)
 
-* Add photo upload and display for tasks in mobile app [#626](https://github.com/bounswe/bounswe2025group8/pull/626) - Created by me
+* [MOBILE] Dark Mode & High-Contrast [#509](https://github.com/bounswe/bounswe2025group8/issues/509)
 
+* [MOBILE] Search & Notification Feature #513](https://github.com/bounswe/bounswe2025group8/issues/513)
+
+* [MOBILE] Admin Implementation [#517](https://github.com/bounswe/bounswe2025group8/issues/517)
+
+* [MOBILE] Implement Update Request feature [#537](https://github.com/bounswe/bounswe2025group8/issues/537)
+
+* Abdullah- Personal Weekly Report 7 [#541](https://github.com/bounswe/bounswe2025group8/issues/541)
+
+Contributed PR's [#526](https://github.com/bounswe/bounswe2025group8/pull/526) [#536](https://github.com/bounswe/bounswe2025group8/pull/536) 
+[#538](https://github.com/bounswe/bounswe2025group8/pull/538)
+
+* Add photo upload and display for tasks in mobile app [#526](https://github.com/bounswe/bounswe2025group8/pull/526) - Code contribution, review and merge
+* Implement updateTask and extract reusable components [#536](https://github.com/bounswe/bounswe2025group8/pull/536) - Created by me
+* Implement Dark Mode & High Contrast Mode feature [#538](https://github.com/bounswe/bounswe2025group8/pull/538) - Review and merge
+
+Reviewed and closed issues [#479](https://github.com/bounswe/bounswe2025group8/issues/479) 
+[#539](https://github.com/bounswe/bounswe2025group8/issues/539)
+[#540](https://github.com/bounswe/bounswe2025group8/issues/540)
 
