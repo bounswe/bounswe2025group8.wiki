@@ -54,6 +54,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 ## 🧭 Milestone Notes
 - [Milestone 1](https://github.com/bounswe/bounswe2025group8/wiki/Milestone-1-Notes)
 - [Milestone 2](https://github.com/bounswe/bounswe2025group8/wiki/Milestone-2-Notes)
+- [Project Plan from Milestone 2 to Milestone 3](https://github.com/bounswe/bounswe2025group8/wiki/Project-Plan-from-Milestone-2-to-Milestone-3)
 
 ## 🌐 Git Standards
 - [Branch Naming Standard](https://github.com/bounswe/bounswe2025group8/wiki/Branch-Naming-Standard)
