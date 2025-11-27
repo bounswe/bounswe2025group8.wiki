@@ -1,14 +1,16 @@
 ### Attended Meetings
-- Issue [#](https://github.com/bounswe/bounswe2025group8/issues/)
+- Issue [#676](https://github.com/bounswe/bounswe2025group8/issues/676)
 
 ### Pull Requests
 - PR [#666](https://github.com/bounswe/bounswe2025group8/pull/666)
 
 ### Assigned Issues
-- Issue [#604](https://github.com/bounswe/bounswe2025group8/issues/604) old
+- Issue [#644](https://github.com/bounswe/bounswe2025group8/issues/644), [#689](https://github.com/bounswe/bounswe2025group8/issues/689), [#698](https://github.com/bounswe/bounswe2025group8/issues/698), [#700](https://github.com/bounswe/bounswe2025group8/issues/700)
 
 ### Created Issues
-- Issue [#604](https://github.com/bounswe/bounswe2025group8/issues/604) old
+- Issue [#644](https://github.com/bounswe/bounswe2025group8/issues/644), [#698](https://github.com/bounswe/bounswe2025group8/issues/698), [#700](https://github.com/bounswe/bounswe2025group8/issues/700)
 
 ### Efforts
-- Issue [#: [MOBILE] xxx ](https://github.com/bounswe/bounswe2025group8/issues/), PR [#666: batuhan/mobile/Dockerized build]
+- Issue [#700: [MOBILE] Dockerized Build ](https://github.com/bounswe/bounswe2025group8/issues/700), PR [#666: batuhan/mobile/Dockerized build](https://github.com/bounswe/bounswe2025group8/pull/666) - I dockerized the mobile app build so we can run the Expo dev server and produce APKs inside a container. It required a lot of effort.
+- The day before the demo, my friends and I worked on completing the missing parts of the mobile application and clearing the app of bugs.
+- [Milestone 2 Demo](https://github.com/bounswe/bounswe2025group8/wiki/Lab-7:-Milestone-2-Demo-Preparation#-scenario-2--content-moderation) - I took part in the demo for Scenario 2 as Batuhan Biber to introduce the Admin feature.
