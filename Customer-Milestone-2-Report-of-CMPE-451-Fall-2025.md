@@ -970,30 +970,31 @@ These included mismatched API routes, outdated field names, and broken imports c
   - Developer in the **Mobile Team** 
 
 - **Main Contributions:**  
-  - I implemented key features like the Rate & Review flow, Mark as Complete, and location-based filtering. I also improved the mobile backend configuration and then fully dockerized the mobile build, so we can run the Expo dev server and produce APKs inside a container, with clear documentation on how to build and run the app.
+  - Implemented key features like the Rate & Review flow, Mark as Complete, and location-based filtering. Also improved the mobile backend configuration and then fully dockerized the mobile build, so we can run the Expo dev server and produce APKs inside a container, with clear documentation on how to build and run the app.
 - **Code-related Issues (Top 3):**  
-  - [**Issue #470: Rate & Review Feature**](https://github.com/bounswe/bounswe2025group8/issues/470) – I implemented a mobile Rate & Review flow for requesters and volunteers.
-  - [**Issue #500: Location-Based Filtering Feature**](https://github.com/bounswe/bounswe2025group8/issues/500) – I implemented location-based filtering on the mobile app by updating the Search tab so selected locations show only the matching requests.
-  - [**Issue #700: Dockerized Build**](https://github.com/bounswe/bounswe2025group8/issues/700) – I dockerized the mobile app build so we can run the Expo dev server and produce APKs inside a container. It required a lot of effort. Also documented how to build and run the mobile app.
+  - [**Issue #470: Rate & Review Feature**](https://github.com/bounswe/bounswe2025group8/issues/470) – Implemented a mobile Rate & Review flow for requesters and volunteers.
+  - [**Issue #500: Location-Based Filtering Feature**](https://github.com/bounswe/bounswe2025group8/issues/500) – Implemented location-based filtering on the mobile app by updating the Search tab so selected locations show only the matching requests.
+  - [**Issue #700: Dockerized Build**](https://github.com/bounswe/bounswe2025group8/issues/700) – Dockerized the mobile app build so we can run the Expo dev server and produce APKs inside a container. It required a lot of effort. Also documented how to build and run the mobile app.
 
 - **Non-code-related Issues (Top 3):**  
   - [**Issue #601: Accessibility Features for Blind People**](https://github.com/bounswe/bounswe2025group8/issues/601) – We met with Üveys to be informed about the screen readers, and planned how to implement those accessibility features to the mobile app for visually impaired people.
   - [**Issue #674: Prepare Milestone Review**](https://github.com/bounswe/bounswe2025group8/issues/674) – We documented the requirements addressed, summarizing which requirements were implemented and their current status (completed, in progress, or not-started).
-  - [**Issue #698: Milestone 2 Individual Contribution**](https://github.com/bounswe/bounswe2025group8/issues/698) – I documented my personal contribution between Customer Milestone 1 and 2.
+  - [**Issue #698: Milestone 2 Individual Contribution**](https://github.com/bounswe/bounswe2025group8/issues/698) – Documented my personal contribution between Customer Milestone 1 and 2.
 
 - **Pull Requests Created, and Contributed:**  
-  - [**PR #476: Mark Post as Complete Feature**](https://github.com/bounswe/bounswe2025group8/pull/476) – I implemented the Mark as Complete feature on the mobile app so users can mark a request as finished once it’s resolved. Also fixed some inconsistency bugs.
-  - [**PR #478: Rate & Review Feature**](https://github.com/bounswe/bounswe2025group8/pull/478) and [PR #494](https://github.com/bounswe/bounswe2025group8/pull/494) – I implemented a mobile Rate & Review flow for requesters and volunteers. Also added a Delete Request option. After the backend update, I updated the flow so tasks with multiple volunteers can each be rated individually.
-  - [**PR #495: Enhance Backend Configuration**](https://github.com/bounswe/bounswe2025group8/pull/495) – I updated the mobile backend configuration so we can easily switch between the deployed and local backend in `api.ts` by toggling a single line.
-  - [**PR #552**](https://github.com/bounswe/bounswe2025group8/pull/552) and [**PR #606**](https://github.com/bounswe/bounswe2025group8/pull/606) - I fixed a crash caused by a circular dependency in the web color-scheme hook and corrected the “Mark as Complete” logic so requesters can finish tasks even when fewer volunteers than required are assigned.
-  - [**PR #557: Location-Based Filtering Feature**](https://github.com/bounswe/bounswe2025group8/pull/557) – I implemented location-based filtering on the mobile app by updating the Search tab so selected locations show only the matching requests.
-  - [**PR #666: Dockerized Build**](https://github.com/bounswe/bounswe2025group8/pull/666) – I dockerized the mobile app build so we can run the Expo dev server and produce APKs inside a container. Wire environment-driven config into Expo and the API layer so backend URLs and local LAN IPs are no longer hardcoded.
+  - [**PR #476: Mark Post as Complete Feature**](https://github.com/bounswe/bounswe2025group8/pull/476) – Implemented the Mark as Complete feature on the mobile app so users can mark a request as finished once it’s resolved. Also fixed some inconsistency bugs.
+  - [**PR #478: Rate & Review Feature**](https://github.com/bounswe/bounswe2025group8/pull/478) and [PR #494](https://github.com/bounswe/bounswe2025group8/pull/494) – Implemented a mobile Rate & Review flow for requesters and volunteers. Also added a Delete Request option. After the backend update, enhanced the Rate & Review flow so tasks with multiple volunteers can each be rated individually.
+  - [**PR #495: Enhance Backend Configuration**](https://github.com/bounswe/bounswe2025group8/pull/495) – Updated the mobile backend configuration so we can easily switch between the deployed and local backend in `api.ts` by toggling a single line.
+  - [**PR #552**](https://github.com/bounswe/bounswe2025group8/pull/552) and [**PR #606**](https://github.com/bounswe/bounswe2025group8/pull/606) - Fixed a crash caused by a circular dependency in the web color-scheme hook and corrected the “Mark as Complete” logic so requesters can finish tasks even when fewer volunteers than required are assigned.
+  - [**PR #557: Location-Based Filtering Feature**](https://github.com/bounswe/bounswe2025group8/pull/557) – Implemented location-based filtering on the mobile app by updating the Search tab so selected locations show only the matching requests.
+  - [**PR #666: Dockerized Build**](https://github.com/bounswe/bounswe2025group8/pull/666) – Dockerized the mobile app build so we can run the Expo dev server and produce APKs inside a container. Wire environment-driven config into Expo and the API layer so backend URLs and local LAN IPs are no longer hardcoded.
 
   - **Conflicts & Resolutions:** No significant merge conflicts or integration issues were encountered during this milestone period.
 
 - **Additional Information:**  
-  - I took part in the [**Milestone 2 Demo**](https://github.com/bounswe/bounswe2025group8/wiki/Lab-7:-Milestone-2-Demo-Preparation#-scenario-2--content-moderation) for Scenario 2 as Batuhan Biber to introduce the Admin feature.
+  - Took part in the [**Milestone 2 Demo**](https://github.com/bounswe/bounswe2025group8/wiki/Lab-7:-Milestone-2-Demo-Preparation#-scenario-2--content-moderation) for Scenario 2 as Batuhan Biber to introduce the Admin feature.
   - Regularly attended Thursday evening team meetings (Issues [#467](https://github.com/bounswe/bounswe2025group8/issues/467), [#502](https://github.com/bounswe/bounswe2025group8/issues/502), [#566](https://github.com/bounswe/bounswe2025group8/issues/566), [#620](https://github.com/bounswe/bounswe2025group8/issues/620), [#676](https://github.com/bounswe/bounswe2025group8/issues/676) ).  
+
 
 
 ### Alperen Garip
