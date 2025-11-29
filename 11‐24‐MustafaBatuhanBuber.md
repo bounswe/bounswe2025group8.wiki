@@ -10,6 +10,9 @@
 ### Created Issues
 - Issue [#644](https://github.com/bounswe/bounswe2025group8/issues/644), [#698](https://github.com/bounswe/bounswe2025group8/issues/698), [#700](https://github.com/bounswe/bounswe2025group8/issues/700)
 
+### Reviewed and Clsoed Issues
+- Issue [#676](https://github.com/bounswe/bounswe2025group8/issues/676), [#679](https://github.com/bounswe/bounswe2025group8/issues/679), [#684](https://github.com/bounswe/bounswe2025group8/issues/684), [#686](https://github.com/bounswe/bounswe2025group8/issues/686), [#694](https://github.com/bounswe/bounswe2025group8/issues/694)
+
 ### Efforts
 - Issue [#674: Prepare Milestone Review](https://github.com/bounswe/bounswe2025group8/issues/674) - We documented the requirements addressed in this milestone, summarizing which functional and non-functional requirements were implemented and their current status (**completed**, **in progress**, or **not-started**) for the milestone review.
 - Issue [#700: [MOBILE] Dockerized Build ](https://github.com/bounswe/bounswe2025group8/issues/700), PR [#666: batuhan/mobile/Dockerized build](https://github.com/bounswe/bounswe2025group8/pull/666) - I dockerized the mobile app build so we can run the Expo dev server and produce APKs inside a container. It required a lot of effort.
