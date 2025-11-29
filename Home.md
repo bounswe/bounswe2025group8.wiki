@@ -31,7 +31,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 - [Meeting 7](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-7)
 - [Meeting 8](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-8)
 - [Meeting 9](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-9)
-- [Meeting 10](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-9)
+- [Meeting 10](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-10)
 
 
 
