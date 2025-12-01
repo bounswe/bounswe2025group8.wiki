@@ -1,4 +1,4 @@
-- Assigned Issues: [711](https://github.com/bounswe/bounswe2025group8/issues/711),[657](https://github.com/bounswe/bounswe2025group8/issues/657),[673](https://github.com/bounswe/bounswe2025group8/issues/673),[685](https://github.com/bounswe/bounswe2025group8/issues/685),[694](https://github.com/bounswe/bounswe2025group8/issues/694
+- Assigned Issues: [711](https://github.com/bounswe/bounswe2025group8/issues/711),[657](https://github.com/bounswe/bounswe2025group8/issues/657),[673](https://github.com/bounswe/bounswe2025group8/issues/673),[685](https://github.com/bounswe/bounswe2025group8/issues/685),[694](https://github.com/bounswe/bounswe2025group8/issues/694)
    - **711**: Prepare personal weekly report 10
    - **657**: Add full support for photos
    - **673**: Customer Feedback Notes
