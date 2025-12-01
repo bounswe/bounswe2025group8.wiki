@@ -16,6 +16,6 @@
 - Issue [#674](https://github.com/bounswe/bounswe2025group8/issues/674),[#686](https://github.com/bounswe/bounswe2025group8/issues/686), [#689](https://github.com/bounswe/bounswe2025group8/issues/689), [#710](https://github.com/bounswe/bounswe2025group8/issues/710)
 
 ### Created Issues
-- Issue [#686](https://github.com/bounswe/bounswe2025group8/issues/684) Milestone 2 Individual Contributions
+- Issue [#686](https://github.com/bounswe/bounswe2025group8/issues/686) Milestone 2 Individual Contributions
 - Issue [#710](https://github.com/bounswe/bounswe2025group8/issues/704) Weekly Report 10
 
