@@ -10,3 +10,4 @@
 - [Week 8 : 11-10](https://github.com/bounswe/bounswe2025group8/wiki/11%E2%80%9010%E2%80%90MustafaBatuhanBuber)
 - [Week 9 : 11-17](https://github.com/bounswe/bounswe2025group8/wiki/11%E2%80%9017%E2%80%90MustafaBatuhanBuber)
 - [Week 10 : 11-24](https://github.com/bounswe/bounswe2025group8/wiki/11%E2%80%9024%E2%80%90MustafaBatuhanBuber)
+- [Week 11 : 11-31](https://github.com/bounswe/bounswe2025group8/wiki/11%E2%80%9031%E2%80%90MustafaBatuhanBuber)
