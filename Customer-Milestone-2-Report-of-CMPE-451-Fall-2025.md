@@ -931,7 +931,7 @@ These included mismatched API routes, outdated field names, and broken imports c
 - **Additional Information:**  
   - Actively participated in team meetings and milestone planning.  
 
-### Üveys Aydemir
+### Üveys Aydemir (Editted 02/12/2025)
 
 - **Responsibilities:**  
   - Developer in the **Frontend Team** 
@@ -942,16 +942,9 @@ These included mismatched API routes, outdated field names, and broken imports c
   - Teaching team members accessibility
 
 - **Code-related Significant Issues:**  
-   - [#401](https://github.com/bounswe/bounswe2025group8/issues/401)
-   - [#405](https://github.com/bounswe/bounswe2025group8/issues/405)
-   - [#492](https://github.com/bounswe/bounswe2025group8/issues/492)
-   - [#499](https://github.com/bounswe/bounswe2025group8/issues/499)
    - [#504](https://github.com/bounswe/bounswe2025group8/issues/504)
    - [#508](https://github.com/bounswe/bounswe2025group8/issues/508)
-   - [#586](https://github.com/bounswe/bounswe2025group8/issues/586)
    - [#587](https://github.com/bounswe/bounswe2025group8/issues/587)
-   - [#600](https://github.com/bounswe/bounswe2025group8/issues/600)
-   - [#608](https://github.com/bounswe/bounswe2025group8/issues/608)
    
 - **Non-code-related Significant Issues:**  
   - [#490](https://github.com/bounswe/bounswe2025group8/issues/490) Prepare Acceptance Test Plan part of the MVP report in Lab5
