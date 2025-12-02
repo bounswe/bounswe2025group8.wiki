@@ -99,26 +99,30 @@ This document outlines the complete set of functional and non-functional require
 - 1.1.3.3 Registered users shall have access to a **dashboard** displaying their current activities and past activities.
 - 1.1.3.4 Requesters shall be able to cancel or update their tasks.
 - 1.1.3.5 Registered users shall be able to enter location for tasks manually.
-- 1.1.3.6 Users shall be able to **view and export** their own activity history; an **activity feed** shall be **exportable in Activity Streams 2.0** where applicable. *(Activity Streams 2.0; Portability)*
+- 1.1.3.6 Users shall be able to **view** their own activity history.
 - 1.1.3.7 Users shall have **data rights controls**: view/download their data, **withdraw consent**, and **request deletion** via the UI.
 - 1.1.3.8 Location entry shall support **locale formats**; exact location is **hidden from public by default**. 
-- 1.1.3.9 The dashboard shall show **community impact indicators** (e.g., fulfilled requests, hours contributed) in **accessible visual and textual forms**.
+- 1.1.3.9 The dashboard shall show **community impact indicators** (e.g., fulfilled requests) in **accessible visual and textual forms**.
 - 1.1.3.10 Create/edit flows shall be **WCAG-conformant** (labels, focus order, contrast, keyboard operability).
+- 1.1.3.11 Users shall be able to **export** their own activity history; an **activity feed** shall be **exportable in Activity Streams 2.0** where applicable. *(Activity Streams 2.0; Portability)*
 
 <a name="administrator"></a>
 #### **1.1.4 Administrator**
 - 1.1.4.1 Administrators shall be able to **manage registered user accounts**.
 - 1.1.4.2 Administrators shall be able to **monitor and moderate content** posted on the platform.
-- 1.1.4.3 Administrators shall have **reporting, triage, escalation, and resolution** tools for harmful behavior with **auditable logs** and **transparent outcomes**.
+- 1.1.4.3 Administrators shall have **reporting, and resolution** tools for harmful behavior.
 - 1.1.4.4 Administrative capabilities shall follow **role-based access control** and **least-privilege**.
+- 1.1.4.5 Administrators shall have **triage, and escalation** tools for harmful behavior with **auditable logs** and **transparent outcomes**.
 
 <a name="registered-user-interactions"></a>
 #### **1.1.5 Registered User Interactions**
 - 1.1.5.1 Registered users shall be able to **communicate via a private channel**.
 - 1.1.5.2 Registered users shall be able to **rate and review** each other after task completion.
-- 1.1.5.3 Users shall be able to **report**, **block**, and **mute** other users or content.
+- 1.1.5.3 Users shall be able to **report** other users or content.
 - 1.1.5.4 Rating/review features shall include **guidelines**, **dispute/appeal** mechanisms, and checks that **discourage harassment or bias** (e.g., rate-limits, flagging).
 - 1.1.5.5 Communication UIs shall support **multiple languages**, **alt text** for non-text content, and **keyboard navigation**.
+- 1.1.5.6 Users shall be able to **block**, and **mute** other users or content.
+
 
 <a name="personal-page"></a>
 #### **1.1.6 Personal Page**
@@ -173,7 +177,7 @@ This document outlines the complete set of functional and non-functional require
 - 1.2.1.1 The system shall send real-time notifications when a registered user’s request is accepted or updated.
 - 1.2.1.2 Registered users shall have the ability to customize notification settings (e.g., email, push notifications).
 - 1.2.1.3 Registered users shall be allowed to share their phone numbers only after a task has been assigned. A built-in chat feature is not required.
-- 1.2.1.4 Notifications shall be sent for updates related to users, bookmarked users, tasks, and potentially specific categories.
+- 1.2.1.4 Notifications shall be sent for updates related to users, and tasks.
 - 1.2.1.5 Notifications shall respect user privacy: they shall not include sensitive personal data (e.g., phone number, exact address) unless explicitly authorized.
 - 1.2.1.6 Notification delivery shall support multiple languages and locale-specific date/time formatting.
 - 1.2.1.7 Notifications shall be delivered in accessible formats (screen-reader friendly, distinguishable from background, actionable via keyboard where relevant).
@@ -185,11 +189,11 @@ This document outlines the complete set of functional and non-functional require
 - 1.2.2.1 The system shall provide a **search function** allowing all users to find assistance requests based on keywords, location, and category.
 - 1.2.2.2 Registered user profiles shall be accessed through searching and filtering. Location and rating shall be used as filters.
 - 1.2.2.3 The engagement metrics, including the number of created tasks, completed tasks, completion rate, and average rating, shall be incorporated into the default task sorting criteria.
-- 1.2.2.4 There shall be an option to filter tasks by rating and a sorting feature.
+- 1.2.2.4 There shall be an option to filter tasks by rating.
 - 1.2.2.5 The task titles shall be searchable.
 - 1.2.2.6 The default sorting shall be based on a combination of criteria, including deadline, location, and the registered user's past activity. However, all users shall have the flexibility to customize the sorting criteria according to their preferences.
 - 1.2.2.7 The search and filtering functions shall be **accessible** with keyboard navigation, text alternatives, predictable focus order, and compatibility with assistive technologies.
-- 1.2.2.8 The system shall support **multilingual search** using **standard language tags (BCP 47)** and handle **RTL (Right-to-Left)** scripts where applicable.
+- 1.2.2.8 There shall be a sorting feature.
 
 <a name="labels"></a>
 ### **1.2.3 Labels**
@@ -227,11 +231,12 @@ This document outlines the complete set of functional and non-functional require
 <a name="bookmarking"></a>
 ### 1.2.7 Bookmarking
 
-- 1.2.7.1 Registered users shall be able to bookmark tasks, and follow each other.  
+- 1.2.7.1 Registered users shall be able to bookmark tasks. 
 - 1.2.7.2 Bookmarked items shall be organized using predefined tags provided by community admins, allowing users to select these tags for searching.  
 - 1.2.7.3 Registered users shall receive notifications when a bookmarked task is updated.  
 - 1.2.7.4 Bookmarks shall be kept private.  
 - 1.2.7.5 The system shall represent bookmarking and following activities in a standardized format (e.g., Activity Streams 2.0) to enable interoperability and data portability.  
+- 1.2.7.6 Registered users shall be able to follow each other.  
 
 ---
 
@@ -274,7 +279,7 @@ This document outlines the complete set of functional and non-functional require
 - 2.4.1 The user interface shall be designed for maximum usability, featuring intuitive navigation and a clear presentation of critical information (such as task details and user ratings) to facilitate a seamless user experience.  
 - 2.4.2 The interface shall follow consistent and predictable navigation patterns, adapting to different devices and contexts (responsive/adaptive design).  
 - 2.4.3 The system shall support inclusive design principles, ensuring equitable access across abilities, cultures, and demographics, and avoiding discriminatory patterns.  
-- 2.4.4 The system shall provide feedback and recognition mechanisms (e.g., likes, badges, or acknowledgments) to encourage participation and highlight contributions.  
+- 2.4.4 The system shall provide feedback and recognition mechanisms (e.g. badges) to encourage participation and highlight contributions.  
 ---
 
 ## Glossary
