@@ -11,7 +11,7 @@
 - Issue [#712](https://github.com/bounswe/bounswe2025group8/issues/712)
 
 ### Reviewed and Closed Issues
-- Issue [#694](https://github.com/bounswe/bounswe2025group8/issues/694) old
+- Issue [#718](https://github.com/bounswe/bounswe2025group8/issues/718)
 
 ### Efforts
 - Issue [#717: "Revisit Requirements part" of LAB8 Report](https://github.com/bounswe/bounswe2025group8/issues/717) - We revisited the requirements. We added some comments to all non-completed requirements mentioning our planning.
