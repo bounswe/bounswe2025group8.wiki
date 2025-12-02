@@ -5,13 +5,13 @@
 - PR [#701](https://github.com/bounswe/bounswe2025group8/pull/701) old
 
 ### Assigned Issues
-- Issue [#700](https://github.com/bounswe/bounswe2025group8/issues/700) old
+- Issue [#717](https://github.com/bounswe/bounswe2025group8/issues/717)
 
 ### Created Issues
-- Issue [#703](https://github.com/bounswe/bounswe2025group8/issues/703) old
+- Issue [#712](https://github.com/bounswe/bounswe2025group8/issues/712)
 
 ### Reviewed and Closed Issues
 - Issue [#694](https://github.com/bounswe/bounswe2025group8/issues/694) old
 
 ### Efforts
-- Issue [#700: [MOBILE] Dockerized Build ](https://github.com/bounswe/bounswe2025group8/issues/700), PR [#666: batuhan/mobile/Dockerized build](https://github.com/bounswe/bounswe2025group8/pull/666) - old
+- Issue [#717: ["Revisit Requirements part" of LAB8 Report](https://github.com/bounswe/bounswe2025group8/issues/717) - We revisited the requirements. We added some comments about our planning to non-completed requirements.
