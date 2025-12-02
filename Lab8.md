@@ -12,7 +12,7 @@
 
 ## Üveys Aydemir
  - [Current Compliance Status](https://github.com/bounswe/bounswe2025group8/issues/716)
- - Note taker for Lab 8 [https://github.com/bounswe/bounswe2025group8/wiki/Lab8]
+ - Note taker for [Lab 8](https://github.com/bounswe/bounswe2025group8/wiki/Lab8)
  - Closed issue [609](https://github.com/bounswe/bounswe2025group8/issues/609)
  - Created issues [718](https://github.com/bounswe/bounswe2025group8/issues/718)
 
