@@ -45,6 +45,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 - [Lab 6: Test Plan](https://github.com/bounswe/bounswe2025group8/wiki/Lab-6:-Test-Plan)
 - [Lab6](https://github.com/bounswe/bounswe2025group8/wiki/Lab6)
 - [Lab7](https://github.com/bounswe/bounswe2025group8/wiki/Lab7)
+- [Lab8](https://github.com/bounswe/bounswe2025group8/wiki/Lab8)
 
 ## 🎬 Demo Documents
 - [Demo1](https://github.com/bounswe/bounswe2025group8/wiki/Demo-Structure)
