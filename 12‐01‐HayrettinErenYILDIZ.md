@@ -21,4 +21,4 @@
 - Issue [#745](https://github.com/bounswe/bounswe2025group8/issues/745) Weekly Report 11
 
 ### Attended meeting
-- I couldn’t attend the meeting due to a scheduling conflict, but I reviewed the notes and synced with our communicator Ali on this week’s tasks on Friday.
+- I couldn’t attend the meeting due to a scheduling conflict, but I reviewed the notes and synced with our communicator Ali on this week’s tasks on Saturday morning.
