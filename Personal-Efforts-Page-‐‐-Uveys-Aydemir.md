@@ -11,3 +11,4 @@
 - [Week 8](https://github.com/bounswe/bounswe2025group8/wiki/11%E2%80%9010%E2%80%90UveysAydemir)
 - [Week 9](https://github.com/bounswe/bounswe2025group8/wiki/11%E2%80%9017%E2%80%90UveysAydemir)
 - [Week 10](https://github.com/bounswe/bounswe2025group8/wiki/11%E2%80%9024%E2%80%90UveysAydemir)
+- [Week 11](https://github.com/bounswe/bounswe2025group8/wiki/12%E2%80%9001%E2%80%90UveysAydemir)
