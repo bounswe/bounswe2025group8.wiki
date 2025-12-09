@@ -14,5 +14,4 @@
 - Issue
 
 ### Efforts
-- Issue [#717: "Revisit Requirements part" of LAB8 Report](https://github.com/bounswe/bounswe2025group8/issues/717) - We revisited the requirements. We added some comments to all non-completed requirements mentioning our planning. old
 - Issue https://github.com/bounswe/bounswe2025group8/issues/756[#756: Create Badge Images for Decided Badges] - I created the badge designs, making them consistent with each other, in the same resolution `900x900`, in `PNG` format. I uploaded high definition versions also.
