@@ -47,6 +47,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 - [Lab7](https://github.com/bounswe/bounswe2025group8/wiki/Lab7)
 - [Lab8](https://github.com/bounswe/bounswe2025group8/wiki/Lab8)
 - [Lab 8: Requirements Review & Acceptance Planning](https://github.com/bounswe/bounswe2025group8/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)
+- [Lab9](https://github.com/bounswe/bounswe2025group8/wiki/Lab9)
 
 ## 🎬 Demo Documents
 - [Demo1](https://github.com/bounswe/bounswe2025group8/wiki/Demo-Structure)
