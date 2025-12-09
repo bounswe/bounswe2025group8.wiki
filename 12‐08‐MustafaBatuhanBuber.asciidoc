@@ -14,4 +14,4 @@
 - Issue
 
 ### Efforts
-- Issue https://github.com/bounswe/bounswe2025group8/issues/756[#756: Create Badge Images for Decided Badges] - I created the badge designs, making them consistent with each other, in the same resolution `900x900`, in `PNG` format. I uploaded high definition versions also.
+- Issue https://github.com/bounswe/bounswe2025group8/issues/756[#756: Create Badge Images for Decided Badges] - I created the badge designs, making them consistent with each other, in the same resolution `900x900`, and `PNG` format. I uploaded high definition versions also.
