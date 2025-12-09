@@ -153,7 +153,7 @@
 - [Lab 6: Test Plan](https://github.com/bounswe/bounswe2025group8/wiki/Lab-6:-Test-Plan)
 - [Lab7](https://github.com/bounswe/bounswe2025group8/wiki/Lab7)
 - [Lab8](https://github.com/bounswe/bounswe2025group8/wiki/Lab8)
-
+- [Lab9](https://github.com/bounswe/bounswe2025group8/wiki/Lab9)
 
 # 📚 Milestone Reviews
 - [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
