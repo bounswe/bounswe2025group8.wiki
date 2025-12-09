@@ -1,9 +1,8 @@
 # Lab 8 Report
 
-- Revisit Requirements
-- Acceptance Test Planning 
-- Current Compliance Status
-- User Experience Assessments
+- Milestone 3 Demo Planning- Scenario, Role Assignments
+- Badge ideas
+- Demo Data Strategy
 
 ## Ahmet Eren Aslan
  - [Acceptance Test Planning](https://github.com/bounswe/bounswe2025group8/issues/714) 
@@ -23,9 +22,9 @@
 
 ## Alperen Garip
  - [Acceptance Test Planning](https://github.com/bounswe/bounswe2025group8/issues/714)
- - Commented on [691](https://github.com/bounswe/bounswe2025group8/issues/691)
- - Closed issue [689](https://github.com/bounswe/bounswe2025group8/issues/689)
- - Reviewed and Merge [PR 702](https://github.com/bounswe/bounswe2025group8/pull/702)
+ - Created issue [755](https://github.com/bounswe/bounswe2025group8/issues/755)
+ - Closed issue [743](https://github.com/bounswe/bounswe2025group8/issues/743)
+ - Reviewed and Merge [PR 719](https://github.com/bounswe/bounswe2025group8/pull/719)
 
 ## Salih Erdem Koçak
  - [Current Compliance Status](https://github.com/bounswe/bounswe2025group8/issues/716)
@@ -33,7 +32,8 @@
 
 ## Abdullah Rüzgar
  - [UX Assessment](https://github.com/bounswe/bounswe2025group8/issues/715)
- - Closed issue [604](https://github.com/bounswe/bounswe2025group8/issues/604), [712](https://github.com/bounswe/bounswe2025group8/issues/712),
+ - Created issues [760](https://github.com/bounswe/bounswe2025group8/issues/760)
+ - Closed issue [749](https://github.com/bounswe/bounswe2025group8/issues/749), [751](https://github.com/bounswe/bounswe2025group8/issues/751)
 
 ## Ali Sönmez
  - [UX Assessment](https://github.com/bounswe/bounswe2025group8/issues/715)
@@ -41,17 +41,20 @@
  - Created issues [713](https://github.com/bounswe/bounswe2025group8/issues/713)
 
 ## Hayrettin Eren Yıldız
- - [UX Assessment](https://github.com/bounswe/bounswe2025group8/issues/715) 
+ - [Propose Two Creative Badge Ideas for the App](https://github.com/bounswe/bounswe2025group8/issues/691)
  - Created issues [715](https://github.com/bounswe/bounswe2025group8/issues/715)
- - Closed issue [700](https://github.com/bounswe/bounswe2025group8/issues/700), [515](https://github.com/bounswe/bounswe2025group8/issues/515), [517](https://github.com/bounswe/bounswe2025group8/issues/517)
+ - Closed issue [750](https://github.com/bounswe/bounswe2025group8/issues/750)
+ - Reviewed with Alperen [PR 719](https://github.com/bounswe/bounswe2025group8/pull/719)
 
 ## Eray Yüklü
+ - [Propose Two Creative Badge Ideas for the App](https://github.com/bounswe/bounswe2025group8/issues/691)
  - [Acceptance Test Planning](https://github.com/bounswe/bounswe2025group8/issues/714)
  - Commented on [691](https://github.com/bounswe/bounswe2025group8/issues/691)
  - Created issues [714](https://github.com/bounswe/bounswe2025group8/issues/714)
  - Closed issue [291](https://github.com/bounswe/bounswe2025group8/issues/291), [294](https://github.com/bounswe/bounswe2025group8/issues/294)
 
 ## Yusuf Kaan Akçay
+ - [Propose Two Creative Badge Ideas for the App](https://github.com/bounswe/bounswe2025group8/issues/691)
  - [Current Compliance Status](https://github.com/bounswe/bounswe2025group8/issues/716)
  - Created issues [716](https://github.com/bounswe/bounswe2025group8/issues/716)
 
