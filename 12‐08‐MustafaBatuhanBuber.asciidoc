@@ -1,0 +1,17 @@
+### Attended Meetings
+- Issue [#](https://github.com/bounswe/bounswe2025group8/issues/)
+
+### Pull Requests
+- PR [#701](https://github.com/bounswe/bounswe2025group8/pull/701) old
+
+### Assigned Issues
+- Issue [#691](https://github.com/bounswe/bounswe2025group8/issues/691), [#756](https://github.com/bounswe/bounswe2025group8/issues/756)
+
+### Created Issues
+- Issue [#712](https://github.com/bounswe/bounswe2025group8/issues/712) old
+
+### Reviewed or Closed Issues
+- Issue [#691](https://github.com/bounswe/bounswe2025group8/issues/691) old
+
+### Efforts
+- Issue [#717: "Revisit Requirements part" of LAB8 Report](https://github.com/bounswe/bounswe2025group8/issues/717) - We revisited the requirements. We added some comments to all non-completed requirements mentioning our planning. old
