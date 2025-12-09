@@ -7,6 +7,8 @@
 ### Assigned Issues
 - Issue [#691](https://github.com/bounswe/bounswe2025group8/issues/691), [#756](https://github.com/bounswe/bounswe2025group8/issues/756)
 
+https://github.com/bounswe/bounswe2025group8/issues/691[#691]
+
 ### Created Issues
 - Issue [#712](https://github.com/bounswe/bounswe2025group8/issues/712) old
 
