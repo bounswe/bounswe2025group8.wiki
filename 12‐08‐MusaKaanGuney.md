@@ -22,7 +22,7 @@
 - Contributed PRs: 
 [762](https://github.com/bounswe/bounswe2025group8/pull/762),
 [764](https://github.com/bounswe/bounswe2025group8/pull/764),
-[767](https://github.com/bounswe/bounswe2025group8/pull/767),
+[767](https://github.com/bounswe/bounswe2025group8/pull/767)
    - **762**: User following endpoinst into frontend/development
    - **764**: [FRONTEND] Implement User following feature
    - **767**: [FRONTEND] Add Turkish Language Support
