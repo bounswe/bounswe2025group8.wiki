@@ -5,13 +5,14 @@
 - PR
 
 ### Assigned Issues
-- Issue https://github.com/bounswe/bounswe2025group8/issues/691[#691], https://github.com/bounswe/bounswe2025group8/issues/756[#756]
+- Issue https://github.com/bounswe/bounswe2025group8/issues/691[#691], https://github.com/bounswe/bounswe2025group8/issues/756[#756], https://github.com/bounswe/bounswe2025group8/issues/774[#774]
 
 ### Created Issues
-- Issue
+- Issue https://github.com/bounswe/bounswe2025group8/issues/774[#774]
 
 ### Reviewed or Closed Issues
 - Issue
 
 ### Efforts
 - Issue https://github.com/bounswe/bounswe2025group8/issues/756[#756: Create Badge Images for Decided Badges] - I created all the badge designs (22 badges), making them consistent with each other, in the same resolution `900x900` and `PNG` format. I uploaded high definition versions also.
+- Issue https://github.com/bounswe/bounswe2025group8/issues/774[#774: Create Meeting Notes 12] - I was the note taker in Meeting 12. I created the notes page and opened the related issues.
