@@ -142,6 +142,7 @@
 - [Meeting 9](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-9)
 - [Meeting 10](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-10)
 - [Meeting 11](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-11)
+- [Meeting 12](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-12)
 
 # 🧪 Lab Reports
 - [Lab1](https://github.com/bounswe/bounswe2025group8/wiki/Lab1)
