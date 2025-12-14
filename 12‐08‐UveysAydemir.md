@@ -21,9 +21,11 @@
    - **787**: Eray - Personal Weekly Effort - 12
 
 - Contributed PRs: 
+[764](https://github.com/bounswe/bounswe2025group8/pull/764),
 [767](https://github.com/bounswe/bounswe2025group8/pull/767),
 [779](https://github.com/bounswe/bounswe2025group8/pull/779),
 [782](https://github.com/bounswe/bounswe2025group8/pull/782)
+   - **764**: User following feature in frontend is implemented.
    - **767**: Language Support for all Pages in frontend
    - **779**: Update frontend/development with backend/development
    - **782**: feat(profile): implement badge earning and showing badges with i18n
