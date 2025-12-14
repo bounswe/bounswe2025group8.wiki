@@ -76,6 +76,7 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 ## 💾 Implementation Documentations
 - [Backend Implementation - Login/Register](https://github.com/bounswe/bounswe2025group8/wiki/Backend-Documentation-for-Register-and-Login-features)
 - [(Summarized) Backend Implementation - Login/Register](https://github.com/bounswe/bounswe2025group8/wiki/Backend-Documentation-for-Register-and-Login-features)
+-[Badge System API Documentation](https://github.com/bounswe/bounswe2025group8/wiki/Badge-System-API-Documentation)
 
 ## 🔬 Requirement Analysis
 - [Requirements](Requirements)
