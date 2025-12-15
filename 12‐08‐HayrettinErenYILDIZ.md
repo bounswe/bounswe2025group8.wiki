@@ -2,8 +2,10 @@
 - Issue [#768](https://github.com/bounswe/bounswe2025group8/issues/768)
 
 ### Assigned Issues
-  - Issue [#715](https://github.com/bounswe/bounswe2025group8/issues/715)
-  - Issue [#715](https://github.com/bounswe/bounswe2025group8/issues/715)
+  - Issue [#727](https://github.com/bounswe/bounswe2025group8/issues/727) - Implement user following feature
+  - Issue [#730](https://github.com/bounswe/bounswe2025group8/issues/730) - Turkish language support to mobile
+  - Issue [#778](https://github.com/bounswe/bounswe2025group8/issues/778) - Implement badge to mobile
+  - Issue [#790](https://github.com/bounswe/bounswe2025group8/issues/790) - Weekly effort
 
 ### Created Issues
   - Issue [#715](https://github.com/bounswe/bounswe2025group8/issues/715)
