@@ -2,7 +2,7 @@
 - Issue https://github.com/bounswe/bounswe2025group8/issues/768[#768]
 
 ### Pull Requests
-- PR
+- PR https://github.com/bounswe/bounswe2025group8/pull/805[#805]
 
 ### Assigned Issues
 - Issue https://github.com/bounswe/bounswe2025group8/issues/691[#691], https://github.com/bounswe/bounswe2025group8/issues/756[#756], https://github.com/bounswe/bounswe2025group8/issues/774[#774], https://github.com/bounswe/bounswe2025group8/issues/775[#775], https://github.com/bounswe/bounswe2025group8/issues/778[#778]
