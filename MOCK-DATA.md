@@ -1,35 +1,6 @@
 # 📋 Ekip Üyeleri Task Dağılımı ve Detayları
 
-**Toplam:** 44 task, 33 kullanıcı, 11 ekip üyesi  
-**Not:** Her ekip üyesi önce kendi kullanıcılarını oluşturacak, sonra taskları girecek.
-
----
-
 ## 1️⃣ ABDULLAH (4 Türkçe Task)
-
-### Oluşturulacak Kullanıcılar:
-1. **Username:** `ahmet_yilmaz`
-   - Email: ahmet.yilmaz@example.com
-   - İsim: Ahmet
-   - Soyisim: Yılmaz
-   - Telefon: 5551234001
-   - Şifre: Test123!
-
-2. **Username:** `zeynep_kaya`
-   - Email: zeynep.kaya@example.com
-   - İsim: Zeynep
-   - Soyisim: Kaya
-   - Telefon: 5551234002
-   - Şifre: Test123!
-
-3. **Username:** `mehmet_demir`
-   - Email: mehmet.demir@example.com
-   - İsim: Mehmet
-   - Soyisim: Demir
-   - Telefon: 5551234003
-   - Şifre: Test123!
-
-### Oluşturulacak Tasklar:
 
 #### Task 1: Market Alışverişi
 - **Title:** Market alışverişi yardımı
@@ -75,29 +46,7 @@
 
 ## 2️⃣ AHMET EREN (4 Karışık Task - TR/EN)
 
-### Oluşturulacak Kullanıcılar:
-1. **Username:** `eren_smith`
-   - Email: eren.smith@example.com
-   - İsim: Eren
-   - Soyisim: Smith
-   - Telefon: 5551234004
-   - Şifre: Test123!
 
-2. **Username:** `ayse_johnson`
-   - Email: ayse.johnson@example.com
-   - İsim: Ayşe
-   - Soyisim: Johnson
-   - Telefon: 5551234005
-   - Şifre: Test123!
-
-3. **Username:** `can_williams`
-   - Email: can.williams@example.com
-   - İsim: Can
-   - Soyisim: Williams
-   - Telefon: 5551234006
-   - Şifre: Test123!
-
-### Oluşturulacak Tasklar:
 
 #### Task 1: İngilizce Özel Ders (Türkçe)
 - **Title:** İngilizce özel ders
@@ -143,29 +92,6 @@
 
 ## 3️⃣ ALI (4 Türkçe Task)
 
-### Oluşturulacak Kullanıcılar:
-1. **Username:** `ali_celik`
-   - Email: ali.celik@example.com
-   - İsim: Ali
-   - Soyisim: Çelik
-   - Telefon: 5551234007
-   - Şifre: Test123!
-
-2. **Username:** `fatma_sahin`
-   - Email: fatma.sahin@example.com
-   - İsim: Fatma
-   - Soyisim: Şahin
-   - Telefon: 5551234008
-   - Şifre: Test123!
-
-3. **Username:** `mustafa_yildirim`
-   - Email: mustafa.yildirim@example.com
-   - İsim: Mustafa
-   - Soyisim: Yıldırım
-   - Telefon: 5551234009
-   - Şifre: Test123!
-
-### Oluşturulacak Tasklar:
 
 #### Task 1: Musluk Tamiri
 - **Title:** Musluk tamiri
@@ -211,29 +137,6 @@
 
 ## 4️⃣ ALPEREN (4 English Task)
 
-### Oluşturulacak Kullanıcılar:
-1. **Username:** `alex_brown`
-   - Email: alex.brown@example.com
-   - İsim: Alex
-   - Soyisim: Brown
-   - Telefon: 5551234010
-   - Şifre: Test123!
-
-2. **Username:** `sarah_davis`
-   - Email: sarah.davis@example.com
-   - İsim: Sarah
-   - Soyisim: Davis
-   - Telefon: 5551234011
-   - Şifre: Test123!
-
-3. **Username:** `michael_taylor`
-   - Email: michael.taylor@example.com
-   - İsim: Michael
-   - Soyisim: Taylor
-   - Telefon: 5551234012
-   - Şifre: Test123!
-
-### Oluşturulacak Tasklar:
 
 #### Task 1: Plumbing Repair
 - **Title:** Plumbing repair needed
@@ -279,29 +182,6 @@
 
 ## 5️⃣ BATUHAN (4 Türkçe Task)
 
-### Oluşturulacak Kullanıcılar:
-1. **Username:** `batuhan_arslan`
-   - Email: batuhan.arslan@example.com
-   - İsim: Batuhan
-   - Soyisim: Arslan
-   - Telefon: 5551234013
-   - Şifre: Test123!
-
-2. **Username:** `elif_ozturk`
-   - Email: elif.ozturk@example.com
-   - İsim: Elif
-   - Soyisim: Öztürk
-   - Telefon: 5551234014
-   - Şifre: Test123!
-
-3. **Username:** `kerem_yalcin`
-   - Email: kerem.yalcin@example.com
-   - İsim: Kerem
-   - Soyisim: Yalçın
-   - Telefon: 5551234015
-   - Şifre: Test123!
-
-### Oluşturulacak Tasklar:
 
 #### Task 1: Ev Taşıma
 - **Title:** Ev taşıma yardımı
@@ -347,29 +227,7 @@
 
 ## 6️⃣ EREN (4 Karışık Task - TR/EN)
 
-### Oluşturulacak Kullanıcılar:
-1. **Username:** `eren_anderson`
-   - Email: eren.anderson@example.com
-   - İsim: Eren
-   - Soyisim: Anderson
-   - Telefon: 5551234016
-   - Şifre: Test123!
 
-2. **Username:** `selin_martinez`
-   - Email: selin.martinez@example.com
-   - İsim: Selin
-   - Soyisim: Martinez
-   - Telefon: 5551234017
-   - Şifre: Test123!
-
-3. **Username:** `burak_garcia`
-   - Email: burak.garcia@example.com
-   - İsim: Burak
-   - Soyisim: Garcia
-   - Telefon: 5551234018
-   - Şifre: Test123!
-
-### Oluşturulacak Tasklar:
 
 #### Task 1: Ev Temizliği (Türkçe)
 - **Title:** Ev temizliği
@@ -415,29 +273,6 @@
 
 ## 7️⃣ ERAY (4 English Task)
 
-### Oluşturulacak Kullanıcılar:
-1. **Username:** `john_wilson`
-   - Email: john.wilson@example.com
-   - İsim: John
-   - Soyisim: Wilson
-   - Telefon: 5551234019
-   - Şifre: Test123!
-
-2. **Username:** `emma_moore`
-   - Email: emma.moore@example.com
-   - İsim: Emma
-   - Soyisim: Moore
-   - Telefon: 5551234020
-   - Şifre: Test123!
-
-3. **Username:** `david_martin`
-   - Email: david.martin@example.com
-   - İsim: David
-   - Soyisim: Martin
-   - Telefon: 5551234021
-   - Şifre: Test123!
-
-### Oluşturulacak Tasklar:
 
 #### Task 1: Moving Assistance
 - **Title:** Moving assistance needed
@@ -483,29 +318,6 @@
 
 ## 8️⃣ ERDEM (4 Türkçe Task)
 
-### Oluşturulacak Kullanıcılar:
-1. **Username:** `erdem_koc`
-   - Email: erdem.koc@example.com
-   - İsim: Erdem
-   - Soyisim: Koç
-   - Telefon: 5551234022
-   - Şifre: Test123!
-
-2. **Username:** `merve_aydin`
-   - Email: merve.aydin@example.com
-   - İsim: Merve
-   - Soyisim: Aydın
-   - Telefon: 5551234023
-   - Şifre: Test123!
-
-3. **Username:** `emre_yaman`
-   - Email: emre.yaman@example.com
-   - İsim: Emre
-   - Soyisim: Yaman
-   - Telefon: 5551234024
-   - Şifre: Test123!
-
-### Oluşturulacak Tasklar:
 
 #### Task 1: Klima Bakımı
 - **Title:** Klima bakımı
@@ -551,29 +363,6 @@
 
 ## 9️⃣ MUSA (4 Karışık Task - TR/EN)
 
-### Oluşturulacak Kullanıcılar:
-1. **Username:** `musa_thompson`
-   - Email: musa.thompson@example.com
-   - İsim: Musa
-   - Soyisim: Thompson
-   - Telefon: 5551234025
-   - Şifre: Test123!
-
-2. **Username:** `deniz_white`
-   - Email: deniz.white@example.com
-   - İsim: Deniz
-   - Soyisim: White
-   - Telefon: 5551234026
-   - Şifre: Test123!
-
-3. **Username:** `cem_harris`
-   - Email: cem.harris@example.com
-   - İsim: Cem
-   - Soyisim: Harris
-   - Telefon: 5551234027
-   - Şifre: Test123!
-
-### Oluşturulacak Tasklar:
 
 #### Task 1: Curtain Installation (English)
 - **Title:** Curtain installation help
@@ -619,29 +408,7 @@
 
 ## 🔟 ÜVEYS (4 English Task)
 
-### Oluşturulacak Kullanıcılar:
-1. **Username:** `oliver_clark`
-   - Email: oliver.clark@example.com
-   - İsim: Oliver
-   - Soyisim: Clark
-   - Telefon: 5551234028
-   - Şifre: Test123!
 
-2. **Username:** `sophia_lewis`
-   - Email: sophia.lewis@example.com
-   - İsim: Sophia
-   - Soyisim: Lewis
-   - Telefon: 5551234029
-   - Şifre: Test123!
-
-3. **Username:** `james_walker`
-   - Email: james.walker@example.com
-   - İsim: James
-   - Soyisim: Walker
-   - Telefon: 5551234030
-   - Şifre: Test123!
-
-### Oluşturulacak Tasklar:
 
 #### Task 1: Shopping for Elderly
 - **Title:** Shopping assistance for elderly
@@ -687,29 +454,6 @@
 
 ## 1️⃣1️⃣ YUSUF KAAN (4 Karışık Task - TR/EN)
 
-### Oluşturulacak Kullanıcılar:
-1. **Username:** `yusuf_rodriguez`
-   - Email: yusuf.rodriguez@example.com
-   - İsim: Yusuf
-   - Soyisim: Rodriguez
-   - Telefon: 5551234031
-   - Şifre: Test123!
-
-2. **Username:** `irem_lee`
-   - Email: irem.lee@example.com
-   - İsim: İrem
-   - Soyisim: Lee
-   - Telefon: 5551234032
-   - Şifre: Test123!
-
-3. **Username:** `kaan_hernandez`
-   - Email: kaan.hernandez@example.com
-   - İsim: Kaan
-   - Soyisim: Hernandez
-   - Telefon: 5551234033
-   - Şifre: Test123!
-
-### Oluşturulacak Tasklar:
 
 #### Task 1: Elderly Care (English)
 - **Title:** Elderly care assistance
@@ -751,34 +495,3 @@
 - **Urgency Level:** 1 (Low)
 - **Volunteer Number:** 1
 
----
-
-## 📝 Genel Notlar
-
-### Category Türkçe Karşılıkları:
-- **Grocery Shopping** = Market Alışverişi
-- **Tutoring** = Özel Ders
-- **Home Repair** = Ev Tamiri
-- **Moving Help** = Taşıma Yardımı
-- **House Cleaning** = Ev Temizliği
-- **Other** = Diğer
-
-### Urgency Level:
-- **1** = Düşük (Low)
-- **2** = Normal (Normal)
-- **3** = Acil (Urgent)
-
-### İşlem Adımları:
-1. **Önce kullanıcıları oluştur** (Register sayfasından)
-2. **Sonra taskları gir** (Her kullanıcı için birkaç task)
-3. **Deadline'ları bugünden itibaren hesapla** (örn: 7 gün sonra = bugün + 7)
-4. **Location olarak yukarıdaki İstanbul ilçelerini kullan**
-
-### Önemli:
-- Tüm şifreler: `Test123!`
-- Telefon numaraları benzersiz olmalı (yukardakiler hazır)
-- Email adresleri benzersiz olmalı (yukardakiler hazır)
-- Task deadline'ları gerçekçi olmalı
-- Her task için uygun kategori seçilmeli
-
----
