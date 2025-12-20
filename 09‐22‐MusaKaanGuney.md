@@ -7,5 +7,7 @@
    - **236**: Create the personal weekly report
 - Created Issues: [236](https://github.com/bounswe/bounswe2025group8/issues/236)
 - Contributed PRs: [237](https://github.com/bounswe/bounswe2025group8/pull/237), [239](https://github.com/bounswe/bounswe2025group8/pull/239)
+   - **237**: init: Frontend/development
+   - **239**: Frontend/development
 - Reviewed PRs: [#237](https://github.com/bounswe/bounswe2025group8/pull/237)
 - Attended Meetings: [216](https://github.com/bounswe/bounswe2025group8/issues/216)
