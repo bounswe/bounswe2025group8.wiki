@@ -59,6 +59,432 @@ Even though the team is satisfied with the overall execution of the plans, there
 
 ## 4.3 API Endpoints
 
+### API Documentation Links: 
+
+- [Doc Format](https://neighborhelp.webhop.me/api/docs/)
+- [Redoc-Format](https://neighborhelp.webhop.me/api/redoc/)
+- [Downloadable Schema](https://neighborhelp.webhop.me/api/schema/)
+
+### Sample Usage Scenarios
+
+#### Scenario 1: User Following and Retrieving Tasks from Followed Users *(New after MS2)*
+
+**Endpoint:** `POST /api/users/{id}/follow/` and `GET /api/tasks/followed/`
+
+**Scenario Description:** A user follows another community member and then retrieves all open assistance tasks posted by the users they follow.
+
+##### Step 1: Follow a User
+
+**The Request:**
+```bash
+curl -X POST "https://neighborhelp.webhop.me/api/users/5/follow/" \
+  -H "Authorization: Token abc123def456token789" \
+  -H "Content-Type: application/json"
+```
+
+**The Response:**
+```json
+{
+  "status": "success",
+  "message": "You are now following jane_doe."
+}
+```
+
+##### Step 2: Get Tasks from Followed Users
+
+**The Request:**
+```bash
+curl -X GET "https://neighborhelp.webhop.me/api/tasks/followed/?limit=10" \
+  -H "Authorization: Token abc123def456token789" \
+  -H "Content-Type: application/json"
+```
+
+**The Response:**
+```json
+{
+  "status": "success",
+  "message": "Followed users tasks retrieved successfully",
+  "data": [
+    {
+      "id": 42,
+      "title": "Help with grocery shopping",
+      "description": "Need someone to pick up groceries from the local market",
+      "category": "GROCERY_SHOPPING",
+      "category_display": "Grocery Shopping",
+      "location": "123 Main St, ***",
+      "deadline": "2025-12-25T14:00:00Z",
+      "requirements": "Must have a car",
+      "urgency_level": 3,
+      "volunteer_number": 1,
+      "status": "POSTED",
+      "status_display": "Posted",
+      "is_recurring": false,
+      "creator": {
+        "id": 5,
+        "username": "jane_doe",
+        "name": "Jane",
+        "surname": "Doe",
+        "rating": 4.8,
+        "completed_task_count": 15
+      },
+      "assignee": null,
+      "created_at": "2025-12-19T10:30:00Z",
+      "updated_at": "2025-12-19T10:30:00Z",
+      "primary_photo_url": null
+    },
+    {
+      "id": 38,
+      "title": "Tutoring for high school math",
+      "description": "Looking for someone to help my daughter with calculus",
+      "category": "TUTORING",
+      "category_display": "Tutoring",
+      "location": "456 Oak Ave, ***",
+      "deadline": "2025-12-28T16:00:00Z",
+      "requirements": "Experience in teaching math",
+      "urgency_level": 2,
+      "volunteer_number": 1,
+      "status": "POSTED",
+      "status_display": "Posted",
+      "is_recurring": true,
+      "creator": {
+        "id": 5,
+        "username": "jane_doe",
+        "name": "Jane",
+        "surname": "Doe",
+        "rating": 4.8,
+        "completed_task_count": 15
+      },
+      "assignee": null,
+      "created_at": "2025-12-18T09:15:00Z",
+      "updated_at": "2025-12-18T09:15:00Z",
+      "primary_photo_url": null
+    }
+  ]
+}
+```
+
+---
+
+#### Scenario 2: Complete Task Workflow with Volunteer Selection and Review Submission *(Enhanced after MS2)*
+
+**Endpoints:** `POST /api/tasks/{id}/volunteers/` and `POST /api/tasks/{id}/reviews/`
+
+**Scenario Description:** A task creator selects multiple volunteers from applicants, marks the task as completed, and then submits a detailed review for a volunteer with role-based rating criteria.
+
+##### Step 1: Accept Multiple Volunteers for a Task
+
+**The Request:**
+```bash
+curl -X POST "https://neighborhelp.webhop.me/api/tasks/42/volunteers/" \
+  -H "Authorization: Token abc123def456token789" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "volunteer_ids": [12, 15, 18]
+  }'
+```
+
+**The Response:**
+```json
+{
+  "status": "success",
+  "message": "Successfully updated task volunteers. 3 volunteers assigned.",
+  "data": {
+    "assigned_volunteers": [
+      {
+        "id": 12,
+        "user": {
+          "id": 7,
+          "username": "helpful_neighbor",
+          "name": "John",
+          "surname": "Smith",
+          "rating": 4.9,
+          "completed_task_count": 23
+        },
+        "task": 42,
+        "status": "ACCEPTED",
+        "applied_at": "2025-12-19T11:00:00Z"
+      },
+      {
+        "id": 15,
+        "user": {
+          "id": 9,
+          "username": "community_helper",
+          "name": "Sarah",
+          "surname": "Johnson",
+          "rating": 4.7,
+          "completed_task_count": 12
+        },
+        "task": 42,
+        "status": "ACCEPTED",
+        "applied_at": "2025-12-19T12:30:00Z"
+      },
+      {
+        "id": 18,
+        "user": {
+          "id": 11,
+          "username": "good_samaritan",
+          "name": "Mike",
+          "surname": "Brown",
+          "rating": 4.5,
+          "completed_task_count": 8
+        },
+        "task": 42,
+        "status": "ACCEPTED",
+        "applied_at": "2025-12-19T14:00:00Z"
+      }
+    ],
+    "task_status": "ASSIGNED",
+    "total_assigned": 3
+  }
+}
+```
+
+##### Step 2: Submit Review with Role-Based Ratings (Requester reviewing Volunteer)
+
+**The Request:**
+```bash
+curl -X POST "https://neighborhelp.webhop.me/api/tasks/42/reviews/" \
+  -H "Authorization: Token abc123def456token789" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "reviewee_id": 7,
+    "comment": "John was incredibly helpful and arrived on time. Completed the task perfectly!",
+    "reliability": 5.0,
+    "task_completion": 5.0,
+    "communication_requester_to_volunteer": 4.5,
+    "safety_and_respect": 5.0
+  }'
+```
+
+**The Response:**
+```json
+{
+  "status": "success",
+  "message": "Review submitted successfully.",
+  "data": {
+    "id": 156,
+    "score": 4.875,
+    "comment": "John was incredibly helpful and arrived on time. Completed the task perfectly!",
+    "timestamp": "2025-12-20T10:30:00Z",
+    "reviewer": {
+      "id": 3,
+      "username": "task_creator",
+      "name": "Alice",
+      "surname": "Williams",
+      "rating": 4.6,
+      "completed_task_count": 5
+    },
+    "reviewee": {
+      "id": 7,
+      "username": "helpful_neighbor",
+      "name": "John",
+      "surname": "Smith",
+      "rating": 4.9,
+      "completed_task_count": 24
+    },
+    "task": 42,
+    "accuracy_of_request": null,
+    "communication_volunteer_to_requester": null,
+    "safety_and_preparedness": null,
+    "reliability": 5.0,
+    "task_completion": 5.0,
+    "communication_requester_to_volunteer": 4.5,
+    "safety_and_respect": 5.0,
+    "is_volunteer_to_requester": false,
+    "is_requester_to_volunteer": true
+  }
+}
+```
+
+---
+
+#### Scenario 3: Admin Workflow - Report Management and User Moderation *(New after MS2)*
+
+**Endpoints:** `GET /api/admin/reports/`, `GET /api/admin/users/{id}/`, and `POST /api/admin/users/{id}/ban/`
+
+**Scenario Description:** An administrator reviews all pending reports, investigates a specific reported user's profile and history, and then bans the user for violating community guidelines.
+
+##### Step 1: Get All Reports with Statistics
+
+**The Request:**
+```bash
+curl -X GET "https://neighborhelp.webhop.me/api/admin/reports/?type=all&status=PENDING" \
+  -H "Authorization: Token admin_token_xyz789" \
+  -H "Content-Type: application/json"
+```
+
+**The Response:**
+```json
+{
+  "status": "success",
+  "data": {
+    "task_reports": {
+      "reports": [
+        {
+          "id": 23,
+          "reporter": {
+            "id": 12,
+            "username": "concerned_user"
+          },
+          "task": {
+            "id": 89,
+            "title": "Suspicious task posting"
+          },
+          "report_type": "SPAM",
+          "description": "This task appears to be a scam asking for personal information",
+          "status": "PENDING",
+          "created_at": "2025-12-19T08:00:00Z"
+        }
+      ],
+      "pagination": {
+        "current_page": 1,
+        "total_pages": 1,
+        "total_items": 1,
+        "items_per_page": 20
+      }
+    },
+    "user_reports": {
+      "reports": [
+        {
+          "id": 45,
+          "reporter": {
+            "id": 8,
+            "username": "trustworthy_member"
+          },
+          "reported_user": {
+            "id": 25,
+            "username": "suspicious_user"
+          },
+          "report_type": "HARASSMENT",
+          "description": "This user sent inappropriate messages after completing a task",
+          "status": "PENDING",
+          "created_at": "2025-12-18T15:30:00Z"
+        },
+        {
+          "id": 47,
+          "reporter": {
+            "id": 14,
+            "username": "another_member"
+          },
+          "reported_user": {
+            "id": 25,
+            "username": "suspicious_user"
+          },
+          "report_type": "SCAM",
+          "description": "User asked for payment outside the platform",
+          "status": "PENDING",
+          "created_at": "2025-12-19T09:45:00Z"
+        }
+      ],
+      "pagination": {
+        "current_page": 1,
+        "total_pages": 1,
+        "total_items": 2,
+        "items_per_page": 20
+      }
+    },
+    "statistics": {
+      "total_task_reports": 15,
+      "pending_task_reports": 1,
+      "total_user_reports": 28,
+      "pending_user_reports": 2
+    }
+  }
+}
+```
+
+##### Step 2: Get Detailed User Information for Investigation
+
+**The Request:**
+```bash
+curl -X GET "https://neighborhelp.webhop.me/api/admin/users/25/" \
+  -H "Authorization: Token admin_token_xyz789" \
+  -H "Content-Type: application/json"
+```
+
+**The Response:**
+```json
+{
+  "status": "success",
+  "data": {
+    "user_id": 25,
+    "username": "suspicious_user",
+    "email": "suspicious@example.com",
+    "name": "John",
+    "surname": "Fake",
+    "phone_number": "+90 555 000 0000",
+    "location": "Unknown Location",
+    "rating": 2.1,
+    "completed_task_count": 3,
+    "status": "active",
+    "user_reports": [
+      {
+        "id": 45,
+        "reporter": {
+          "id": 8,
+          "username": "trustworthy_member"
+        },
+        "report_type": "HARASSMENT",
+        "description": "This user sent inappropriate messages after completing a task",
+        "status": "PENDING",
+        "created_at": "2025-12-18T15:30:00Z"
+      },
+      {
+        "id": 47,
+        "reporter": {
+          "id": 14,
+          "username": "another_member"
+        },
+        "report_type": "SCAM",
+        "description": "User asked for payment outside the platform",
+        "status": "PENDING",
+        "created_at": "2025-12-19T09:45:00Z"
+      }
+    ],
+    "user_reports_count": 2,
+    "task_reports_count": 1,
+    "flagged_tasks": [
+      {
+        "task_id": 89,
+        "task_title": "Suspicious task posting",
+        "created_at": "2025-12-17T12:00:00Z",
+        "report_type": "SPAM",
+        "report_description": "This task appears to be a scam asking for personal information"
+      }
+    ]
+  }
+}
+```
+
+##### Step 3: Ban the User
+
+**The Request:**
+```bash
+curl -X POST "https://neighborhelp.webhop.me/api/admin/users/25/ban/" \
+  -H "Authorization: Token admin_token_xyz789" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "reason": "Multiple reports of harassment and scam attempts. User violated community guidelines by requesting off-platform payments and sending inappropriate messages."
+  }'
+```
+
+**The Response:**
+```json
+{
+  "status": "success",
+  "message": "User banned successfully.",
+  "data": {
+    "user_id": 25,
+    "username": "suspicious_user",
+    "new_status": "banned",
+    "banned_at": "2025-12-20T11:15:00Z",
+    "reason": "Multiple reports of harassment and scam attempts. User violated community guidelines by requesting off-platform payments and sending inappropriate messages.",
+    "reports_resolved": 2
+  }
+}
+```
+
+
 ## 4.4 User Interface / User Experience
 ### Artifacts
 #### Link to Frontend Code: [Frontend Code](https://github.com/bounswe/bounswe2025group8/tree/main/app/frontend)  - [Mobile Code](https://github.com/bounswe/bounswe2025group8/tree/main/app/mobile)
