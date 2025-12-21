@@ -57,6 +57,100 @@ Even though the team is satisfied with the overall execution of the plans, there
 
 ## 4.2 Status of Requirements
 
+### Completed
+- **1. Functional Requirements**
+  - **1.1 User Requirements**
+    - 1.1.1 **Registration/Login**
+      - 1.1.1.1, 1.1.1.2, 1.1.1.5, 1.1.1.6, 1.1.1.8
+    - 1.1.2 **Guest User**
+      - 1.1.2.1, 1.1.2.2, 1.1.2.4
+    - 1.1.3 **Registered User**
+      - 1.1.3.1, 1.1.3.2, 1.1.3.3, 1.1.3.4, 1.1.3.5, 1.1.3.6, 1.1.3.7, 1.1.3.8, 1.1.3.9, 1.1.3.10
+    - 1.1.4 **Administrator**
+      - 1.1.4.1, 1.1.4.2, 1.1.4.3, 1.1.4.4
+    - 1.1.5 **Registered User Interactions**
+      - 1.1.5.2, 1.1.5.3
+    - 1.1.6 **Personal Page**
+      -  1.1.6.1, 1.1.6.2, 1.1.6.3 ,1.1.6.4
+    - 1.1.7 **Feed**
+      -  1.1.7.2
+    - 1.1.8 **Task Creation & Management**
+      - 1.1.8.1, 1.1.8.2, 1.1.8.3, 1.1.8.4, 1.1.8.5, 1.1.8.8, 1.1.8.9, 1.1.8.11, 1.1.8.12
+    - 1.1.9 **Task Assignment & Completion**
+      - 1.1.9.1, 1.1.9.2, 1.1.9.3, 1.1.9.4, 1.1.9.5, 1.1.9.6 1.1.9.7
+  - **1.2 System Requirements**
+    - 1.2.1 **Communication & Notifications**
+      - 1.2.1.1, 1.2.1.3, 1.2.1.4, 1.2.1.5, 1.2.1.7, 1.2.1.8
+    - 1.2.2 **Search**
+      - 1.2.2.1, 1.2.2.2, 1.2.2.5, 1.2.2.7
+    - 1.2.4 **Review & Rating System**
+      - 1.2.4.1, 1.2.4.3, 1.2.4.4 1.2.4.5, 1.2.4.7 1.2.4.8
+    - 1.2.5 **Admin & Moderation Features**
+      - 1.2.5.2, 1.2.5.3, 1.2.5.5, 1.2.5.6
+    - 1.2.6 **Payments & Monetization**
+      - 1.2.6.1
+    - 1.2.7 **Bookmarking**
+      - 1.2.7.6
+- **2. Non-Functional Requirements**
+  - **2.3 Privacy and Security**
+    - 2.3.1, 2.3.2, 2.3.3, 2.3.4, 2.3.5
+  - **2.4 UI/UX**
+    - 2.4.1, 2.4.2, 2.4.3, 2.4.4
+
+### In Progress
+- **1. Functional Requirements**
+  - **1.1 User Requirements**
+    - 1.1.1 **Registration/Login**
+      - 1.1.1.10
+    - 1.1.2 **Guest User**
+      - 1.1.2.3
+    - 1.1.7 **Feed**
+      - 1.1.7.4
+- **2. Non-Functional Requirements**
+  - **2.2 Accessibility/Availability**
+    - 2.2.1
+
+### Not Started
+- **1. Functional Requirements**
+  - **1.1 User Requirements**
+    - 1.1.1 **Registration/Login**
+      - 1.1.1.3, 1.1.1.4, 1.1.1.7, 1.1.1.9
+    - 1.1.3 **Registered User**
+      - 1.1.3.11
+    - 1.1.4 **Administrator**
+      - 1.1.4.5
+    - 1.1.5 **Registered User Interactions**
+      - 1.1.5.1, 1.1.5.4, 1.1.5.5, 1.1.5.6
+    - 1.1.6 **Personal Page**
+      - 1.1.6.5
+    - 1.1.7 **Feed**
+      - 1.1.7.1, 1.1.7.3, 1.1.7.5
+    - 1.1.8 **Task Creation & Management**
+      - 1.1.8.6, 1.1.8.7, 1.1.8.10
+    - 1.1.9 **Task Assignment & Completion**
+      - 1.1.9.8
+  - **1.2 System Requirements**
+    - 1.2.1 **Communication & Notifications**
+      - 1.2.1.2, 1.2.1.6
+    - 1.2.2 **Search**
+      - 1.2.2.3, 1.2.2.4, 1.2.2.6, 1.2.2.8
+    - 1.2.3 **Labels**
+      - 1.2.3.1, 1.2.3.2, 1.2.3.3
+    - 1.2.4 **Review & Rating System**
+      - 1.2.4.2, 1.2.4.6
+    - 1.2.5 **Admin & Moderation Features**
+      - 1.2.5.1, 1.2.5.4
+    - 1.2.6 **Payments & Monetization**
+      - 1.2.6.2, 1.2.6.3, 1.2.6.4
+    - 1.2.7 **Bookmarking**
+      - 1.2.7.1, 1.2.7.2, 1.2.7.3, 1.2.7.4, 1.2.7.5
+- **2. Non-Functional Requirements**
+  - **2.1 Performance and Scalability**
+    - 2.1.1, 2.1.2, 2.1.3
+  - **2.2 Accessibility/Availability**
+    - 2.2.2, 2.2.3
+
+
 ## 4.3 API Endpoints
 
 ### API Documentation Links: 
