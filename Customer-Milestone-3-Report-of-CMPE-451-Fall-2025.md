@@ -335,6 +335,100 @@ export default function Settings() {
 
 ## 4.6 Testing & Quality Assurance
 
+### Test Execution Reports
+
+| Component | HTML Report (Human Readable) | XML Report (Machine Readable) |
+| :--- | :--- | :--- |
+| **Backend API** | [Link to HTML Report](https://github.com/bounswe/bounswe2025group8/blob/main/reports/backend/unit-tests/report.html) | [Link to XML](https://github.com/bounswe/bounswe2025group8/blob/main/reports/backend/unit-tests/report.xml) |
+| **Web App** | [Unit Test Report (HTML)](https://github.com/bounswe/bounswe2025group8/blob/main/reports/web/unit-tests/html/index.html) / [E2E Selenium Report (HTML)](https://github.com/bounswe/bounswe2025group8/blob/main/reports/web/E2E/selenium_report.html) | [Unit XML](https://github.com/bounswe/bounswe2025group8/blob/main/reports/web/unit-tests/junit.xml) / [Selenium XML](https://github.com/bounswe/bounswe2025group8/blob/main/reports/web/E2E/selenium_report.xml) |
+| **Mobile App** | [Unit Test Report (HTML)](https://github.com/bounswe/bounswe2025group8/blob/main/reports/mobile/unit-tests/html/index.html) / [E2E Detox Report (HTML)](https://github.com/bounswe/bounswe2025group8/blob/main/reports/mobile/E2E/e2e_report.html) | [Unit XML](https://github.com/bounswe/bounswe2025group8/blob/main/reports/mobile/unit-tests/junit.xml) / [E2E XML](https://github.com/bounswe/bounswe2025group8/blob/main/reports/mobile/E2E/e2e_junit.xml) |
+
+---
+
+**⚠️ Important: How to View the Backend API Unit Test Report**
+
+1. Open your terminal or command prompt
+2. Navigate to the report folder:
+   ```bash
+   cd reports/backend/unit-tests
+   python -m http.server 8002 --bind 127.0.0.1
+   ```
+3. Open your browser and go to: http://127.0.0.1:8002/report.html
+
+**⚠️ Important: How to View the Web App Unit Test Report**
+
+The Vitest HTML report uses modern JavaScript modules. For security reasons, browsers block these features if you try to open the file directly (via `file://`). You must view the report using a local web server.
+
+**Method 1: Using Python**
+1. Open your terminal or command prompt.
+2. Navigate to the folder containing the [index.html](https://github.com/bounswe/bounswe2025group8/blob/main/reports/web/unit-tests/html/index.html) report.
+3. Run the command: `python -m http.server`
+4. Open your web browser and go to: [http://localhost:8000](http://localhost:8000)
+
+**Method 2: Using VS Code "Live Server"**
+1. Open the report folder in VS Code.
+2. Right-click the [index.html](https://github.com/bounswe/bounswe2025group8/blob/main/reports/web/unit-tests/html/index.html) file.
+3. Select **"Open with Live Server"** (requires the _Live Server_ extension).
+
+**⚠️ Important: How to View the Mobile App Unit Test Report**
+
+The Jest HTML report can be viewed directly in your browser or via a local server:
+
+**Method 1: Direct File Opening**
+1. Navigate to `reports/mobile/unit-tests/html/`
+2. Open `index.html` directly in your browser
+
+**Method 2: Using Python**
+1. Open your terminal or command prompt.
+2. Navigate to the report folder:
+   ```bash
+   cd reports/mobile/unit-tests/html
+   python -m http.server 8003
+   ```
+3. Open your web browser and go to: [http://localhost:8003](http://localhost:8003)
+
+---
+
+### New Test Evidence
+
+Below are the direct links to the source code for the new tests implemented for this milestone:
+
+* **Integration Tests:** [Link to related folder in GitHub](https://github.com/bounswe/bounswe2025group8/tree/main/app/backend/core/tests)
+* **End-to-end (E2E) Tests:**
+    * [Web: Selenium Python scripts](https://github.com/bounswe/bounswe2025group8/tree/main/app/frontend/tests)
+    * [Mobile: Detox E2E tests](https://github.com/bounswe/bounswe2025group8/tree/main/app/mobile/e2e)
+    * *Note (Web):* The E2E tests were written for milestone 2 and no new ones were written during the preparation for milestone 3.
+* **UI/UX Tests:**
+    * [Web: Unit tests](https://github.com/bounswe/bounswe2025group8/tree/main/app/frontend/src/test)
+    * [Mobile: Unit tests](https://github.com/bounswe/bounswe2025group8/tree/main/app/mobile/__tests__)
+
+---
+
+### Impact Analysis
+
+* **Coverage:** Our testing strategy for Milestone 3 prioritized the validation of newly introduced features and high-traffic UI components that form the backbone of user interactions.
+    - **Web - New Milestone 3 Features:** The `LanguageSwitcher` component and `Badge` system—both critical additions for this release—achieved comprehensive test coverage, ensuring these features are fully validated and reliable for production deployment.
+    - **Web - Core User Interface Components:** High-traffic components such as `UserCard` and `CategoryCard` received extensive test coverage to prevent regressions in the primary user experience.
+    - **Mobile - Unit Tests:** 16 new unit test files were added covering API utilities, component logic, state management, navigation helpers, and data validation functions. 999 total tests with 98.8% pass rate.
+    - **Mobile - E2E Tests:** 10 comprehensive Detox test suites covering all critical user flows: login, registration, request creation, volunteering, filtering, location display, authentication enforcement, error handling, data persistence, and performance (76/76 tests passing).
+
+    **Note on Coverage Report:** To generate and view the latest coverage metrics locally, please run:
+    ```bash
+    # Web
+    npm run test:coverage   # from app/frontend
+
+    # Mobile
+    npx jest --coverage     # from app/mobile
+    ```
+
+* **Bug Detection:**
+    1. **Web - Component Stability (Vitest):** Unit tests for `RequestCard` detected a potential crash when the API returned a `null` image URL. The test `handles request without image gracefully` forced us to implement a fallback state, ensuring the UI remains stable even with incomplete data.
+    2. **Web - State Persistence (Selenium):** The `test_05_filter_persistence` script revealed that category filters were being lost when a user refreshed the page. We resolved this by syncing the filter state with the URL query parameters.
+    3. **Mobile - Navigation Flow (Detox):** E2E performance tests identified that certain screens (profile, create request, search) do not have tab bars, requiring navigation test logic adjustments to only cycle through screens with consistent tab bar presence.
+    4. **Mobile - API Response Handling (Jest):** Unit tests for API functions revealed edge cases in response normalization where missing or malformed task data could cause UI crashes. Validation functions were added to handle incomplete API responses gracefully.
+
+* **Readiness:** The 1.0.0 release is validated as Production Ready across all platforms. We have secured all essential user workflows—including Registration, Login, and Request Creation—through rigorous End-to-End automation (Selenium for Web, Detox for Mobile), while simultaneously isolating complex interactive features with comprehensive unit tests to prevent logic regressions. The mobile app achieved 100% E2E test pass rate across 76 tests covering all critical user journeys. This targeted validation confirms that the application's core functionality is robust, stable, and fully prepared for deployment.
+
 ## 5. Individual Contributions
 ### Yusuf Kaan Akçay (Backend Team)
 
