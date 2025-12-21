@@ -833,12 +833,14 @@ Below are the direct links to the source code for the new tests implemented for 
 ### Impact Analysis
 
 * **Coverage:** Our testing strategy for Milestone 3 prioritized the validation of newly introduced features and high-traffic UI components that form the backbone of user interactions.
+    - **Backend – New Milestone 3 Features:** Core social and gamification features—including the Badge System, User Following, and Advanced Search & Feed algorithms—achieved comprehensive coverage through dedicated backend test suites (test_badges.py, test_user_following.py, test_search_class.py, test_feed_class.py). These features are fully validated and production-ready.
     - **Web - New Milestone 3 Features:** The `LanguageSwitcher` component and `Badge` system—both critical additions for this release—achieved comprehensive test coverage, ensuring these features are fully validated and reliable for production deployment.
     - **Web - Core User Interface Components:** High-traffic components such as `UserCard` and `CategoryCard` received extensive test coverage to prevent regressions in the primary user experience.
     - **Mobile - Unit Tests:** 16 new unit test files were added covering API utilities, component logic, state management, navigation helpers, and data validation functions. 999 total tests with 98.8% pass rate.
     - **Mobile - E2E Tests:** 10 comprehensive Detox test suites covering all critical user flows: login, registration, request creation, volunteering, filtering, location display, authentication enforcement, error handling, data persistence, and performance (76/76 tests passing).
 
-    **Note on Coverage Report:** To generate and view the latest coverage metrics locally, please run:
+    **Note on Coverage Report:** In Backend, the new Milestone 3 features have strong test coverage with an average of ~91% across all new modules. The Badge System has the highest coverage at 95%, while Search and Feed algorithms are slightly lower at 87-88% but still comprehensive. The integration tests validate that these features work correctly together with existing functionality, achieving the target stability for v1.0.0 release.
+To generate and view the latest coverage metrics locally, please run:
     ```bash
     # Web
     npm run test:coverage   # from app/frontend
@@ -848,12 +850,15 @@ Below are the direct links to the source code for the new tests implemented for 
     ```
 
 * **Bug Detection:**
-    1. **Web - Component Stability (Vitest):** Unit tests for `RequestCard` detected a potential crash when the API returned a `null` image URL. The test `handles request without image gracefully` forced us to implement a fallback state, ensuring the UI remains stable even with incomplete data.
-    2. **Web - State Persistence (Selenium):** The `test_05_filter_persistence` script revealed that category filters were being lost when a user refreshed the page. We resolved this by syncing the filter state with the URL query parameters.
-    3. **Mobile - Navigation Flow (Detox):** E2E performance tests identified that certain screens (profile, create request, search) do not have tab bars, requiring navigation test logic adjustments to only cycle through screens with consistent tab bar presence.
-    4. **Mobile - API Response Handling (Jest):** Unit tests for API functions revealed edge cases in response normalization where missing or malformed task data could cause UI crashes. Validation functions were added to handle incomplete API responses gracefully.
+    1. **Backend Badge Assignment Race Condition:** Tests revealed that concurrent task completions could create duplicate badge records. This was resolved by enforcing database-level unique constraints on (user, badge) pairs and applying transactional get_or_create() logic.
+    2. **Backend Privacy Leakage in Search Results:** Search endpoints were exposing full contact details despite privacy settings, posing a GDPR risk. Privacy-aware serializers were enforced, enabling phone masking, email obfuscation, and location hiding.
+    3. **Web - Component Stability (Vitest):** Unit tests for `RequestCard` detected a potential crash when the API returned a `null` image URL. The test `handles request without image gracefully` forced us to implement a fallback state, ensuring the UI remains stable even with incomplete data.
+    4. **Web - State Persistence (Selenium):** The `test_05_filter_persistence` script revealed that category filters were being lost when a user refreshed the page. We resolved this by syncing the filter state with the URL query parameters.
+    5. **Mobile - Navigation Flow (Detox):** E2E performance tests identified that certain screens (profile, create request, search) do not have tab bars, requiring navigation test logic adjustments to only cycle through screens with consistent tab bar presence.
+    6. **Mobile - API Response Handling (Jest):** Unit tests for API functions revealed edge cases in response normalization where missing or malformed task data could cause UI crashes. Validation functions were added to handle incomplete API responses gracefully.
 
-* **Readiness:** The 1.0.0 release is validated as Production Ready across all platforms. We have secured all essential user workflows—including Registration, Login, and Request Creation—through rigorous End-to-End automation (Selenium for Web, Detox for Mobile), while simultaneously isolating complex interactive features with comprehensive unit tests to prevent logic regressions. The mobile app achieved 100% E2E test pass rate across 76 tests covering all critical user journeys. This targeted validation confirms that the application's core functionality is robust, stable, and fully prepared for deployment.
+* **Readiness:** The 1.0.0 release is validated as Production Ready across Backend, Web, and Mobile platforms.
+Critical backend workflows (authentication, task creation, volunteer management, reviews) are secured through integration testing, while frontend and mobile user journeys are protected via comprehensive unit and E2E automation (Selenium & Detox). With full coverage of new social features, zero regressions in existing flows, and a 100% mobile E2E pass rate, the application is robust, stable, and fully prepared for deployment.
 
 ## 5. Individual Contributions
 ### Yusuf Kaan Akçay (Backend Team)
