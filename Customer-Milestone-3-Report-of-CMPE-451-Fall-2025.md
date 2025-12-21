@@ -54,3 +54,710 @@ Even though the team is satisfied with the overall execution of the plans, there
 | **Ali Sonmez** | Planned and executed the process between milestones for the team. Implemented web features across all three milestones, including Login/Register, Post Assistance, Profile Page, Mark a Request as Complete, Request Search, Reporting, Admin, and User Search. Developed E2E Selenium test suites for creating a request. Fixed bugs related to request creating, volunteering, filtering using categories, and notifications. Integrated frontend with backend APIs for notifications, badges, reporting, and admin actions. Contributed to project documentation. Reviewed large-scale frontend pull requests, ensuring code quality and consistency across the team. | **PRs:** [PR #662](https://github.com/bounswe/bounswe2025group8/pull/662) (Admin Page), [PR #661](https://github.com/bounswe/bounswe2025group8/pull/661) (Report), [PR #581](https://github.com/bounswe/bounswe2025group8/pull/581) (Create Request E2E Tests), [PR #455 ](https://github.com/bounswe/bounswe2025group8/pull/455) (Mark as Complete), [PR #332 ](https://github.com/bounswe/bounswe2025group8/pull/332) (User Profiles)<br><br>**Issues:** [Issue #777](https://github.com/bounswe/bounswe2025group8/issues/777) (Badge system), [Issue #726](https://github.com/bounswe/bounswe2025group8/issues/726) (User Following), [Issue #721](https://github.com/bounswe/bounswe2025group8/issues/721) (Improvements on Comments), [Issue #674](https://github.com/bounswe/bounswe2025group8/issues/674) (Milestone 2 Report), [Issue #564](https://github.com/bounswe/bounswe2025group8/issues/564) (Implement E2E Tests), [Issue #516](https://github.com/bounswe/bounswe2025group8/issues/516) (Admin), [Issue #499](https://github.com/bounswe/bounswe2025group8/issues/499) (Location-Based Filterin), [Issue #471](https://github.com/bounswe/bounswe2025group8/issues/471) (Rate & Review), [Issue #437](https://github.com/bounswe/bounswe2025group8/issues/437) (Update Milestone Deliverables), [Issue #287](https://github.com/bounswe/bounswe2025group8/issues/287) (Update Milestone Deliverables and the Overall Plan)<br><br>_Only the major PRs and issues are shown here. To see further, please, refer to my weekly reports._ |
 | **Hayrettin Eren Yildiz** | Implemented key mobile features and improvements, including Turkish system-language support, accessibility for blind users, dark mode and high-contrast mode, and report-to-admin functionality. Contributed to core user flows such as login/register, home page, volunteering, and profile navigation (including opening profiles from posts), and resolved multiple mobile bugs affecting reviews and request details. Also contributed to mobile testing infrastructure and supported project documentation and UX assessment tasks. | **PRs:** [PR #744](https://github.com/bounswe/bounswe2025group8/pull/744) (Turkish system-language support), [PR #719](https://github.com/bounswe/bounswe2025group8/pull/719) (Report-to-admin feature), [PR #665](https://github.com/bounswe/bounswe2025group8/pull/665) (Mobile test setup), [PR #607](https://github.com/bounswe/bounswe2025group8/pull/607) (Accessibility for blind users), [PR #538](https://github.com/bounswe/bounswe2025group8/pull/538) (Dark mode & high-contrast mode), [PR #411 ](https://github.com/bounswe/bounswe2025group8/pull/346) (Implement selecting volunteer logic), [PR #346](https://github.com/bounswe/bounswe2025group8/pull/346) (Clickable profiles & volunteering from posts). **Issues:** [Issue #836](https://github.com/bounswe/bounswe2025group8/issues/836) (Milestone 3 report Utilized Standards), [Issue #730](https://github.com/bounswe/bounswe2025group8/issues/730) (Turkish language support), [Issue #720](https://github.com/bounswe/bounswe2025group8/issues/720) (Report-to-admin feature), [Issue #715](https://github.com/bounswe/bounswe2025group8/issues/715) (User Experience Assessment – Lab 8), [Issue #684](https://github.com/bounswe/bounswe2025group8/issues/684) (Milestone 2 individual contribution), [Issue #601](https://github.com/bounswe/bounswe2025group8/issues/601) (Accessibility features for blind users), [Issue #566](https://github.com/bounswe/bounswe2025group8/issues/566) (Meeting-8 agenda), [Issue #563](https://github.com/bounswe/bounswe2025group8/issues/563) (Lab Report 6), [Issue #509](https://github.com/bounswe/bounswe2025group8/issues/509) (Dark mode & high-contrast), [Issue #500](https://github.com/bounswe/bounswe2025group8/issues/500) (Location-based filtering), [Issue #490](https://github.com/bounswe/bounswe2025group8/issues/490) (Lab 5 MVP planning report), [Issue #447](https://github.com/bounswe/bounswe2025group8/issues/447) (Mark post as complete), [Issue #391](https://github.com/bounswe/bounswe2025group8/issues/391) (Bug fixes), [Issue #352](https://github.com/bounswe/bounswe2025group8/issues/352), [Issue #351](https://github.com/bounswe/bounswe2025group8/issues/351), [Issue #305](https://github.com/bounswe/bounswe2025group8/issues/305) (Visiting profiles), [Issue #295](https://github.com/bounswe/bounswe2025group8/issues/295) (Volunteer a task), [Issue #262](https://github.com/bounswe/bounswe2025group8/issues/262) (Post assistance feature), [Issue #259](https://github.com/bounswe/bounswe2025group8/issues/259) (Home page), [Issue #244](https://github.com/bounswe/bounswe2025group8/issues/244) (Login & register) |
 | **Eray Yüklü** | Contributed extensively to backend development and deployment infrastructure across all three milestones. In the final weeks, implemented badge achievement system with automated notifications, admin warning system for user moderation, and activated comment notifications. Developed comprehensive mock data generation system for demo environments and managed infrastructure migration from GCP to Azure. Implemented user following system with complete backend infrastructure including follow/unfollow endpoints and followed users' task retrieval. Created user search functionality backend and implemented privacy controls by masking sensitive user data in API responses. Fixed critical deployment bugs including Caddyfile routing issues and domain-specific image fetching problems. Handled banned user display logic and prepared API documentation for multiple features. Developed admin user functionality with authentication system. Prepared Lab 8 acceptance test planning and Lab 9 demo data strategy. Added missing backend tests to improve coverage and served as meeting note-taker to maintain team alignment. Managed multiple deployment cycles and resolved production environment issues throughout the milestone. | [PR #820](https://github.com/bounswe/bounswe2025group8/pull/820), [Issue #819](https://github.com/bounswe/bounswe2025group8/issues/819) (Admin Warnings System), [PR #786](https://github.com/bounswe/bounswe2025group8/pull/786), [Issue #785](https://github.com/bounswe/bounswe2025group8/issues/785) (Badge Achievement Notifications), [PR #818](https://github.com/bounswe/bounswe2025group8/pull/818), [Issue #817](https://github.com/bounswe/bounswe2025group8/issues/817) (Comment Notifications), [PR #772](https://github.com/bounswe/bounswe2025group8/pull/772), [Issue #776](https://github.com/bounswe/bounswe2025group8/issues/776) (Badge System Backend), [Issue #842](https://github.com/bounswe/bounswe2025group8/issues/842) (Azure Migration), [PR #759](https://github.com/bounswe/bounswe2025group8/pull/759), [Issue #758](https://github.com/bounswe/bounswe2025group8/issues/758) (Mock Data Generation), [PR #738](https://github.com/bounswe/bounswe2025group8/pull/738), [Issue #735](https://github.com/bounswe/bounswe2025group8/issues/735) (User Following System), [PR #771](https://github.com/bounswe/bounswe2025group8/pull/771), [Issue #770](https://github.com/bounswe/bounswe2025group8/issues/770) (Followed Users' Tasks Endpoint), [PR #736](https://github.com/bounswe/bounswe2025group8/pull/736), [Issue #734](https://github.com/bounswe/bounswe2025group8/issues/734) (User Search Backend), [PR #733](https://github.com/bounswe/bounswe2025group8/pull/733), [Issue #703](https://github.com/bounswe/bounswe2025group8/issues/703) (Privacy Controls), [PR #724](https://github.com/bounswe/bounswe2025group8/pull/724) (Banned User Display Logic), [Issue #773](https://github.com/bounswe/bounswe2025group8/issues/773) (Badge API Documentation), [Issue #737](https://github.com/bounswe/bounswe2025group8/issues/737) (User Following API Documentation), [PR #671](https://github.com/bounswe/bounswe2025group8/pull/671), [Issue #672](https://github.com/bounswe/bounswe2025group8/issues/672) (Caddyfile Routing Fix), [PR #645](https://github.com/bounswe/bounswe2025group8/pull/645), [Issue #643](https://github.com/bounswe/bounswe2025group8/issues/643) (Admin User Creation), [Issue #647](https://github.com/bounswe/bounswe2025group8/issues/647) (Admin API Documentation), [PR #670](https://github.com/bounswe/bounswe2025group8/pull/670) (Backend Tests), [Issue #714](https://github.com/bounswe/bounswe2025group8/issues/714) (Lab 8 Acceptance Testing), [Issue #763](https://github.com/bounswe/bounswe2025group8/issues/763) (Demo Data Strategy), [Issue #835](https://github.com/bounswe/bounswe2025group8/issues/835) (Demo Environment Preparation) |
+
+## 4.2 Status of Requirements
+
+## 4.3 API Endpoints
+
+## 4.4 User Interface / User Experience
+### Artifacts
+#### Link to Frontend Code: [Frontend Code](https://github.com/bounswe/bounswe2025group8/tree/main/app/frontend)  - [Mobile Code](https://github.com/bounswe/bounswe2025group8/tree/main/app/mobile)
+#### Screenshots (From Web):
+
+[Comment section](https://github.com/user-attachments/assets/36a8ea10-2d61-403c-ab03-6e65695f7b8d): This shows the comment section with existing comments and comment input & send button.
+
+[Community guideline 1](https://github.com/user-attachments/assets/561cb5ad-404c-4b26-8ccc-ecf8d9ba1208) [2](https://github.com/user-attachments/assets/635d9d92-de21-44e1-9f43-68adf696f122) [3](https://github.com/user-attachments/assets/636abc28-df18-4b17-906b-5d2c679023e4): These show the community guideline page defining rules and expected behaviour of users
+
+[Send warning for admins](https://github.com/user-attachments/assets/139ec16c-a18a-4e57-9a96-a41d0ff9e65f): This shows the send warning view in admin panel
+
+[Follow](https://github.com/user-attachments/assets/191d644e-11cb-4ca1-b242-6b4f9447043f) [Followers](https://github.com/user-attachments/assets/3a51e3a4-9353-4084-b089-913f5bb64c52) [Followings](https://github.com/user-attachments/assets/64e42479-76bd-44ca-979a-6555b11ec044): These show the follow button, followers and following lists and counts shown in profile page
+
+[Language support Home](https://github.com/user-attachments/assets/b0ecb521-dd3d-4c47-9450-62635bb2156e) [Profile](https://github.com/user-attachments/assets/a6980064-f699-415b-9bce-2f8bdac0ab8e) [Sign-in](https://github.com/user-attachments/assets/0a8c20ff-6aef-4396-bb12-fcb48733b7b7): These show the added Turkish language support with example from Home, Profile and Sign-in pages.
+
+### UX & Accessibility Analysis (New Work Only)
+#### Accessibility & Inclusivity:
+Language Support: We have implemented language support currently focused on Turkish, ensuring the platform is accessible to all users and reducing barriers for non-English speakers.
+
+Extended Screen Reader Support: We extended accessibility support for visually impaired users by adding screen reader labels to the new features and pages.
+
+Extended High Contrast Mode: High contrast support is extended to include the new added pages.
+
+#### Ethical Considerations:
+
+Transparency in Moderation: The "Send Warning" feature for admins is designed with ethical transparency in mind. It ensures that users are notified of specific guideline violations rather than being immediately banned, allowing for a fair process before any account suspension.
+
+Informed Consent: By integrating the Community Guidelines directly into the registration flow, we ensure that user participation is based on informed consent regarding the platform's social and behavioral standards.
+
+Digital Equality: Adding language support prevents digital exclusion, making the Neighbourhood Assistance Board available to a wider range of  users rather than being limited by a language barrier.
+
+## 4.5 Utilized Standards
+
+### Compliance Summary
+
+| Standard | Compliance Level | New in M3 |
+|----------|-----------------|-----------|
+| WCAG 2.1 AA/AAA | ✅ Full Compliance | Enhanced |
+| W3C Activity Streams 2.0 | ✅ Applied | Maintained |
+| Observer Design Pattern | ✅ Implemented | **New** |
+| RESTful API (HTTP/1.1) | ✅ Full Compliance | Maintained |
+| Internationalization (i18n) | ✅ Implemented | **New** |
+
+---
+
+### Deep Dive (New Implementations)
+
+#### 1. Observer Design Pattern via Django Signals
+
+**Standard:** [Observer Design Pattern](https://en.wikipedia.org/wiki/Observer_pattern)
+
+**Evidence:**
+
+Our implementation uses Django's signal system to implement the Observer pattern. When model state changes occur (e.g., task completion, volunteer acceptance, comment creation), signals automatically trigger notifications and badge checks.
+
+```python
+# backend/core/signals.py
+
+from django.db.models.signals import post_save
+from django.dispatch import receiver
+from core.models import Volunteer, Task, Review, UserFollows, Comment
+from core.services.badge_service import BadgeService
+
+
+@receiver(post_save, sender=Volunteer)
+def check_volunteer_badges(sender, instance, created, **kwargs):
+    """Check and award badges when a volunteer record is created or updated"""
+    if instance.status == 'ACCEPTED':
+        user = instance.user
+        
+        # Check volunteer-specific badges
+        BadgeService.check_volunteer_badges(user, instance)
+        
+        # Check user-level badges that might be affected
+        BadgeService.check_neighborhood_hero(user)
+        BadgeService.check_jack_of_all_trades(user)
+        BadgeService.check_caring_contributor(user)
+
+
+@receiver(post_save, sender=Task)
+def check_task_badges(sender, instance, created, **kwargs):
+    """Check and award badges when a task is created or updated"""
+    user = instance.creator
+    
+    if created:
+        BadgeService.check_task_creation_badges(user, instance)
+    
+    if instance.status == 'COMPLETED':
+        volunteers = Volunteer.objects.filter(task=instance, status='ACCEPTED')
+        for volunteer in volunteers:
+            BadgeService.check_task_completion_badges(volunteer.user, instance)
+
+
+@receiver(post_save, sender=Comment)
+def check_comment_badges(sender, instance, created, **kwargs):
+    """Check and award badges when a comment is created"""
+    if created:
+        user = instance.user
+        BadgeService.check_icebreaker(user)
+        
+        # Send notifications
+        from core.models import Notification
+        Notification.send_comment_added_notification(instance)
+```
+
+**Reasoning:**
+
+The Observer pattern provides:
+- **Low coupling:** The subject (model) only knows the interface of the observer (signal handler), not its concrete implementation.
+- **Automatic propagation:** State changes automatically trigger dependent behaviors without explicit calls.
+- **Scalability:** New observers can be added without modifying the subject.
+
+This is used for:
+- Badge award system (automatic badge checks on state changes)
+- Notification delivery (automatic notifications when events occur)
+
+---
+
+#### 2. Internationalization (i18n) - BCP 47 Language Tags
+
+**Standard:** [BCP 47 Language Tags](https://www.rfc-editor.org/info/bcp47), [W3C Internationalization](https://www.w3.org/International/)
+
+**Evidence:**
+
+We implemented full internationalization support with English and Turkish locales across both **Frontend** and **Mobile** platforms.
+
+##### Frontend i18n Configuration:
+
+```typescript
+// frontend/src/i18n/config.ts
+
+import i18n from 'i18next';
+import { initReactI18next } from 'react-i18next';
+import LanguageDetector from 'i18next-browser-languagedetector';
+
+import enTranslation from './locales/en.json';
+import trTranslation from './locales/tr.json';
+
+const resources = {
+  en: { translation: enTranslation },
+  tr: { translation: trTranslation },
+};
+
+i18n
+  .use(LanguageDetector)
+  .use(initReactI18next)
+  .init({
+    resources,
+    lng: savedLanguage || 'en',
+    fallbackLng: 'en',
+    supportedLngs: ['en', 'tr'], // BCP 47 language tags
+    interpolation: {
+      escapeValue: false, // React provides XSS protection
+    },
+    detection: {
+      order: ['localStorage'],
+      caches: ['localStorage'],
+    },
+  });
+```
+
+##### Mobile i18n Configuration:
+
+```typescript
+// mobile/lib/i18n.ts
+
+import i18n from 'i18next';
+import { initReactI18next } from 'react-i18next';
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import * as Localization from 'expo-localization';
+
+import en from './locales/en.json';
+import tr from './locales/tr.json';
+
+const RESOURCES = {
+    en: { translation: en },
+    tr: { translation: tr },
+};
+
+const LANGUAGE_DETECTOR = {
+    type: 'languageDetector',
+    async: true,
+    detect: async (callback: (lang: string) => void) => {
+        try {
+            const savedLanguage = await AsyncStorage.getItem('user-language');
+            if (savedLanguage) {
+                callback(savedLanguage);
+                return;
+            }
+        } catch (error) {
+            console.log('Error reading language', error);
+        }
+        // Fall back to device locale
+        const bestLanguage = Localization.getLocales()[0]?.languageCode;
+        callback(bestLanguage === 'tr' ? 'tr' : 'en');
+    },
+    cacheUserLanguage: async (language: string) => {
+        await AsyncStorage.setItem('user-language', language);
+    },
+};
+
+i18n
+    .use(initReactI18next)
+    .use(LANGUAGE_DETECTOR as any)
+    .init({
+        resources: RESOURCES,
+        fallbackLng: 'en',
+        interpolation: { escapeValue: false },
+    });
+```
+
+##### Mobile Component Usage:
+
+```typescript
+// mobile/app/settings.tsx
+
+import { useTranslation } from 'react-i18next';
+
+export default function Settings() {
+  const { t } = useTranslation();
+
+  const themeOptions = [
+    { label: t('settings.themeSystem'), description: t('settings.themeSystemDesc'), value: 'system' },
+    { label: t('settings.themeLight'), description: t('settings.themeLightDesc'), value: 'light' },
+    { label: t('settings.themeDark'), description: t('settings.themeDarkDesc'), value: 'dark' },
+    { label: t('settings.themeHighContrast'), description: t('settings.themeHighContrastDesc'), value: 'highContrast' },
+  ];
+
+  return (
+    <SafeAreaView>
+      <Text>{t('settings.title')}</Text>
+      <Text>{t('settings.appearance')}</Text>
+      {/* Theme options rendered with translated labels */}
+    </SafeAreaView>
+  );
+}
+```
+
+##### Mobile Turkish Locale (700+ keys):
+
+```json
+// mobile/lib/locales/tr.json (excerpt)
+{
+  "common": {
+    "app": "Mahalle Yardımlaşma Panosu",
+    "success": "Başarılı",
+    "error": "Hata",
+    "cancel": "İptal",
+    "save": "Kaydet"
+  },
+  "notifications": {
+    "title": "Bildirimler",
+    "markAllRead": "Tümünü Okundu İşaretle",
+    "empty": "Henüz bildirim yok."
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "appearance": "Görünüm",
+    "themeLight": "Açık",
+    "themeDark": "Koyu",
+    "themeHighContrast": "Yüksek Kontrast"
+  }
+}
+```
+
+**Reasoning:**
+
+- **BCP 47 Compliance:** Using standard language tags (`en`, `tr`) for language identification
+- **Cross-Platform:** Implemented on both web (localStorage) and mobile (AsyncStorage)
+- **Device Locale Detection:** Mobile uses `expo-localization` to detect device language
+- **Complete Coverage:** 1400+ keys on frontend, 700+ keys on mobile
+- **Persistence:** User language preference is saved and restored across sessions
+- **Fallback:** English is used as fallback for missing translations
+
+## 4.6 Testing & Quality Assurance
+
+## 5. Individual Contributions
+### Yusuf Kaan Akçay (Backend Team)
+
+### Ahmet Eren Aslan (Frontend Team)
+
+- **Responsibilities:**  
+  - Contributed to project planning and milestone discussions
+  - Developer in the **Frontend Team**
+  - Participated in demo preparation and acceptance testing planning
+
+- **Main Contributions:**  
+  - Reviewed significant frontend pull requests
+  - Implemented **Badge system** for user engagement and gamification
+  - Fixed critical bug where frontend displayed **ISO codes instead of full location names**, improving user experience
+  - Contributed to **acceptance test planning** for Lab 8
+  - Prepared **demo plan** for Milestone 3 presentation
+  - Proposed **creative badge ideas** to enhance community engagement
+  - Implemented comprehensive **unit tests** to improve code quality and reliability
+
+- **Code-related Significant Issues:**
+  - [#729](https://github.com/bounswe/bounswe2025group8/issues/729) – [FRONTEND] Add Turkish Language Support
+  - [#739](https://github.com/bounswe/bounswe2025group8/issues/739) – Bug: Frontend shows ISO codes instead of full location names
+  - [#777](https://github.com/bounswe/bounswe2025group8/issues/777) – [FRONTEND] Implement Badge System
+
+- **Non-code-related Significant Issues:**  
+  - [#691](https://github.com/bounswe/bounswe2025group8/issues/691) – Propose Two Creative Badge Ideas for the App
+  - [#714](https://github.com/bounswe/bounswe2025group8/issues/714) – Prepare Acceptance Test Planning part of LAB8 Report
+  - [#761](https://github.com/bounswe/bounswe2025group8/issues/761) – Prepare Demo plan for "Lab 9: Milestone 3 Demo Preparation"
+
+- **Pull Requests Created/Contributed:**
+  - [#741](https://github.com/bounswe/bounswe2025group8/pull/741) – fix: Frontend shows ISO codes instead of full location names
+  - [#804](https://github.com/bounswe/bounswe2025group8/pull/804) – fix: edit request theme support
+  - [#807](https://github.com/bounswe/bounswe2025group8/pull/807) – fix: update theme usage in SelectVolunteer page for consistent styling
+  - [#838](https://github.com/bounswe/bounswe2025group8/pull/838) – Implement comprehensive unit tests for web application
+  
+- **Merged/Reviewed:**
+  - [#779](https://github.com/bounswe/bounswe2025group8/pull/779) – Update frontend/development with backend/development
+  - [#782](https://github.com/bounswe/bounswe2025group8/pull/782) – feat(profile): implement badge earning
+  - [#809](https://github.com/bounswe/bounswe2025group8/pull/809) – fix(profile): show followers and following
+  - [#810](https://github.com/bounswe/bounswe2025group8/pull/810) – Ali sonmez/frontend/request of followings
+  - [#812](https://github.com/bounswe/bounswe2025group8/pull/812) – fix: update navigation to go back
+  - [#815](https://github.com/bounswe/bounswe2025group8/pull/815) – fix: enhance user data synchronization in ProfilePage component
+  - [#823](https://github.com/bounswe/bounswe2025group8/pull/823) – Ali sonmez/frontend/send warning
+  - [#825](https://github.com/bounswe/bounswe2025group8/pull/825) – Ali sonmez/badge notification
+  
+
+- **Conflicts & Resolutions:**  
+  Resolved minor merge conflicts during integration to the `frontend/development` branch; no major conflicts occurred.
+
+- **Additional Information:**  
+  - Maintained consistent code review practices, ensuring code quality across the frontend team
+
+### Üveys Aydemir (Frontend Team)
+
+- **Responsibilities:**
+
+  - Contributed to project planning and milestone discussions
+  - Developer in the **Frontend Team**
+  - Take roles in Milestone 2 and 3 preparation
+  - Give briefing about accessibility and theme support to the group
+
+- **Main Contributions:**
+
+  - Reviewed significant frontend pull requests
+  - Implemented **Badge system** for user engagement
+  - Fixed critical bugs like **Empty location** or **Empty title**
+  - Contributed to **Current Compliance Status** for Lab 8
+  - Prepared **demo plan** for Milestone 3 presentation
+  - Proposed **creative badge ideas** to enhance community engagement
+
+- **Code-related Significant Issues:**
+
+  - [#777](https://github.com/bounswe/bounswe2025group8/issues/777) – [FRONTEND] Implement Badge System
+  - [#798](https://github.com/bounswe/bounswe2025group8/issues/798) – [Frontend] Add Community Guideline to Register Page
+  - [#808](https://github.com/bounswe/bounswe2025group8/issues/808) – [Frontend]: fix followers and following modal
+
+- **Non-code-related Significant Issues:**
+
+  - [#716](https://github.com/bounswe/bounswe2025group8/issues/716) – Prepare Current Compliance Status part of LAB8 Report
+  - [#756](https://github.com/bounswe/bounswe2025group8/issues/756) – Propose Two Creative Badge Ideas for the App
+  - [#761](https://github.com/bounswe/bounswe2025group8/issues/761) – Prepare Demo plan for "Lab 9: Milestone 3 Demo Preparation"
+
+- **Pull Requests Created/Contributed:**
+  - [#779](https://github.com/bounswe/bounswe2025group8/pull/779) – Update frontend/development with backend/development
+  - [#782](https://github.com/bounswe/bounswe2025group8/pull/782) – feat(profile): implement badge earning and showing badges with i18n
+  - [#799](https://github.com/bounswe/bounswe2025group8/pull/799) – feat(register):add community guideline to register page
+  - [#803](https://github.com/bounswe/bounswe2025group8/pull/803) – Merge the frontend/development branch into the main branch
+  - [#809](https://github.com/bounswe/bounswe2025group8/pull/809) – fix(profile): show followers and following
+
+- **Merged/Reviewed:**
+
+  - [#732](https://github.com/bounswe/bounswe2025group8/pull/732) – feat: Implement handling for banned users across various components
+  - [#764](https://github.com/bounswe/bounswe2025group8/pull/764) – User following feature in frontend is implemented
+  - [#767](https://github.com/bounswe/bounswe2025group8/pull/767) – Language Support for all Pages in frontend
+  - [#804](https://github.com/bounswe/bounswe2025group8/pull/804) – [Frontend] fix: edit request theme support
+  - [#807](https://github.com/bounswe/bounswe2025group8/pull/807) – [Frontend] fix: update theme usage in SelectVolunteer page for consistent styling
+  - [#811](https://github.com/bounswe/bounswe2025group8/pull/811) – Merge the frontend/development branch into the main branch
+ 
+- **Conflicts & Resolutions:**  
+  - [#801](https://github.com/bounswe/bounswe2025group8/pull/801) – fix: resolve conflict
+
+- **Additional Information:**
+  - Actively participated in team meetings and milestone planning.  
+  - Thought what to do better than the previous milestone.
+
+### Mustafa Batuhan Büber (Mobile Team)
+
+### Alperen Garip (Mobile Team)
+
+### Musa Kaan Güney (Frontend Team)
+- **Responsibilities:**  
+  - **Frontend Development:** Led the implementation and refinement of user-facing features to ensure a seamless user experience.
+  - **API Integration & Collaboration:** Integrated frontend components with backend APIs and coordinated with the backend team to define required endpoints.
+  - **Quality Assurance:** Wrote and maintained end-to-end (E2E) Selenium test suites, fixed frontend bugs, and improved web accessibility.
+  - **Code Quality & Review:** Reviewed frontend Pull Requests (PRs) and maintained technical documentation, including weekly reports.
+  - **Backend Support:** Assisted in developing and debugging backend endpoints when required to support frontend features.  
+
+- **Main Contributions:**  
+  - **Feature Implementation:**
+    - **Comment System:** Developed and deployed the comment section for requests.
+    - **User Networking:** Implemented the "User Following" feature, enabling social interaction within the platform.
+  - **Internationalization:** Successfully implemented Language Support infrastructure in the frontend.
+  - **Code Refactoring:** Refactored core frontend components and pages to improve code maintainability and performance.
+  - **Documentation:** Delivered updated milestone documentation and detailed weekly reports.
+  - **Community Engagement:** Designed and proposed a creative "Badge System" concept to enhance user engagement.
+
+- **Code-related Significant Issues:**  
+  - [#688](https://github.com/bounswe/bounswe2025group8/issues/688)  – Add Commenting Feature to Requests
+  - [#726](https://github.com/bounswe/bounswe2025group8/issues/726)  – Implement User Following Feature 
+  - [#729](https://github.com/bounswe/bounswe2025group8/issues/729)  – Add Turkish Language Support
+
+- **Non-code-related Significant Issues:**  
+  - [#691](https://github.com/bounswe/bounswe2025group8/issues/691) – Propose Two Creative Badge Ideas for the App
+  - [#717](https://github.com/bounswe/bounswe2025group8/issues/717) – "Revisit Requirements part" of LAB8 Report
+  - [#761](https://github.com/bounswe/bounswe2025group8/issues/761) - Prepare Demo plan for "Lab 9: Milestone 3 Demo Preparation"
+
+
+- **Pull Requests Created/Contributed:**
+  - [#697](https://github.com/bounswe/bounswe2025group8/pull/697) – View the profile of the volunteer in select volunteer page feature
+  - [#699](https://github.com/bounswe/bounswe2025group8/pull/699) – Feature that allows users to add comments under request pages.
+  - [#742](https://github.com/bounswe/bounswe2025group8/pull/742) – Refactor feature that allows users to add comments under request pages.
+  - [#762](https://github.com/bounswe/bounswe2025group8/pull/762) – User following endpoinst into frontend/development
+  - [#764](https://github.com/bounswe/bounswe2025group8/pull/764) – [FRONTEND] Implement User following feature
+  - [#767](https://github.com/bounswe/bounswe2025group8/pull/767) – [FRONTEND] Add Turkish Language Support
+  - [#840](https://github.com/bounswe/bounswe2025group8/pull/840) – Added html and xml reports for unit-tests and E2E tests
+
+  
+- **Merged/Reviewed:**
+  - [#654](https://github.com/bounswe/bounswe2025group8/pull/654) – fix: light mode wrong coloring for icons and some badge components
+  - [#740](https://github.com/bounswe/bounswe2025group8/pull/740) – Ali sonmez/frontend/user search
+  - [#741](https://github.com/bounswe/bounswe2025group8/pull/741) – fix: Frontend shows ISO codes instead of full location names
+  - [#838](https://github.com/bounswe/bounswe2025group8/pull/838) – Ahmet eren/frontend/unit test
+
+
+
+- **Conflicts & Resolutions:**  
+  Resolved minor merge conflicts during integration to the `frontend/development` branch; no major conflicts occurred.
+
+- **Additional Information:**  
+  - Actively participated in team meetings and milestone planning.  
+  - Thought thoroughly on what to do better than the previous milestone.
+
+### Salih Erdem Koçak (Backend Team)
+
+- **Responsibilities:**  
+  - Contributed to project planning and milestone discussions
+  - Developer in the **Backend/Mobile team**
+  - Participated in demo preparation
+
+- **Main Contributions:**  
+  - Reviewed significant backend and mobile pull requests
+  - Detected several bugs in mobile realted to translation
+  - Contributed to **current compliance status** for Lab 8
+  - Proposed **creative badge ideas** to enhance community engagement
+
+- **Non-code-related Significant Issues:**  
+  - [#673](https://github.com/bounswe/bounswe2025group8/issues/673) – Customer Feedback Notes
+  - [#756](https://github.com/bounswe/bounswe2025group8/issues/756) – Propose Two Creative Badge Ideas for the App
+  - [#716](https://github.com/bounswe/bounswe2025group8/issues/716) – Prepare Current Compliance Status part of LAB8 Report
+
+  
+- **Merged/Reviewed:**
+  - [#771](https://github.com/bounswe/bounswe2025group8/pull/771) – Added new endpoint to retrieve tasks from followed users.
+  - [#772](https://github.com/bounswe/bounswe2025group8/pull/772) – badge implementation of backend side
+  - [#830](https://github.com/bounswe/bounswe2025group8/pull/830) – Implemented polling based notification fetching and pop-up notifications
+  - [#813](https://github.com/bounswe/bounswe2025group8/pull/813) – Add community-guideline
+
+  
+
+- **Conflicts & Resolutions:**  
+  Resolved several minor merge conflicts during integration to the `mobile/development` and `backend/development` branch; no major conflicts occurred.
+
+- **Additional Information:**  
+  - Maintained consistent code review practices, ensuring code quality and branch management across the mobile and backend team
+  - Took part in the final demo scenarios as the admin user showcasing the admin's capabilities.
+
+### Abdullah Rüzgar (Mobile Team)
+
+- **Responsibilities:**
+  - Developer in the **Mobile Team**.
+  - Responsible for feature implementation, bug fixes, and backend integration for the mobile application.
+  - Active contribution to project planning and milestone discussions, also acted as note-taker for Lab 9/Week 12.
+
+- **Main Contributions:**
+  - Implemented core mobile features including **Pop-up notifications**, **Follow user feature** and **Follower requests**.
+  - Conducted critical bug fixes for **Translation issues**, **Task photo loading/optimization**, **Authentication/Log-out bug**, **Ratings**
+  - Contributed to localization effort to implement **Turkish as a System Language** for mobile.
+  - Managed technical debt by consistently updating the `mobile/development` branch with backend changes.
+  - Contributed to documentation and planning through **User Experience Assessment** and **Demo planning** for Milestone 3.
+  - Actively participated in meetings and contributed by sharing ideas and insights
+
+- **Code-related Significant Issues:**
+  - [#778](https://github.com/bounswe/bounswe2025group8/issues/778) – [MOBILE] Implement Badge feature
+  - [#730](https://github.com/bounswe/bounswe2025group8/issues/730) – [MOBILE] Add Turkish Language Support
+  - [#727](https://github.com/bounswe/bounswe2025group8/issues/727) – [MOBILE] Implement User Following Feature
+
+- **Non-code-related Significant Issues:**
+  - [#836](https://github.com/bounswe/bounswe2025group8/issues/836) – User Interface / User Experience for Final Milestone Report
+  - [#761](https://github.com/bounswe/bounswe2025group8/issues/761) – Prepare Milestone 3 Demo Plan
+  - [#715](https://github.com/bounswe/bounswe2025group8/issues/715) – User Experience Assessment for: Review & Acceptance Planning
+
+- **Pull Requests Created/Contributed:**
+  - [#765](https://github.com/bounswe/bounswe2025group8/pull/765) – [MOBILE] Fix: Search results not clickable (Author)
+  - [#766](https://github.com/bounswe/bounswe2025group8/pull/766) – Update "mobile/development"s backend (Author)
+  - [#781](https://github.com/bounswe/bounswe2025group8/pull/781) – Update "mobile/development"s backend  (Author)
+  - [#793](https://github.com/bounswe/bounswe2025group8/pull/793) – [MOBILE] Follow, Requests from followed users (Author)
+  - [#794](https://github.com/bounswe/bounswe2025group8/pull/794) – [MOBILE] fix: translation (Author)
+  - [#795](https://github.com/bounswe/bounswe2025group8/pull/795) – [MOBILE] Optimize task photo loading & fix missing images (Author)
+  - [#744](https://github.com/bounswe/bounswe2025group8/pull/744) – [MOBILE] feat(i18n): Implement Turkish as System Language (Code contribution, Review & Merge)
+  - [#800](https://github.com/bounswe/bounswe2025group8/pull/800) - [MOBILE] fix address and logout bug  (Author)
+  - [#813](https://github.com/bounswe/bounswe2025group8/pull/813) - [MOBILE] Add community-guideline (Author)
+  - [#833](https://github.com/bounswe/bounswe2025group8/pull/833) - [MOBILE] fixed rating in profile page (Author)
+  - [#830](https://github.com/bounswe/bounswe2025group8/pull/830) - [MOBILE] Implemented polling based notification fetching and pop-up notifications (Author)
+  - [#828](https://github.com/bounswe/bounswe2025group8/pull/828) - [MOBILE] Fetch all users with pagination, fixed translation issues (Author)
+  - [#822](https://github.com/bounswe/bounswe2025group8/pull/822) – [MOBILE] feat(mobile): fetch all tasks with pagination (Code contribution & review)
+
+
+- **Pull Requests Merged/Reviewed:**
+  - [#744](https://github.com/bounswe/bounswe2025group8/pull/744) – [MOBILE] feat(i18n): Implement Turkish as System Language (Code contribution, Review & Merge)
+  - [#822](https://github.com/bounswe/bounswe2025group8/pull/822) – [MOBILE] feat(mobile): fetch all tasks with pagination (Code contribution & review)
+  - [#821](https://github.com/bounswe/bounswe2025group8/pull/821) - [MOBILE] Badge Feature (Review)
+
+- **Conflicts & Resolutions:**
+  - Regularly synchronized the mobile development branch with the backend to resolve integration conflicts. No major conflicts occur during PR merges.
+
+- **Additional Information:**
+  - Took responsibility for mobile stability by regularly tracking backend updates, providing feedback to the backend team, and resolving integration issues.
+  - Actively collaborated with backend and frontend teams to ensure consistent API usage across platforms.
+  - Suggested new badge ideas to make our community more user attractive.
+  - Maintained consistent code review practices, ensuring code quality across the mobile team 
+
+### Ali Sonmez (Frontend Team)
+
+- **Responsibilities:**  
+   - Project planner
+   - Communicator
+   - Developer in the Frontend Team
+
+- **Main Contributions:**  
+   - Planning what to implement when
+   - Organizing meetings
+   - Reviewed frontend pull requests
+   - Implemented Frontend features such as **Admin Page**, **Report**, **User Profiles**, etc.
+   - Fixed critical bugs
+   - Implemented E2E Tests using Selenium
+
+- **Code-related Significant Issues:**
+  - [#516](https://github.com/bounswe/bounswe2025group8/issues/516) – Start of the Admin feature. This issue contains only banning. However, Admin's privileges are extended to sending a warning as well.
+  - [#692](https://github.com/bounswe/bounswe2025group8/issues/692) – Users can search a user via the searchbar.
+  - [#777](https://github.com/bounswe/bounswe2025group8/issues/777) – Users obtain badges depending on their activities.
+
+- **Non-code-related Significant Issues:**  
+  - [#675](https://github.com/bounswe/bounswe2025group8/issues/675) – Prepare Milestone 2 Individual Contribution
+  - [#693](https://github.com/bounswe/bounswe2025group8/issues/693) – Combine milestone review content into unified report
+  - [#761](https://github.com/bounswe/bounswe2025group8/issues/761) – Prepare Demo plan for "Lab 9: Milestone 3 Demo Preparation"
+
+- **Pull Requests Created/Contributed:**
+  - [#731](https://github.com/bounswe/bounswe2025group8/pull/731) – `backend/development` merge into `frontend/development`
+  - [#732](https://github.com/bounswe/bounswe2025group8/pull/732) – Implement handling for banned users across various components
+  - [#810](https://github.com/bounswe/bounswe2025group8/pull/810) – Show the requests of the followed users at the Home page
+  - [#812](https://github.com/bounswe/bounswe2025group8/pull/812) – Fix the bug related to navigate back button that is in some places such as request cards
+  - [#815](https://github.com/bounswe/bounswe2025group8/pull/815) – Fix the bug related to data sync in profile photos
+  - [#823](https://github.com/bounswe/bounswe2025group8/pull/823) – Admins can send warnings
+  - [#825](https://github.com/bounswe/bounswe2025group8/pull/825) – Badges trigger notifications
+
+- **Merged/Reviewed:**
+  - [#724](https://github.com/bounswe/bounswe2025group8/pull/724) – Display banned users as *deleted and show their requests
+  - [#736](https://github.com/bounswe/bounswe2025group8/pull/736) – User Search Functionality Backend Implementation
+  - [#820](https://github.com/bounswe/bounswe2025group8/pull/820) – Admin can send users warnings
+  - [#826](https://github.com/bounswe/bounswe2025group8/pull/826) – Carry latest changes to main from frontend
+
+- **Conflicts & Resolutions:**  
+  Resolved minor merge conflicts during integration to the `frontend/development` branch; no major conflicts occurred.
+
+- **Additional Information:**  
+   - Thought thoroughly on what to do better than the previous milestone.
+   - Thought about the meeting agendas.
+   - Thought about planning and how to optimize/improve our work.
+
+### Hayrettin Eren Yildiz (Mobile Team)
+
+- **Responsibilities:**  
+  - Contributed to project planning and milestone discussions
+  - Developer in the **Mobile Team**
+
+- **Main Contributions:**  
+  - Actively participated in meetings by contributing ideas and insights
+  - Implemented **Turkish system-language support** on mobile
+  - Implemented **report-to-admin** functionality on mobile
+  - Fixed a **pagination issue** in the posts feed (backend endpoint was returning only the first page, preventing users from viewing all posts; updated the integration to correctly retrieve subsequent pages so the full feed is accessible)
+
+- **Code-related Significant Issues:**
+  - [#730](https://github.com/bounswe/bounswe2025group8/issues/730) – [MOBILE] Add Turkish Language Support
+  - [#720](https://github.com/bounswe/bounswe2025group8/issues/720) – [MOBILE] Report To Admin Feature
+  - [#778](https://github.com/bounswe/bounswe2025group8/issues/778) – [MOBILE] Implement Badge
+
+- **Non-code-related Significant Issues:**  
+  - [#715](https://github.com/bounswe/bounswe2025group8/issues/715) – User Experience Assessment for Lab8: Review & Acceptance Planning
+  - [#761](https://github.com/bounswe/bounswe2025group8/issues/761) – Contribute to prepare Demo plan for "Lab 9: Milestone 3 Demo Preparation"
+  - [#836](https://github.com/bounswe/bounswe2025group8/issues/836) – Write Section 4.5 Utilized Standards for the project report
+
+- **Pull Requests Created/ Contributed** 
+  - [#744](https://github.com/bounswe/bounswe2025group8/pull/744) – feat(i18n): Implement Turkish as System Language (mobile)
+  - [#719](https://github.com/bounswe/bounswe2025group8/pull/719) – feat(admin): Implement report-to-admin feature in mobile
+  - [#822](https://github.com/bounswe/bounswe2025group8/pull/822) – feat(mobile): fetch all tasks with pagination
+  - [#814](https://github.com/bounswe/bounswe2025group8/pull/814) – Unit tests improved (mobile)
+  - [#802](https://github.com/bounswe/bounswe2025group8/pull/802) – Improve E2E tests: layout fixes, keyboard handling, and network config
+  - [#821](https://github.com/bounswe/bounswe2025group8/pull/821) – Badge feature enhancement (mobile)
+
+- **Merged/Reviewed:** 
+  - [#837](https://github.com/bounswe/bounswe2025group8/pull/837) – Fix flaky E2E tests: volunteer, login, and registration flows
+  - [#833](https://github.com/bounswe/bounswe2025group8/pull/833) – Fixed rating in profile page (mobile)
+  - [#830](https://github.com/bounswe/bounswe2025group8/pull/830) – Implemented polling-based notification fetching and pop-up notifications (mobile)
+  - [#828](https://github.com/bounswe/bounswe2025group8/pull/828) – Fetched all users and fixed translation issues (mobile)
+  - [#813](https://github.com/bounswe/bounswe2025group8/pull/813) – Add community-guideline (mobile)
+  - [#805](https://github.com/bounswe/bounswe2025group8/pull/805) – Update `mobile/development` with main (mobile)
+  - [#800](https://github.com/bounswe/bounswe2025group8/pull/800) – Fix address and logout bug (mobile)
+  - [#795](https://github.com/bounswe/bounswe2025group8/pull/795) – Optimize task photo loading & fix missing images (mobile)
+  - [#794](https://github.com/bounswe/bounswe2025group8/pull/794) – Fix translation issues (mobile)
+  - [#793](https://github.com/bounswe/bounswe2025group8/pull/793) – Follow feature & requests from followed users (mobile)
+  - [#781](https://github.com/bounswe/bounswe2025group8/pull/781) – Update `mobile/development` backend
+  - [#765](https://github.com/bounswe/bounswe2025group8/pull/765) – Fix: search results not clickable (mobile)
+  - [#702](https://github.com/bounswe/bounswe2025group8/pull/702) – Commenting feature to requests enhancement (mobile)
+
+
+- **Conflicts & Resolutions:** Resolved minor merge conflicts during integration to the `mobile/development` branch; no major conflicts occurred.
+
+- **Additional Information:**  
+  - Took part in the **final demo scenarios** for the mobile application as **Emre YILDIZ**, similarly to my participation in the **MVP demo**, contributing to the presentation.
+  - Helped decide the implementation plan based on **customer feedback collected after Milestone 2**, translating feedback into concrete development priorities.
+  - Prepared the **User Experience Assessment** and proposed feature ideas and test scenarios during planning discussions.
+  - Populated the database with meaningful sample content (requests, profiles, comments, and reviews) so the application was non-empty and user flows looked coherent and realistic during Demo.
+  - Suggested new badge ideas to make our community more user attractive. 
+
+### Eray Yüklü (Backend Team)
+- **Responsibilities:**  
+  - **Backend Development & API Design:** Led the implementation of critical backend features including user management, search functionality, following system, and badge mechanics. Designed and documented API endpoints to ensure seamless frontend-backend integration.
+  - **System Architecture & Data Management:** Developed comprehensive mock data generation systems and managed database schema updates for new features.
+  - **Deployment & DevOps:** Responsible for deployment infrastructure, managing GCP and Azure environments, configuring reverse proxy (Caddy), and resolving production environment issues.
+  - **Security & Privacy:** Implemented privacy controls to mask sensitive user data and ensured proper access control across API endpoints.
+  - **Quality Assurance:** Contributed to backend testing infrastructure and reviewed backend PRs to maintain code quality.
+  - **Documentation & Planning:** Prepared API documentation, acceptance test plans, and demo strategies. Served as meeting note-taker to maintain team alignment.
+  - **Cross-functional Support:** Collaborated with frontend and mobile teams to define requirements and troubleshoot integration issues.
+
+- **Main Contributions:**  
+  - **Feature Implementation:**
+    - **Admin System:** Created admin user functionality with authentication and implemented admin warning system for user moderation.
+    - **User Following System:** Developed complete backend infrastructure for user following, including follow/unfollow endpoints and followed users' task retrieval.
+    - **Search Functionality:** Implemented user search backend to enable discovery features.
+    - **Badge System:** Designed and implemented the full badge achievement system with automated notifications for user engagement.
+    - **Comment Notifications:** Activated real-time notifications for comment interactions.
+    - **Privacy Controls:** Masked sensitive user data (address & phone) in public API responses and handled banned user display logic.
+  - **Infrastructure & Operations:**
+    - **Mock Data Generation:** Built comprehensive script to generate realistic test data for demo environments.
+    - **Deployment Management:** Managed multiple deployment cycles, resolved domain-specific image fetching issues, and successfully migrated infrastructure from GCP to Azure.
+    - **Environment Configuration:** Fixed Caddyfile routing issues for proper media file handling.
+  - **Documentation & Testing:**
+    - **API Documentation:** Prepared detailed documentation for admin, user following, and badge features.
+    - **Testing:** Added missing backend tests to improve coverage and reliability.
+    - **Planning:** Contributed to Lab 8 acceptance test planning and Lab 9 demo data strategy.
+
+- **Code-related Significant Issues:**  
+  - [#735](https://github.com/bounswe/bounswe2025group8/issues/735) – Implement User Following System Backend
+  - [#776](https://github.com/bounswe/bounswe2025group8/issues/776) – Implement Badge System Backend
+  - [#819](https://github.com/bounswe/bounswe2025group8/issues/819) – Implement Admin Warnings System
+
+- **Non-code-related Significant Issues:**  
+  - [#647](https://github.com/bounswe/bounswe2025group8/issues/647) – Prepare Admin User API Documentation
+  - [#763](https://github.com/bounswe/bounswe2025group8/issues/763) – Demo-data Strategy for Milestone 3 Demo Preparation
+  - [#842](https://github.com/bounswe/bounswe2025group8/issues/842) – Migrate Deployment Infrastructure from GCP to Azure
+
+
+- **Pull Requests Created/Contributed:**
+  - [#645](https://github.com/bounswe/bounswe2025group8/pull/645) – Create admin user with authentication
+  - [#670](https://github.com/bounswe/bounswe2025group8/pull/670) – Add missing backend tests
+  - [#671](https://github.com/bounswe/bounswe2025group8/pull/671) – Fix Caddyfile media routing configuration
+  - [#724](https://github.com/bounswe/bounswe2025group8/pull/724) – Display banned users as deleted with their requests
+  - [#733](https://github.com/bounswe/bounswe2025group8/pull/733) – Mask sensitive user data in Task API responses
+  - [#736](https://github.com/bounswe/bounswe2025group8/pull/736) – User search functionality backend implementation
+  - [#738](https://github.com/bounswe/bounswe2025group8/pull/738) – User following backend implementation
+  - [#759](https://github.com/bounswe/bounswe2025group8/pull/759) – Add comprehensive mock data generation system
+  - [#771](https://github.com/bounswe/bounswe2025group8/pull/771) – Add endpoint to retrieve tasks from followed users
+  - [#772](https://github.com/bounswe/bounswe2025group8/pull/772) – Badge system backend implementation
+  - [#786](https://github.com/bounswe/bounswe2025group8/pull/786) – Add badge achievement notifications
+  - [#818](https://github.com/bounswe/bounswe2025group8/pull/818) – Activate notifications for comments
+  - [#820](https://github.com/bounswe/bounswe2025group8/pull/820) – Implement admin warnings backend
+  - [#841](https://github.com/bounswe/bounswe2025group8/pull/841) – OpenAPI/Swagger API documentation
+
+  
+- **Merged/Reviewed:**
+  - [#670](https://github.com/bounswe/bounswe2025group8/pull/670) – Backend tests addition
+  - [#742](https://github.com/bounswe/bounswe2025group8/pull/742) – Refactor commenting feature
+  - [#762](https://github.com/bounswe/bounswe2025group8/pull/762) – User following endpoints integration
+
+
+
+- **Conflicts & Resolutions:**  
+  Resolved minor merge conflicts during integration to the `backend/development` branch. Deployment-related conflicts were addressed through proper environment configuration and routing fixes. No major conflicts occurred due to proactive communication with team members.
+
+- **Additional Information:**  
+  - **Meeting Participation:** Actively attended all weekly meetings throughout Milestone 3 period (Issues [#676](https://github.com/bounswe/bounswe2025group8/issues/676), [#722](https://github.com/bounswe/bounswe2025group8/issues/722), [#768](https://github.com/bounswe/bounswe2025group8/issues/768)).
+  - **Meeting Documentation:** Served as note-taker for [Meeting Notes - 11](https://github.com/bounswe/bounswe2025group8/wiki/451-Meeting-Notes-11), ensuring comprehensive documentation of decisions and action items.
+  - **Deployment Leadership:** Took ownership of critical deployment tasks before Milestone 3 demo ([#835](https://github.com/bounswe/bounswe2025group8/issues/835)) and post-milestone infrastructure migration ([#842](https://github.com/bounswe/bounswe2025group8/issues/842)).
+  - **Cross-Team Collaboration:** Worked closely with frontend team on API integration, created issues for coordinated feature development ([#725](https://github.com/bounswe/bounswe2025group8/issues/725), [#726](https://github.com/bounswe/bounswe2025group8/issues/726), [#728](https://github.com/bounswe/bounswe2025group8/issues/728), [#729](https://github.com/bounswe/bounswe2025group8/issues/729), [#730](https://github.com/bounswe/bounswe2025group8/issues/730)).
+  - **Weekly Reporting:** Consistently maintained personal weekly reports ([#705](https://github.com/bounswe/bounswe2025group8/issues/705), [#746](https://github.com/bounswe/bounswe2025group8/issues/746), [#787](https://github.com/bounswe/bounswe2025group8/issues/787)) to track progress and blockers.
+  - **Proactive Problem-Solving:** Identified and resolved critical production bugs independently, including image fetching issues ([#672](https://github.com/bounswe/bounswe2025group8/issues/672)) and privacy concerns ([#703](https://github.com/bounswe/bounswe2025group8/issues/703)).
