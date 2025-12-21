@@ -255,8 +255,7 @@ This document outlines the complete set of functional and non-functional require
 <a name="accessibilityavailability"></a>
 ### **2.2 Accessibility/Availability**
 
-- 2.2.1 The platform shall conform to WCAG 2.1 Level AA standards and ensure that at least 95% of its pages are designed to be highly accessible to all users, including those with disabilities.  
-- 2.2.1.1 This includes providing text alternatives for non-text content, ensuring sufficient color contrast, scalable text, keyboard navigation support, and compatibility with assistive technologies.  
+- 2.2.1 The platform shall conform to WCAG 2.1 Level AA standards and ensure that at least 95% of its pages are designed to be highly accessible to all users, including those with disabilities.   
 - 2.2.2 The system shall maintain an availability target of 99.9% uptime, which translates to no more than approximately 8.77 hours of downtime per year.  
 - 2.2.3 The platform shall support internationalization (i18n) by using BCP 47 language tags, handling left-to-right and right-to-left scripts, and applying locale-appropriate formats for dates, numbers, and currencies.  
 
