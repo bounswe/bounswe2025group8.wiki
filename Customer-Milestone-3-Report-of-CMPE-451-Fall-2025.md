@@ -432,6 +432,46 @@ Below are the direct links to the source code for the new tests implemented for 
 ## 5. Individual Contributions
 ### Yusuf Kaan Akçay (Backend Team)
 
+
+- **Responsibilities:**
+  - Developer in the **Backend Team**
+  - Contributed to documentation and milestone reporting
+  - Authored **Community Guidelines**
+  - Took active roles in demo-data preparation and milestone planning
+
+- **Main Contributions:**
+  - Reviewed significant backend pull requests
+  - Fixed a **critical privacy vulnerability** by masking sensitive user data (full address and phone number) exposed via the Task API
+  - Prepared the **Demo-Data Strategy** to ensure realistic, consistent, and edge-case-aware data for the final demo
+  - Authored and documented **Community Guidelines** in the project Wiki
+  - Prepared the **Current Compliance Status** section for Lab 8
+  - Proposed **creative badge ideas** to enhance community engagement
+
+- **Code-related Significant Issues:**
+  - [#703](https://github.com/bounswe/bounswe2025group8/issues/703) – Fix exposure of full address and phone number in Task API responses
+
+- **Non-code-related Significant Issues:**
+  - [#690](https://github.com/bounswe/bounswe2025group8/issues/690) – Author Community Guidelines
+  - [#716](https://github.com/bounswe/bounswe2025group8/issues/716) – Prepare Compliance Status (Lab 8)
+  - [#763](https://github.com/bounswe/bounswe2025group8/issues/763) – Prepare Demo-Data Strategy
+
+- **Pull Requests Created/Contributed:**
+  - [#733](https://github.com/bounswe/bounswe2025group8/pull/733) – Fix: mask sensitive user data in backend APIs
+
+- **Merged / Reviewed:**
+  - [#733](https://github.com/bounswe/bounswe2025group8/pull/733) – Fix: mask sensitive user data in Task-related backend APIs
+  - [#735](https://github.com/bounswe/bounswe2025group8/pull/735) – Backend: improve API response consistency and data validation
+  - [#785](https://github.com/bounswe/bounswe2025group8/pull/785) – Backend: minor fixes and improvements following code review feedback
+
+- **Conflicts & Resolutions:**
+  - No major merge conflicts; minor review comments were resolved through iterative commits and reviewer feedback
+
+- **Additional Information:**
+  - Actively reviewed multiple backend issues and pull requests to support overall code quality and consistency  
+    (e.g., [#733](https://github.com/bounswe/bounswe2025group8/issues/733), [#735](https://github.com/bounswe/bounswe2025group8/issues/735), [#703](https://github.com/bounswe/bounswe2025group8/issues/703), [#785](https://github.com/bounswe/bounswe2025group8/issues/785))
+  - Regularly attended team meetings and contributed to coordination and planning  
+    ([#676](https://github.com/bounswe/bounswe2025group8/issues/676), [#722](https://github.com/bounswe/bounswe2025group8/issues/722), [#768](https://github.com/bounswe/bounswe2025group8/issues/768))
+
 ### Ahmet Eren Aslan (Frontend Team)
 
 - **Responsibilities:**  
