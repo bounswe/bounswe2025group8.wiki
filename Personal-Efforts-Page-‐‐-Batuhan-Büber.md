@@ -13,3 +13,4 @@
 - [Milestone 2 Personal Contribution](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025)
 - [Week 11 : 12-01](https://github.com/bounswe/bounswe2025group8/wiki/12%E2%80%9001%E2%80%90MustafaBatuhanBuber)
 - [Week 12 : 12-08](https://github.com/bounswe/bounswe2025group8/wiki/12%E2%80%9008%E2%80%90MustafaBatuhanBuber)
+- [Milestone 3 Personal Contribution](https://github.com/bounswe/bounswe2025group8/wiki/Customer-Milestone-3-Report-of-CMPE-451-Fall-2025#mustafa-batuhan-büber-mobile-team)
