@@ -75,9 +75,12 @@ We are Computer Engineering students at Boğaziçi University and this repositor
 - [Understanding Web Servers](https://github.com/bounswe/bounswe2025group8/wiki/Understanding-Web-Servers)
 
 ## 💾 Implementation Documentations
+- [Old API Documentation From 352](https://github.com/bounswe/bounswe2025group8/wiki/API-Documentation)
 - [Backend Implementation - Login/Register](https://github.com/bounswe/bounswe2025group8/wiki/Backend-Documentation-for-Register-and-Login-features)
 - [(Summarized) Backend Implementation - Login/Register](https://github.com/bounswe/bounswe2025group8/wiki/Backend-Documentation-for-Register-and-Login-features)
 - [Badge System API Documentation](https://github.com/bounswe/bounswe2025group8/wiki/Badge-System-API-Documentation)
+- [Admin User API Documentation](https://github.com/bounswe/bounswe2025group8/wiki/Admin-User-API-Documentation)
+- [User Following API Documentation](https://github.com/bounswe/bounswe2025group8/wiki/User-Following-API-Documentation)
 
 ## 🔬 Requirement Analysis
 - [Requirements](Requirements)
